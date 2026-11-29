@@ -742,9 +742,10 @@ header .nav a.on,header a[aria-current=page]{color:#846019!important}
 .st-horo-res a:hover{color:var(--leaf-d);text-decoration:underline}
 @media(max-width:760px){.st-horo-grid{grid-template-columns:1fr}.st-horo-res{grid-template-columns:1fr;padding:28px 24px;gap:24px}}
 
-/* Original creative blog card artwork fills the frame edge to edge. */
-.st-journal-thumb:has(img[src*="-creative"]),.st-journal-article-head figure.st-journal-hero:has(img[src*="-creative-v2"]){height:auto;aspect-ratio:16/9}
-.st-journal-thumb img[src*="-creative"]{width:100%;height:100%;object-fit:cover;object-position:center}
+/* Original creative blog card artwork keeps its natural aspect ratio. */
+.st-journal-thumb:has(img[src*="-creative"]){height:auto;aspect-ratio:auto}
+.st-journal-thumb img[src*="-creative"]{display:block;width:100%;height:auto;object-fit:contain;object-position:center}
+.st-journal-article-head figure.st-journal-hero:has(img[src*="-creative-v2"]){height:auto;aspect-ratio:16/9}
 .st-journal-article-head figure.st-journal-hero img[src*="-creative-v2"]{width:100%;height:100%;object-fit:contain}
 
 /* In-article images must show every edge at every viewport width (Nov 25). */

@@ -47,7 +47,7 @@ export default function Checkout(){
   <label>Your question<textarea name="question" required minLength={5} maxLength={4000} rows={4} placeholder="What would you like clarity on?"/><small>No passwords or account numbers.</small></label>
   <label className="co-check"><input name="agree" type="checkbox" required/><span>I am 18 or older. I agree to the <Link to="/terms">terms</Link>, <Link to="/privacy-policy">privacy policy</Link> and <Link to="/refund-policy">refund policy</Link>. Readings are for reflection and entertainment.</span></label>
   {failure&&<p className="co-error" role="alert">{failure}</p>}{message&&<p className="co-info" role="status">{message}</p>}
-  <div className="co-paybar"><button className="co-pay" disabled={busy||confirming||!amount||!loaded}>{busy?'Opening secure payment...':amount?`Pay ${money} securely`:'Loading price...'}</button><p className="co-trust">Secured by Razorpay. Visa, Mastercard and Amex accepted. Prices are in US dollars. Your bank may convert the charge to your own currency and show it as an international payment.</p></div></form></>}
+  <div className="co-paybar"><button className="co-pay" disabled={busy||confirming||!amount||!loaded}>{busy?'Opening secure payment...':amount?`Pay ${money} securely`:'Loading price...'}</button><p className="co-trust">Secured by Razorpay. Visa and Mastercard accepted. Prices are in US dollars. Your bank may convert the charge to your own currency and show it as an international payment.</p></div></form></>}
  </section>{summary}</main>
  <footer className="checkout-footer">Questions or payment trouble? <a href="mailto:contact.thepsychicstudio@gmail.com">Contact the studio</a></footer></div>;
 }

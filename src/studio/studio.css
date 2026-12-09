@@ -781,3 +781,8 @@ header .nav a.on,header a[aria-current=page]{color:#846019!important}
 /* Original transparent sign drawings, approved November 26. */
 .st-sign-orbit .st-sign-original{background:transparent;border-radius:0;width:min(480px,80vw);max-height:510px;object-fit:contain}
 @media(max-width:820px){.st-sign-orbit .st-sign-original{width:min(340px,85vw)}}
+
+/* Order button on reading pages */
+/* Reading page order button */
+.st-order-panel{margin:18px 0;display:grid;gap:10px}.st-order-panel .st-order-btn{display:flex;justify-content:center;align-items:center;gap:8px;background:#3d5941;color:#fff;padding:16px 22px;border-radius:10px;font:700 17px Arial,sans-serif;text-decoration:none}.st-order-panel .st-order-btn:hover{background:#2f4733}.st-order-panel p{margin:0;font-size:13px;color:#5a554d;line-height:1.5}
+.st-order-sticky{display:none}@media(max-width:820px){.st-order-sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;justify-content:center;align-items:center;background:#3d5941;color:#fff;padding:16px;font:700 17px Arial,sans-serif;text-decoration:none;box-shadow:0 -6px 20px #0003;padding-bottom:calc(16px + env(safe-area-inset-bottom))}.st-reading-refined{padding-bottom:70px}}

@@ -1,4 +1,4 @@
-import { DomesticEntry } from '../components/DomesticEntry';
+import { OrderEntry } from '../components/OrderEntry';
 import { SoulmateReadingGuide } from '../components/SearchGuidance';
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
@@ -21,8 +21,7 @@ export const ReadingDetail: React.FC = () => {
  <Link to="/shop">← All readings</Link><div className="st-reading-detail-hero">
  <TarotArtwork src={r.img} alt={r.title} width="600" height="420" loading="eager" fetchPriority="high"/>
  <div className="st-reading-purchase"><span className="eyebrow">Personal reading · Digital PDF</span><h1>{r.title}</h1><p className="st-prose">{r.intro}</p>
- <DomesticEntry slug={r.slug} usdTier={r.price}/>
- <div className="st-reading-international"><span>Outside India?</span> <a href="#ask-about-reading">Inquire by email · ${r.price} USD</a></div>
+ <OrderEntry slug={r.slug} price={r.price}/>
  </div></div>
  <div className="st-reading-layout">
  <div className="st-reading-main st-prose st-reading-sections">

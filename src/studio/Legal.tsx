@@ -26,7 +26,7 @@ export const PrivacyPolicy: React.FC = () => (
     <h2>How we use your information</h2>
     <p>We use your details to answer your message, prepare and deliver your reading, and send the horoscope email you asked for. That is the full list. We do not send marketing you did not ask for, and we do not sell or rent your information to anyone.</p>
     <h2>Who sees your information</h2>
-    <p>Only the people and services needed to run the studio: our form service (FormSubmit), our email service, Cloudflare for order storage and hosting, Razorpay for domestic payments, and, with consent, Google and Microsoft for analytics. Each processes data under its own privacy terms.</p>
+    <p>Only the people and services needed to run the studio: our form service (FormSubmit), our email service, Cloudflare for order storage and hosting, Razorpay for card payments, and, with consent, Google and Microsoft for analytics. Each processes data under its own privacy terms.</p>
     <h2>Your rights under India's DPDP Act</h2>
     <p>Under the Digital Personal Data Protection Act, 2023, you give consent when you submit a form, and you can withdraw it at any time. You can ask us what we hold about you, ask us to correct it, and ask us to erase it. For any of these, or for any grievance, email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. We answer within 7 days.</p>
     <h2>How long we keep it</h2>
@@ -40,13 +40,13 @@ export const Terms: React.FC = () => (
   <LegalPage eyebrow="TERMS" title="Terms and Conditions" description="The plain terms for using thepsychicstudio.com and buying a digital reading from The Psychic Studio.">
     <p>These terms govern thepsychicstudio.com and the readings sold here. By using the site or ordering a reading, you accept them. They are short on purpose.</p>
     <h2>What we sell</h2>
-    <p>The Psychic Studio sells digital tarot and psychic readings. You can inquire by email or use domestic INR checkout when available. After verified payment, the studio manually prepares your PDF and emails it to the address supplied, usually within 24 hours and within a maximum of 72 hours. The site also offers free content: daily horoscopes, card meanings, a free tarot draw and the journal.</p>
+    <p>The Psychic Studio sells digital tarot and psychic readings. You can inquire by email or pay securely at checkout, in US dollars. After verified payment, the studio manually prepares your PDF and emails it to the address supplied, usually within 24 hours and within a maximum of 72 hours. The site also offers free content: daily horoscopes, card meanings, a free tarot draw and the journal.</p>
     <h2>What a reading is, and is not</h2>
     <p>A reading is a reflective and entertainment service. It is not medical, psychological, legal or financial advice, and it never replaces a qualified professional. No reading can guarantee another person's feelings, a date, or any future outcome. If you face a health, legal or money emergency, contact a professional, not a tarot reader.</p>
     <h2>Who can order</h2>
     <p>You must be 18 or older to buy a reading.</p>
     <h2>Prices and payment</h2>
-    <p>The general catalog shows US-dollar reference prices. Domestic checkout shows a separate final INR total before payment through Razorpay. International checkout is not available. Payment is completed before your reading is prepared. We do not store your payment card details on this website.</p>
+    <p>The general catalog shows US-dollar reference prices. Checkout shows the final total in US dollars before payment through Razorpay. Your card issuer may show the charge in your own currency. Payment is completed before your reading is prepared. We do not store your payment card details on this website.</p>
     <h2>Delivery</h2>
     <p>Your personalised PDF is prepared manually and emailed to the address you give us, usually within 24 hours and no later than 72 hours after verified payment. Check your spam folder if it has not arrived within 72 hours, then write to us at <a href={`mailto:${EMAIL}`}>{EMAIL}</a> and we will resend it. If you gave us a wrong email address, tell us and we will fix it.</p>
     <h2>Refunds</h2>

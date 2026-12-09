@@ -4,8 +4,8 @@ export function notificationDraft(kind,{orderReference,amountMinor,currency,acce
  if(typeof orderReference!=='string'||!/^[a-f0-9-]{36}$/.test(orderReference))throw new CheckoutError('invalid_input');
  const ref=orderReference.slice(0,8).toUpperCase();
  if(kind==='order_received'){
-  if(!Number.isSafeInteger(amountMinor)||amountMinor<1||currency!=='INR')throw new CheckoutError('invalid_input');
-  return {subject:`Order ${ref}: payment received`,text:`We received your payment of ${new Intl.NumberFormat('en-IN',{style:'currency',currency}).format(amountMinor/100)}. Your order reference is ${ref}.\n\nWe will email you when your private reading is ready. To ask about your order, reply to this email.\n\nThe Psychic Studio`};
+  if(!Number.isSafeInteger(amountMinor)||amountMinor<1||!['USD','INR'].includes(currency))throw new CheckoutError('invalid_input');
+  return {subject:`Order ${ref}: payment received`,text:`We received your payment of ${new Intl.NumberFormat(currency==='INR'?'en-IN':'en-US',{style:'currency',currency}).format(amountMinor/100)}. Your order reference is ${ref}.\n\nWe will email you when your private reading is ready. To ask about your order, reply to this email.\n\nThe Psychic Studio`};
  }
  if(!['reading_ready','access_requested'].includes(kind))throw new CheckoutError('invalid_input');
  let url;try{url=new URL(accessUrl);}catch{throw new CheckoutError('invalid_input');}

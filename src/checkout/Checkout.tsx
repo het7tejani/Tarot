@@ -1,4 +1,4 @@
-import React,{useEffect,useMemo,useState} from 'react';
+import React,{useEffect,useState} from 'react';
 import {Link,useParams} from 'react-router-dom';
 import {ETSY_LISTINGS} from '../data/etsyListings';
 import './checkout.css';
@@ -10,12 +10,11 @@ export default function Checkout(){
  const {slug}=useParams();const product=ETSY_LISTINGS.find(p=>p.slug===slug);
  const [catalog,setCatalog]=useState<any>(null),[currency,setCurrency]=useState<Cur>('USD'),[order,setOrder]=useState<any>(null),[message,setMessage]=useState(''),[failure,setFailure]=useState(''),[busy,setBusy]=useState(false),[confirming,setConfirming]=useState(false),[loaded,setLoaded]=useState(false);
  async function refresh(){try{const r=await fetch('/api/checkout/status');if(r.ok){const o=(await r.json()).order;setOrder(o);if(o?.currency)setCurrency(o.currency);return o}}catch{}return null}
- useEffect(()=>{(async()=>{const o=await refresh();try{const r=await fetch('/api/checkout/catalog?slug='+encodeURIComponent(slug||''));if(!r.ok)throw 0;const c=await r.json();setCatalog(c);if(!o)setCurrency(c.defaultCurrency)}catch{setMessage('Checkout is not available right now. No payment has been started.')}setLoaded(true)})()},[slug]);
+ useEffect(()=>{(async()=>{const o=await refresh();try{const r=await fetch('/api/checkout/catalog?slug='+encodeURIComponent(slug||''));if(!r.ok)throw 0;const c=await r.json();setCatalog(c);if(!o)setCurrency('USD')}catch{setMessage('Checkout is not available right now. No payment has been started.')}setLoaded(true)})()},[slug]);
  const prices=catalog?.products?.[0]?.prices||{};const locked=!!order&&order.payment_status==='pending';
  const amount:number|undefined=locked?order.amount_minor:prices[currency];const money=amount?fmt(amount,currency):'';
  const paid=order?.payment_status==='paid';
- const currencies:Cur[]=useMemo(()=>(catalog?.currencies||[]).filter((c:string)=>prices[c]),[catalog]);
- if(!product)return <div className="checkout-shell checkout-live"><p style={{padding:40}}>Reading not found. <Link to="/shop">See all readings</Link></p></div>;
+  if(!product)return <div className="checkout-shell checkout-live"><p style={{padding:40}}>Reading not found. <Link to="/shop">See all readings</Link></p></div>;
  async function loadScript(){if(window.Razorpay)return;await new Promise<void>((ok,no)=>{const s=document.createElement('script');s.src='https://checkout.razorpay.com/v1/checkout.js';s.onload=()=>ok();s.onerror=()=>no(Error('The secure payment window could not load. Check your connection and try again. You have not been charged.'));document.head.appendChild(s)})}
  async function openPayment(created:any,prefill?:{name?:string;email?:string}){
   await loadScript();
@@ -31,7 +30,6 @@ export default function Checkout(){
  async function resume(){setBusy(true);setFailure('');setMessage('Checking your order. No new order will be created.');try{const r=await fetch('/api/checkout/resume',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'});const c=await r.json();if(!r.ok)throw Error('We could not reopen this payment. Please contact the studio with your order number.');await refresh();if(c.status==='paid'){setMessage('');return}if(c.status==='confirmation_pending'){setMessage('Your payment is still being confirmed. Do not pay again.');return}setMessage('');await openPayment(c,{name:order?.customer_name,email:order?.customer_email})}catch(err){setMessage(err instanceof Error?err.message:'Unable to reopen payment.')}finally{setBusy(false)}}
 
  const summary=<aside className="co-summary" aria-label="Order summary"><div className="co-product"><img src={product.img.replace(/\.webp$/,"-400.webp")} alt="" width={84} height={84}/><div><p className="co-eyebrow">Digital reading</p><h2>{product.title}</h2></div></div>
-  {currencies.length>1&&!locked&&!paid&&<div className="co-currency" role="group" aria-label="Currency"><span>Currency</span><div>{currencies.map(c=><button type="button" key={c} aria-pressed={currency===c} className={currency===c?'on':''} onClick={()=>setCurrency(c)}>{c==='USD'?'USD $':'INR ₹'}</button>)}</div></div>}
   <dl className="co-lines"><div><dt>Personal PDF reading</dt><dd>{money||'...'}</dd></div><div className="co-total"><dt>Total today ({currency})</dt><dd>{money||'...'}</dd></div></dl>
   <ul className="co-facts"><li><b>PDF by email</b> within 24 hours, 72 hours at most.</li><li><b>Prepared by hand</b> for your question, never automated.</li><li><b>Full refund</b> if it is not delivered within 72 hours. <Link to="/refund-policy">Refund policy</Link></li></ul></aside>;
 
@@ -49,7 +47,7 @@ export default function Checkout(){
   <label>Your question<textarea name="question" required minLength={5} maxLength={4000} rows={4} placeholder="What would you like clarity on?"/><small>No passwords or account numbers.</small></label>
   <label className="co-check"><input name="agree" type="checkbox" required/><span>I am 18 or older. I agree to the <Link to="/terms">terms</Link>, <Link to="/privacy-policy">privacy policy</Link> and <Link to="/refund-policy">refund policy</Link>. Readings are for reflection and entertainment.</span></label>
   {failure&&<p className="co-error" role="alert">{failure}</p>}{message&&<p className="co-info" role="status">{message}</p>}
-  <div className="co-paybar"><button className="co-pay" disabled={busy||confirming||!amount||!loaded}>{busy?'Opening secure payment...':amount?`Pay ${money} securely`:'Loading price...'}</button><p className="co-trust">Secured by Razorpay. Visa, Mastercard, Amex{currency==='INR'?', UPI and net banking':''} accepted. Your bank may show this as an international charge.</p></div></form></>}
+  <div className="co-paybar"><button className="co-pay" disabled={busy||confirming||!amount||!loaded}>{busy?'Opening secure payment...':amount?`Pay ${money} securely`:'Loading price...'}</button><p className="co-trust">Secured by Razorpay. Visa, Mastercard and Amex accepted. Prices are in US dollars. Your bank may convert the charge to your own currency and show it as an international payment.</p></div></form></>}
  </section>{summary}</main>
  <footer className="checkout-footer">Questions or payment trouble? <a href="mailto:contact.thepsychicstudio@gmail.com">Contact the studio</a></footer></div>;
 }

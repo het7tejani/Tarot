@@ -1,12 +1,12 @@
 import {checkoutConfig} from '../../../checkout/lib/config.mjs';
-import {priceFor,defaultCurrency,CURRENCIES} from '../../../checkout/lib/pricing.mjs';
+import {priceFor,CURRENCIES} from '../../../checkout/lib/pricing.mjs';
 import {allowRequest} from '../../../checkout/lib/rate-limit.mjs';
 import {randomUUID,createHash} from 'node:crypto';
 import {ETSY_LISTINGS} from '../../../src/data/etsyListings.ts';
 import {validateCustomer,opaqueToken,CheckoutError} from '../../../checkout/lib/payment.mjs';
 import {createGatewayOrder} from '../../../checkout/lib/gateway.mjs';
 import {json,sameOrigin,jsonBody,safeError} from '../../../checkout/lib/http.mjs';
-export async function createOrder({request,env},market='usd'){
+export async function createOrder({request,env}){
  let accessCookie;
  try{
   const {keyId,mode,currencies}=checkoutConfig(env);sameOrigin(request);
@@ -14,7 +14,7 @@ export async function createOrder({request,env},market='usd'){
   if(!await allowRequest(env,request,'checkout-create',5))return json({error:'try_later'},429);
   const input=await jsonBody(request);const customer=validateCustomer(input);
   // Currency is a choice, not a price. The amount below always comes from the server tables.
-  const currency=market==='domestic'?'INR':(input.currency===undefined?defaultCurrency(request,currencies):input.currency);
+  const currency=input.currency===undefined?'USD':input.currency;
   if(!CURRENCIES.includes(currency)||!currencies.includes(currency))throw new CheckoutError('invalid_input');
   if(!/^[a-f0-9-]{36}$/.test(input.requestId||''))throw new CheckoutError('invalid_input');
   const product=ETSY_LISTINGS.find(item=>item.slug===input.slug);if(!product)throw new CheckoutError('unknown_product');

@@ -6,7 +6,7 @@ const r=spawnSync(wrangler,['pages','functions','build','cf-functions','--outdir
 if(r.status!==0)process.exit(r.status||1);
 writeFileSync('dist/_routes.json',JSON.stringify({version:1,include:['/*'],exclude:[]}));
 const worker=readFileSync('dist/_worker.js/index.js','utf8');
-for(const required of ['create-domestic','manual-complete','orders-owner','domestic-catalog'])if(!worker.includes(required))throw Error('Missing checkout route: '+required);
+for(const required of ['api/checkout/catalog','manual-complete','orders-owner','webhook'])if(!worker.includes(required))throw Error('Missing checkout route: '+required);
 const sitemap=readFileSync('dist/sitemap.xml','utf8');if((sitemap.match(/<loc>/g)||[]).length<380)throw Error('Incomplete sitemap');
 if(!existsSync('dist/orders.html'))throw Error('Missing owner shell');
 console.log('Release artifact includes checkout worker, full privacy boundary and public sitemap.');

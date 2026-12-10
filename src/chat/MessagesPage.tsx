@@ -58,7 +58,9 @@ export default function MessagesPage() {
 
   useEffect(() => {
     call('/api/chat/session')
-      .then(() => {
+      .then((data) => {
+        const who = (data as {email?: string}).email;
+        if (who) setEmail(who);
         setStage('chat');
         return load(true);
       })

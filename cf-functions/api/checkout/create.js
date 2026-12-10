@@ -1,6 +1,6 @@
 import {checkoutConfig} from '../../../checkout/lib/config.mjs';
 import {priceFor,CURRENCIES} from '../../../checkout/lib/pricing.mjs';
-import {allowRequest} from '../../../checkout/lib/rate-limit.mjs';
+import {allowRequest,allowKey} from '../../../checkout/lib/rate-limit.mjs';
 import {randomUUID,createHash} from 'node:crypto';
 import {ETSY_LISTINGS} from '../../../src/data/etsyListings.ts';
 import {validateCustomer,opaqueToken,CheckoutError} from '../../../checkout/lib/payment.mjs';
@@ -13,6 +13,9 @@ export async function createOrder({request,env}){
   // A deployed rate limiter and abuse controls are required before enabling even a shared test preview.
   if(!await allowRequest(env,request,'checkout-create',5))return json({error:'try_later'},429);
   const input=await jsonBody(request);const customer=validateCustomer(input);
+  // Per-email and whole-shop caps on top of the per-IP limit: each accepted attempt creates a real gateway order.
+  if(!await allowKey(env,'checkout-create-email',customer.email,3))return json({error:'try_later'},429);
+  if(!await allowKey(env,'checkout-create-daily','all',60,Date.now(),86400000))return json({error:'try_later'},429);
   // Currency is a choice, not a price. The amount below always comes from the server tables.
   const currency=input.currency===undefined?'USD':input.currency;
   if(!CURRENCIES.includes(currency)||!currencies.includes(currency))throw new CheckoutError('invalid_input');

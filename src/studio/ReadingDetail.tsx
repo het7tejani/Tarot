@@ -5,6 +5,7 @@ import { Layout } from './Layout';
 import { SEOHead } from '../components/SEOHead';
 import { TarotArtwork } from '../components/TarotArtwork';
 import { ETSY_LISTINGS } from '../data/etsyListings';
+import { saleInfo, usd, pct } from '../data/salePrice';
 import './reading-etsy.css';
 import {ReadingGallery} from '../components/ReadingGallery';
 import { trackStudioEvent } from '../analytics';
@@ -28,11 +29,11 @@ export const ReadingDetail: React.FC = () => {
   </div>
   <div className="ez-right">
    <h1 className="ez-title">{r.title}</h1>
-   <p className="ez-price"><b>${r.price}</b> <span>USD</span></p>
+   <p className="ez-price">{(()=>{const q=saleInfo(r.price);return <><b className={q.percent?"ez-sale":""}>{usd(q.cents)}</b> <span>USD</span>{q.compareAtCents&&<s className="ez-was">{usd(q.compareAtCents)}</s>}{q.percent&&<em className="ez-off">({pct(q.percent!)})</em>}</>})()}</p>
    <p className="ez-sub">Digital download. No shipping, nothing to wait for at the door.</p>
    <p className="ez-shop"><Link to="/shop">The Psychic Studio</Link></p>
    <p className="ez-check"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" strokeWidth="2"/></svg>Full refund if your PDF is not delivered within 72 hours</p>
-   <section className="ez-buy" aria-label="Order this reading"><a className="ez-add ez-order" href={`/checkout/${r.slug}`}>Order this reading, ${r.price}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours. Pay securely by card with Razorpay.</p></section><a className="ez-stk" href={`/checkout/${r.slug}`}>Order this reading, ${r.price}</a>
+   <section className="ez-buy" aria-label="Order this reading"><a className="ez-add ez-order" href={`/checkout/${r.slug}`}>Order this reading, {usd(saleInfo(r.price).cents)}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours. Pay securely by card with Razorpay.</p></section><a className="ez-stk" href={`/checkout/${r.slug}`}>Order this reading, {usd(saleInfo(r.price).cents)}</a>
    <details className="ez-acc" open={wide} onToggle={e=>{if(!(e.target as HTMLDetailsElement).open&&wide)setWide(false)}}><summary>Item details</summary>
     <h3>Highlights</h3><ul className="ez-hl"><li>Made by <b>The Psychic Studio</b>, by hand</li><li>Digital download: a personal PDF sent by email</li><li>Delivered within 24 hours, 72 hours at most</li><li>Reading focus: {r.focus}</li></ul>
     <p>{r.intro}</p><p>{r.description} It centers on {r.focus}: a reflective conversation starter built around your own question, not a prediction of events or of what another person feels.</p>

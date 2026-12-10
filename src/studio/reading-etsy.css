@@ -77,3 +77,4 @@
 .ez-stk{display:none;text-align:center;color:#fff!important;text-decoration:none;font:700 16px Arial,sans-serif}
 @media(max-width:900px){.ez-stk{display:block;position:fixed;left:12px;right:12px;bottom:12px;width:auto;height:auto!important;padding:14px;border-radius:999px;background:#2b3a2f;border:0;z-index:30;box-sizing:border-box}}
 @media(min-width:901px){.ez-stk{display:none}}
+.ez-sale{color:#2f6b3a}.ez-was{margin-left:8px;color:#595959;font-size:16px}.ez-off{margin-left:6px;font-style:normal;color:#2f6b3a;font-size:14px}

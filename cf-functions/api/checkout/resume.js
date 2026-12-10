@@ -12,6 +12,7 @@ export async function onRequestPost({request,env}){try{
  if(!token||!/^[A-Za-z0-9_-]{43}$/.test(token))throw new CheckoutError('not_found');
  const order=await env.ORDER_DB.prepare('SELECT o.* FROM orders o JOIN access_tokens t ON t.order_id=o.id WHERE t.token_hash=? AND t.expires_at>? AND t.consumed_at IS NULL').bind(createHash('sha256').update(token).digest('hex'),Date.now()).first();
  if(!order)throw new CheckoutError('not_found');
+ if(order.currency!=='USD')throw new CheckoutError('not_found');
  if(order.payment_status==='paid')return json({status:'paid'});
  if(order.payment_status!=='pending'||!/^order_[A-Za-z0-9]+$/.test(order.gateway_order_id||''))throw new CheckoutError('invalid_state');
  const remote=await gateway(env,'/orders/'+order.gateway_order_id);

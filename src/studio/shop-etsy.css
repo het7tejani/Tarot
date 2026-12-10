@@ -49,3 +49,14 @@
 .es-pager button:disabled{opacity:.35;cursor:default}
 .es-pager .es-gap{color:var(--es-mute);padding:0 2px;font:600 16px Arial,sans-serif}
 @media(max-width:600px){.es-pager{gap:7px}.es-pager button{min-width:40px;height:40px;font-size:15px}}
+.es-policies{margin-top:44px}
+.es-polrow{display:grid;grid-template-columns:250px minmax(0,1fr);gap:34px;padding:26px 0;border-top:1px solid var(--es-line)}
+.es-polrow:first-child{border-top:0;padding-top:0}
+.es-polrow h2{font:400 26px Georgia,serif;margin:0 0 6px}
+.es-polrow h3{font:600 16px Arial,sans-serif;margin:2px 0 0;color:var(--es-ink)}
+.es-pollast{color:var(--es-mute);font-size:13px;margin:0}
+.es-polbody{color:var(--es-ink);font-size:15px;line-height:1.65;max-width:640px}
+.es-polbody p{margin:0 0 10px}
+.es-polbody p:last-child{margin-bottom:0}
+.es-cards{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+@media(max-width:700px){.es-polrow{grid-template-columns:1fr;gap:6px;padding:20px 0}.es-polrow h2{font-size:22px}.es-polrow h3{font-size:15px}.es-polbody{font-size:14px}}

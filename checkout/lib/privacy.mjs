@@ -12,3 +12,20 @@ export function privateHeaders(response){
  headers.delete('Content-Security-Policy-Report-Only');
  return new Response(response.body,{status:response.status,statusText:response.statusText,headers});
 }
+// Public pages carry the header set the site ran with on Vercel: enforced CSP (same allowlist as
+// cf-deploy-assets/_headers), clickjacking denial, HSTS and no MIME sniffing. Applied in the Pages
+// middleware because a Pages _headers file is not part of the build output and would also compete
+// with the private checkout CSP. Private routes keep their own stricter set and are never touched.
+export const PUBLIC_CSP="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://scripts.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://www.googletagmanager.com https://www.clarity.ms https://*.clarity.ms https://api.github.com; font-src 'self' data:; frame-src https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; object-src 'none'; report-uri /api/csp-report";
+const NULL_BODY_STATUS=new Set([101,204,205,304]);
+export function publicHeaders(response){
+ const headers=new Headers(response.headers);
+ headers.set('X-Content-Type-Options','nosniff');
+ headers.set('X-Frame-Options','DENY');
+ headers.set('Referrer-Policy','strict-origin-when-cross-origin');
+ headers.set('Permissions-Policy','camera=(), microphone=(), geolocation=()');
+ headers.set('Strict-Transport-Security','max-age=63072000; includeSubDomains');
+ if((headers.get('Content-Type')||'').startsWith('text/html')&&!headers.has('Content-Security-Policy'))headers.set('Content-Security-Policy',PUBLIC_CSP);
+ const body=NULL_BODY_STATUS.has(response.status)?null:response.body;
+ return new Response(body,{status:response.status,statusText:response.statusText,headers});
+}

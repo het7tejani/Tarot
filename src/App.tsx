@@ -3,6 +3,7 @@ import {SEO_ROUTE_PATHS} from './data/seoRoutePaths';
 import {Routes, Route, Navigate} from 'react-router-dom';
 const Checkout=lazy(()=>import('./checkout/Checkout'));
 const Orders=lazy(()=>import('./checkout/Orders'));
+const MessagesPage=lazy(()=>import('./chat/MessagesPage'));
 const CheckoutTest=lazy(()=>import('./checkout/CheckoutTest'));
 const OrdersTest=lazy(()=>import('./checkout/OrdersTest'));
 const OrdersPreview=lazy(()=>import('./checkout/OrdersPreview'));
@@ -26,6 +27,7 @@ export default function App(){return <Suspense fallback={null}><Routes>
 <Route path="/readings/:slug" element={<ReadingDetail/>}/><Route path="/about" element={<About/>}/><Route path="/faq" element={<Faq/>}/><Route path="/contact" element={<Contact/>}/>
 <Route path="/checkout/:slug" element={<Checkout/>}/>
 <Route path="/orders" element={<Orders/>}/>
+<Route path="/messages" element={<MessagesPage/>}/>
 <Route path="/checkout-test/:slug" element={<CheckoutTest/>}/>
 <Route path="/orders-test" element={<OrdersTest/>}/>
 <Route path="/orders-preview" element={<OrdersPreview/>}/>

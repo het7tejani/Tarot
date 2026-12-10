@@ -44,6 +44,7 @@ write('/admin', shell('Admin | The Psychic Studio', 'Private admin area.'));
 // Explicit private shells prevent public-page hydration and false canonical metadata.
 const privateShell=(title)=>shell(title,'Private reading order area.').replace(/<script[^>]+src="\/studio-(?:tag-manager|consent)\.js"[^>]*><\/script>/g,'').replace(/<link[^>]+href="\/studio-consent\.css"[^>]*>/g,'');
 write('/orders',privateShell('Owner orders | The Psychic Studio'));
+write('/messages',privateShell('Messages | The Psychic Studio'));
 const listingSource=fs.readFileSync(path.join(root,'src/data/etsyListings.ts'),'utf8');
 for(const match of listingSource.matchAll(/"slug":\s*"([^"]+)"/g))write('/checkout/'+match[1],privateShell('Reading checkout | The Psychic Studio'));
 

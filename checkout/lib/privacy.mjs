@@ -1,5 +1,5 @@
-export const PRIVATE_ROUTE=/^\/(?:checkout|orders)(?:\/|$)/;
-export const PRIVATE_API=/^\/api\/(?:checkout|orders-owner)(?:\/|$)/;
+export const PRIVATE_ROUTE=/^\/(?:checkout|orders|messages)(?:\/|$)/;
+export const PRIVATE_API=/^\/api\/(?:checkout|orders-owner|chat)(?:\/|$)/;
 export const TEST_ROUTE=/^\/(?:checkout-test|orders-test|checkout-preview|orders-preview)(?:\/|$)/;
 // Private responses must not inherit public caching, referrers, indexing or analytics CSP.
 // Gateway-domain allowances still require hosted Checkout validation before launch.

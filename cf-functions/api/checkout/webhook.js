@@ -5,9 +5,11 @@ import {gateway} from '../../../checkout/lib/gateway.mjs';
 import {json,boundedBody,safeError} from '../../../checkout/lib/http.mjs';
 import {reconcileCaptured} from '../../../checkout/lib/reconcile.mjs';
 import {findOrRecoverOrder} from '../../../checkout/lib/recover-order.mjs';
+import {drainOutbox} from '../../../checkout/lib/outbox-drain.mjs';
 import {ETSY_LISTINGS} from '../../../src/data/etsyListings.ts';
 const HANDLED=['payment.captured','order.paid','payment.failed','refund.created','refund.processed','payment.dispute.created'];
-export async function onRequestPost({request,env}){
+export async function onRequestPost(context){
+ const {request,env}=context;
  try{
   checkoutConfig(env,{allowPaused:true});
   const raw=await boundedBody(request,65536);
@@ -40,6 +42,8 @@ export async function onRequestPost({request,env}){
    if(result.action==='exception'){state='exception';reason='payment_exception';}
   }
   await env.ORDER_DB.prepare('UPDATE gateway_events SET processed_at=?,state=?,reason=? WHERE event_id=?').bind(Date.now(),state,reason,eventId).run();
+  // Confirmation and owner alert go out after the response; a failed send stays queued for retry.
+  if(state==='processed')context.waitUntil?.(drainOutbox(env).catch(()=>{}));
   return json({received:true});
  }catch(error){return safeError(error);}
 }

@@ -21,3 +21,10 @@ Isolated Test project and static design-review deployment. Production storefront
 - No financial terms, paid resources, actual payments or customer emails approved by this work.
 
 See IMPLEMENTATION-NEXT.md and TEST-RESULTS.md for bounded evidence and fixture IDs.
+
+## Order email path, 10 December 2026
+
+- `checkout/lib/email.mjs` sends through Resend (free tier) over HTTPS. `checkout/lib/outbox-drain.mjs` drains `notification_outbox` with the existing lease and backoff, so a send happens once and a failure is retried, never lost.
+- Two rows are queued when a capture wins: `order_received` to the buyer and `owner_alert` to the shop. The webhook drains after it responds (`waitUntil`), and `POST /api/orders-owner/drain` lets the owner retry by hand.
+- Fails closed: with `RESEND_API_KEY`, `ORDER_EMAIL_FROM` or `ORDER_ALERT_TO` missing, nothing is sent and rows stay pending. No code change is needed to switch it on.
+- Rate caps: `checkout-create` stays 5 per 10 minutes per IP; `checkout-create-email` allows 3 per hour per address and `checkout-create-daily` allows 60 per 24 hours for the whole shop. All counters store only an HMAC of scope and identifier.

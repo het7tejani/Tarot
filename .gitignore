@@ -10,3 +10,7 @@ dist-ssr/
 
 # local wrangler / miniflare state (never commit)
 .wrangler/
+
+# generated blog image variants (built by scripts/blog-image-sizes.mjs)
+/public/blog-images/*-400.webp
+/public/blog-images/*-800.webp

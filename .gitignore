@@ -7,3 +7,6 @@ coverage/
 .env*
 !.env.example
 dist-ssr/
+
+# local wrangler / miniflare state (never commit)
+.wrangler/

@@ -28,7 +28,7 @@ export const ReadingDetail: React.FC = () => {
   </div>
   <div className="ez-right">
    <h1 className="ez-title">{r.title}</h1>
-   <p className="ez-price">{(()=>{const q=saleInfo(r.price);return <><b className={q.percent?"ez-sale":""}>{usd(q.cents)}</b> <span>USD</span>{q.compareAtCents&&<s className="ez-was">{usd(q.compareAtCents)}</s>}{q.percent&&<em className="ez-off">({pct(q.percent!)})</em>}</>})()}</p>
+   <p className="ez-price">{(()=>{const q=saleInfo(r.price);return <><b className={q.percent?"ez-sale":""}>{usd(q.cents)}</b> <span>USD</span>{q.compareAtCents&&<s className="ez-was">{usd(q.compareAtCents)}</s>}{q.percent&&<em className="ez-off">({pct(q.percent!)} off)</em>}</>})()}</p>
    <p className="ez-sub">Digital download. No shipping, nothing to wait for at the door.</p>
    <p className="ez-shop"><Link to="/shop">The Psychic Studio</Link></p>
    <p className="ez-check"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" strokeWidth="2"/></svg>Full refund if your PDF is not delivered within 72 hours</p>

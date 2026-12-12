@@ -90,3 +90,6 @@
 /* Pacts: discount block reads like an Etsy sale */
 .ez-price .ez-was{color:#595959}
 .ez-price .ez-off{font-style:normal;color:#2f6b3a;font-size:15px}
+
+/* Readings: square frames on a phone so the detail pages are never cropped */
+@media(max-width:900px){.ez-reading-page .ez-main{aspect-ratio:1/1}.ez-reading-page .ez-main>img{object-fit:contain;background:#0d0b0a}}

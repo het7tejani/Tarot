@@ -86,7 +86,7 @@
 .ez-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#c9c6bd;cursor:pointer}
 .ez-dots button.on{background:#222}
 /* Pacts: on a phone the button comes before the refund line so it lands above the fold, and a sticky pill keeps it in reach */
-@media(max-width:900px){.ez-pact-page .ez-buy{order:5}.ez-pact-page .ez-check{order:6}.ez-pact-page .ez-stk{bottom:76px}}
+@media(max-width:900px){.ez-pact-page .ez-buy{order:5}.ez-pact-page .ez-check{order:6}.ez-pact-page .ez-crumbs{display:none}}
 /* Pacts: discount block reads like an Etsy sale */
 .ez-price .ez-was{color:#595959}
 .ez-price .ez-off{font-style:normal;color:#2f6b3a;font-size:15px}

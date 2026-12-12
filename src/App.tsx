@@ -14,6 +14,7 @@ const Home=lazy(()=>import('./studio/Home').then(m=>({default:m.Home})));
 const Shop=lazy(()=>import('./studio/Shop').then(m=>({default:m.Shop})));
 const page=(key:string)=>lazy(()=>import('./studio/Pages').then(m=>({default:(m as any)[key]})));
 const ReadingDetail=lazy(()=>import('./studio/ReadingDetail').then(m=>({default:m.ReadingDetail})));
+const PactDetail=lazy(()=>import('./studio/PactDetail').then(m=>({default:m.PactDetail})));
 const About=page('About'),Contact=page('Contact'),Blog=page('Blog'),BlogPost=page('BlogPostPage'),Faq=page('Faq');
 const Free=lazy(()=>import('./pages/FreeTarotPage').then(m=>({default:m.FreeTarotPage})));
 const NotFound=page('NotFound');
@@ -25,7 +26,7 @@ const Seo=lazy(()=>import('./pages/SeoPage').then(m=>({default:m.SeoPage})));
 const Layout=lazy(()=>import('./studio/Layout').then(m=>({default:m.Layout})));
 export default function App(){return <Suspense fallback={null}><Routes>
 <Route path="/" element={<Home/>}/><Route path="/shop" element={<Shop/>}/><Route path="/readings" element={<Navigate to="/shop" replace/>}/>
-<Route path="/readings/:slug" element={<ReadingDetail/>}/><Route path="/about" element={<About/>}/><Route path="/faq" element={<Faq/>}/><Route path="/contact" element={<Contact/>}/>
+<Route path="/readings/:slug" element={<ReadingDetail/>}/><Route path="/pacts/:slug" element={<PactDetail/>}/><Route path="/about" element={<About/>}/><Route path="/faq" element={<Faq/>}/><Route path="/contact" element={<Contact/>}/>
 <Route path="/checkout/:slug" element={<Checkout/>}/>
 <Route path="/orders" element={<OwnerRoute/>}/>
 <Route path="/messages" element={<MessagesPage/>}/>

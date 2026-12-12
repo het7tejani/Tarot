@@ -79,16 +79,9 @@
 @media(min-width:901px){.ez-stk{display:none}}
 .ez-sale{color:#2f6b3a}.ez-was{margin-left:8px;color:#595959;font-size:16px}.ez-off{margin-left:6px;font-style:normal;color:#2f6b3a;font-size:14px}
 
-/* Pacts: item details in their own band under the gallery */
-.ez-details-band{margin-top:44px;border-top:1px solid var(--ez-line);padding-top:26px}
-.ez-details-band>h2{font:400 26px Georgia,serif;margin:0 0 18px}
-.ez-details-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;align-items:start}
-.ez-details-grid .ez-acc{border-top:0;padding-top:0;margin-top:0}
-.ez-details-grid .ez-acc summary{font:700 12px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ez-accent)}
-.ez-details-grid .ez-acc summary::after{display:none}
-@media(max-width:1000px){
- .ez-details-grid{grid-template-columns:1fr;gap:0}
- .ez-details-grid .ez-acc{border-top:1px solid var(--ez-line);padding:14px 0}
- .ez-details-grid .ez-acc summary::after{display:block;content:'+'}
- .ez-details-band{margin:32px 16px 0}
-}
+/* Pacts: square artwork, never cropped (titles are baked into the images) */
+.ez-pact-page .ez-main{aspect-ratio:1/1}
+@media(max-width:900px){.ez-pact-page .ez-main{aspect-ratio:1/1;border-radius:0}.ez-pact-page .ez-main>img{object-fit:contain;background:#0d0b0a}}
+/* Pacts: mobile gallery dots */
+.ez-dots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#c9c6bd;cursor:pointer}
+.ez-dots button.on{background:#222}

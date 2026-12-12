@@ -18,6 +18,13 @@ export function generateSitemap(root) {
     const date = frontmatter?.[1].match(/^date:\s*["']?(\d{4}-\d{2}-\d{2})["']?\s*$/m)?.[1] || null;
     urls.set(`https://thepsychicstudio.com/blog/${slug}`, date);
   }
+  // Pacts: public product pages. Digital pacts only; the physical ones are hidden until SHOW_PHYSICAL_PACTS is on.
+  const pactsSource = fs.readFileSync(path.join(root, 'src/data/pacts.ts'), 'utf8');
+  for (const chunk of pactsSource.split('{ no:').slice(1)) {
+    const slug = chunk.match(/slug:\s*'([^']+)'/)?.[1];
+    const kind = chunk.match(/kind:\s*'(digital|physical)'/)?.[1];
+    if (slug && kind === 'digital') urls.set(`https://thepsychicstudio.com/pacts/${slug}`, null);
+  }
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + [...urls].map(([url, lastmod]) => `<url><loc>${escapeXml(url)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n';
 }

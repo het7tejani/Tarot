@@ -24,7 +24,7 @@ export const siteSchemas = (pathname: string, pageName: string): Record<string, 
       const path = '/' + parts.slice(0, i + 1).join('/');
       const last = i === parts.length - 1;
       const name = last && i > 0 ? pageName : SEGMENT_LABELS[seg] || titleCase(seg);
-      items.push({ '@type': 'ListItem', position: i + 2, name, item: `${SITE_ORIGIN}${path === '/readings' ? '/shop' : path}` });
+      items.push({ '@type': 'ListItem', position: i + 2, name, item: `${SITE_ORIGIN}${path === '/readings' || path === '/pacts' ? '/shop' : path}` });
     });
     out.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items });
   }

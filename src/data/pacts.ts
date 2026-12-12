@@ -1,7 +1,10 @@
 // Pacts: a separate product family from the 32 readings. Titles and descriptions come from Het's sheet, verbatim.
 
-// PRICE: change this one constant. It is the only place the pact price is set.
-export const PACT_PRICE_USD = 15;
+// PRICES: these are the only two places a pack price is set.
+// Pact packs (this file): $500 each, settled by Het on 12 Dec.
+export const PACT_PRICE_USD = 500;
+// Non-pact packs (the remaining folders, not built yet): $200 each, settled on 12 Dec.
+export const OTHER_PACK_PRICE_USD = 200;
 
 // The two physical items (No 2 Mammon Wealth Talisman, No 10 Seal of the Seven Djinn Kings) are built but
 // hidden, because the site sells digital downloads only. Flip this to true to show them.

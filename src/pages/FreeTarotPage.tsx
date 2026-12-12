@@ -33,6 +33,7 @@ export const FreeTarotPage: React.FC = () => {
   const [showDeckGallery, setShowDeckGallery] = useState(false);
   const [reflection, setReflection] = useState<string | null>(null);
   const [reflectionLoading, setReflectionLoading] = useState(false);
+  const [reflectionError, setReflectionError] = useState(false);
 
   useEffect(() => {
     // Warm the whole deck once the page is idle so a draw never waits on the network.
@@ -83,6 +84,7 @@ export const FreeTarotPage: React.FC = () => {
       const q = question.trim();
       if (q) {
         setReflection(null);
+        setReflectionError(false);
         setReflectionLoading(true);
         const first = FREE_TAROT_CARDS[chosen[0]];
         const names = chosen.map((i, pos) => `${FREE_TAROT_CARDS[i].name} (${initialTabs[pos]})`).join(', ');
@@ -93,7 +95,7 @@ export const FreeTarotPage: React.FC = () => {
         })
           .then((r) => (r.ok ? r.json() : Promise.reject(new Error('fail'))))
           .then((d) => setReflection(typeof d.reflection === 'string' ? d.reflection : null))
-          .catch(() => setReflection(null))
+          .catch(() => { setReflection(null); setReflectionError(true); })
           .finally(() => setReflectionLoading(false));
       } else {
         setReflection(null);
@@ -232,13 +234,15 @@ export const FreeTarotPage: React.FC = () => {
               </p>
             )}
 
-            {(reflectionLoading || reflection) && (
+            {(reflectionLoading || reflection || reflectionError) && (
               <div className="max-w-2xl mx-auto rounded-3xl border border-[#1f2322]/10 bg-[#f2f5e6] p-6 sm:p-8 text-center">
                 <span className="text-xs uppercase tracking-[.2em] text-[#4a5f27] block mb-3">A reflection for you</span>
                 {reflectionLoading ? (
                   <p className="text-sm text-[#1f2322]/60">Reading your card alongside what you wrote...</p>
-                ) : (
+                ) : reflection ? (
                   <p className="text-[#1f2322]/85 leading-relaxed">{reflection}</p>
+                ) : (
+                  <p className="text-[#1f2322]/85 leading-relaxed">We could not reach the reading just now. Nothing was lost. Try again.</p>
                 )}
               </div>
             )}

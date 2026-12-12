@@ -40,7 +40,7 @@ export const PactDetail: React.FC = () => {
    <p className="ez-sub">Digital download. No shipping, nothing to wait for at the door.</p>
    <p className="ez-shop"><Link to="/shop?section=pacts">The Psychic Studio</Link></p>
    <p className="ez-check"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" strokeWidth="2"/></svg>Full refund if your PDF is not delivered within 72 hours</p>
-   <section className="ez-buy" aria-label="Order this pact"><a className="ez-add ez-order" href={`/checkout/${p.slug}`}>Order this pact, {price}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours. Pay securely by card with Razorpay.</p></section>
+   <section className="ez-buy" aria-label="Order this pact"><a className="ez-add ez-order" href={`/checkout/${p.slug}`}>Order this pact, {price}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours. Pay securely by card with Razorpay. Prices are in US dollars, and your bank may convert the charge to your own currency and show it as an international payment.</p></section>
    <details className="ez-acc" open={wide} onToggle={e=>{if(!(e.target as HTMLDetailsElement).open&&wide)setWide(false)}}><summary>Item details</summary>
     <h3>Highlights</h3><ul className="ez-hl"><li>Made by <b>The Psychic Studio</b>, by hand</li><li>Digital download: a personal PDF sent by email</li><li>Delivered within 24 hours, 72 hours at most</li><li>Full refund if it is not delivered in 72 hours</li></ul>
     <p>{p.description}</p>

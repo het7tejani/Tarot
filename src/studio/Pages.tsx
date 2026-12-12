@@ -39,14 +39,51 @@ export const About: React.FC = () => (
     <p className="st-scope-note">For entertainment and personal reflection. Readings do not replace medical, legal, financial or mental health advice.</p>
   </div></div></Layout>
 );
-export const Contact: React.FC = () => (
+export const Contact: React.FC = () => {
+  const [state, setState] = useState<'idle'|'sending'|'sent'|'failed'|'offline'>('idle');
+  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const data = new FormData(e.currentTarget);
+    setState('sending');
+    try {
+      const r = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: data.get('name'), email: data.get('email'), message: data.get('message') }),
+      });
+      if (r.ok) { setState('sent'); e.currentTarget.reset(); return; }
+      setState(r.status === 503 ? 'offline' : 'failed');
+    } catch { setState('failed'); }
+  };
+  return (
   <Layout><div className="st-page"><div className="wrap">
     <span className="eyebrow">Contact</span><h1>Questions about a reading?</h1>
-    <div className="st-contact-panel st-prose"><p>Email the studio with your question or the reading topic you are interested in. The studio replies personally with the next step, and you can ask anything before you decide.</p>
-      <p><a className="btn" href="mailto:contact.thepsychicstudio@gmail.com">contact.thepsychicstudio@gmail.com</a></p>
-      <p style={{ fontSize: 14 }}>Ordering is handled personally by email. Written readings are delivered by email once your inquiry is confirmed.</p></div>
+    <div className="st-contact-panel st-prose">
+      <p>Ask about a reading topic, a question you are unsure how to put, or an order you have already placed. The studio reads every message and replies by email.</p>
+      <p>Readings are ordered on this site and paid by card. After the order, your written reading arrives by email.</p>
+      {state === 'sent' ? (
+        <p role="status"><b>Your message is on its way.</b> The studio replies by email to the address you gave.</p>
+      ) : (
+        <form onSubmit={submit} style={{ display: 'grid', gap: 14, maxWidth: 560 }}>
+          <label style={{ display: 'grid', gap: 6 }}>Your name
+            <input name="name" required maxLength={120} autoComplete="name" style={{ padding: 12, border: '1px solid #c8b98f', borderRadius: 8, fontSize: 16 }} />
+          </label>
+          <label style={{ display: 'grid', gap: 6 }}>Email for the reply
+            <input name="email" type="email" required maxLength={254} autoComplete="email" style={{ padding: 12, border: '1px solid #c8b98f', borderRadius: 8, fontSize: 16 }} />
+          </label>
+          <label style={{ display: 'grid', gap: 6 }}>Your question
+            <textarea name="message" required minLength={10} maxLength={4000} rows={5} style={{ padding: 12, border: '1px solid #c8b98f', borderRadius: 8, fontSize: 16 }} />
+          </label>
+          <button className="btn" type="submit" disabled={state === 'sending'}>{state === 'sending' ? 'Sending...' : 'Send your question'}</button>
+          {state === 'failed' && <p role="status" style={{ fontSize: 14 }}>That did not send. Please try again, or email <a href="mailto:contact.thepsychicstudio@gmail.com">contact.thepsychicstudio@gmail.com</a>.</p>}
+          {state === 'offline' && <p role="status" style={{ fontSize: 14 }}>The form is not available right now. Please email <a href="mailto:contact.thepsychicstudio@gmail.com">contact.thepsychicstudio@gmail.com</a> and the studio will reply.</p>}
+        </form>
+      )}
+      <p style={{ fontSize: 14 }}>You can also write to <a href="mailto:contact.thepsychicstudio@gmail.com">contact.thepsychicstudio@gmail.com</a> directly.</p>
+    </div>
   </div></div></Layout>
-);
+  );
+};
 export const Blog: React.FC = () => {
   const posts = getBlogPosts().filter((p) => p.published !== false);
   const [category, setCategory] = useState('All stories');

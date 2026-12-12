@@ -5,7 +5,7 @@
 .ez-grid{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:56px;align-items:start}
 .ez-gallery{display:grid;grid-template-columns:62px minmax(0,1fr);gap:24px}
 .ez-thumbs{display:flex;flex-direction:column;gap:8px;max-height:620px;overflow:auto}
-.ez-thumbs button{width:56px;height:56px;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:#eee;cursor:pointer;flex:none}.ez-thumbs button.on{border-color:var(--ez-ink)}.ez-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.ez-thumbs button{width:56px;height:56px;padding:0;border:0;border-radius:6px;overflow:hidden;background:transparent;cursor:pointer;flex:none;box-shadow:inset 0 0 0 2px transparent}.ez-thumbs button.on{box-shadow:inset 0 0 0 2px var(--ez-ink)}.ez-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 .ez-main{position:relative;aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:#eee;max-width:640px}.ez-main>img{width:100%;height:100%;object-fit:cover;display:block}
 .ez-slide{display:flex;flex-direction:column;justify-content:center;gap:10px;height:100%;padding:8px;background:linear-gradient(160deg,#e8efdc,#d6e3c6);color:#2b3a2f}.ez-thumbs .ez-slide{font-size:8px;padding:3px;line-height:1.1;align-items:center;text-align:center}
 .ez-main .ez-slide{padding:12% 14%;gap:18px}.ez-main .ez-slide b{font:700 30px/1.15 Georgia,serif}.ez-main .ez-slide ul{margin:0;padding-left:20px;font-size:20px;line-height:1.5}
@@ -93,3 +93,5 @@
 
 /* Readings: square frames on a phone so the detail pages are never cropped */
 @media(max-width:900px){.ez-reading-page .ez-main{aspect-ratio:1/1}.ez-reading-page .ez-main>img{object-fit:contain;background:#0d0b0a}}
+/* Phones: the dot strip carries the image's dark edge so no white band sits under the picture */
+@media(max-width:900px){.ez-reading-page .ez-dots,.ez-pact-page .ez-dots{background:#0d0b0a}.ez-reading-page .ez-dots i,.ez-reading-page .ez-dots button,.ez-pact-page .ez-dots i,.ez-pact-page .ez-dots button{background:#8f887a}.ez-reading-page .ez-dots i.on,.ez-reading-page .ez-dots button.on,.ez-pact-page .ez-dots i.on,.ez-pact-page .ez-dots button.on{background:#f4ecdc}}

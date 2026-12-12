@@ -14,7 +14,6 @@ export const PactDetail: React.FC = () => {
  const imgs=[...p.images,...(p.extraImages||[])];
  const go=(d:number)=>setI(v=>(v+d+imgs.length)%imgs.length);
  const finalPrice=packPrice(p.slug);const price=usd(finalPrice*100);const was=usd(packCompareAt(p.slug)*100);
- const inquiry=`mailto:contact.thepsychicstudio@gmail.com?subject=${encodeURIComponent('Pact inquiry: '+p.title)}`;
  const idx=PACTS.findIndex(x=>x.slug===p.slug);const more=[1,2,3,4].map(n=>PACTS[(idx+n)%PACTS.length]);const like=[1,2,3,4,5,6].map(n=>PACTS[(idx+n)%PACTS.length]);
  const trim=(s:string,n:number)=>{const c=s.slice(0,n);const sp=c.lastIndexOf(' ');return sp>n*0.6?c.slice(0,sp):c};
  const seoTitle=(()=>{const full=`${p.title} | The Psychic Studio`;if(full.length<=65)return full;if(p.title.length<=65)return p.title;return trim(p.title,65)})();
@@ -42,7 +41,7 @@ export const PactDetail: React.FC = () => {
    <p className="ez-sub">Digital download. No shipping, nothing to wait for at the door.</p>
    <p className="ez-shop"><Link to="/shop?section=pacts">The Psychic Studio</Link></p>
    <p className="ez-check"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" strokeWidth="2"/></svg>Full refund if your PDF is not delivered within 72 hours</p>
-   <section className="ez-buy" aria-label="Order this pact"><a className="ez-add ez-order" href={inquiry}>Enquire about this pact, {price}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours.</p></section>
+   <section className="ez-buy" aria-label="Order this pact"><a className="ez-add ez-order" href={`/checkout/${p.slug}`}>Order this pact, {price}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours. Pay securely by card with Razorpay.</p></section>
    <details className="ez-acc" open={wide} onToggle={e=>{if(!(e.target as HTMLDetailsElement).open&&wide)setWide(false)}}><summary>Item details</summary>
     <h3>Highlights</h3><ul className="ez-hl"><li>Made by <b>The Psychic Studio</b>, by hand</li><li>Digital download: a personal PDF sent by email</li><li>Delivered within 24 hours, 72 hours at most</li><li>Full refund if it is not delivered in 72 hours</li></ul>
     <p>{p.description}</p>

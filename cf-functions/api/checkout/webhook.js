@@ -6,7 +6,7 @@ import {json,boundedBody,safeError} from '../../../checkout/lib/http.mjs';
 import {reconcileCaptured} from '../../../checkout/lib/reconcile.mjs';
 import {findOrRecoverOrder} from '../../../checkout/lib/recover-order.mjs';
 import {drainOutbox} from '../../../checkout/lib/outbox-drain.mjs';
-import {ETSY_LISTINGS} from '../../../src/data/etsyListings.ts';
+import {listProducts} from '../../../checkout/lib/products.mjs';
 const HANDLED=['payment.captured','order.paid','payment.failed','refund.created','refund.processed','payment.dispute.created'];
 export async function onRequestPost(context){
  const {request,env}=context;
@@ -27,7 +27,7 @@ export async function onRequestPost(context){
   if(event.event==='order.paid'){
    // Backup for a missed payment.captured. Order and payment come from the gateway API, not from the signed body.
    const remote=await gateway(env,`/orders/${payment.order_id}`);
-   order=await findOrRecoverOrder(env,remote,ETSY_LISTINGS);
+   order=await findOrRecoverOrder(env,remote,listProducts());
   }else order=await env.ORDER_DB.prepare('SELECT * FROM orders WHERE gateway_order_id=?').bind(payment.order_id).first();
   if(!order)throw new CheckoutError('not_found');
   await env.ORDER_DB.prepare('INSERT OR IGNORE INTO gateway_events(event_id,event_type,gateway_order_id,payment_id,received_at) VALUES(?,?,?,?,?)').bind(eventId,event.event,payment.order_id,payment.id,Date.now()).run();

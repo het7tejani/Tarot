@@ -81,3 +81,10 @@
 .es-deal{font-size:14px}
 .es-banner{background-image:url('/banners/christmas-tall.webp');background-position:center top}
 }
+
+/* Shop: page-turn under the grid, and the totals of every section at the bottom */
+.es-pagerwrap{display:flex;justify-content:center;margin:28px 0 6px}
+.es-totals{margin:38px 0 8px;border-top:1px solid #e6e3da;padding-top:20px}
+.es-totals h2{font-size:18px;margin:0 0 10px;font-weight:700}
+.es-totals-line{font-size:14px;color:#4a4a4a;line-height:1.8;margin:0}
+.es-totals-all{font-size:14px;color:#222;margin:8px 0 0}

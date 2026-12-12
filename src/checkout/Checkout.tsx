@@ -1,13 +1,18 @@
 import React,{useEffect,useState} from 'react';
 import {Link,useParams} from 'react-router-dom';
 import {ETSY_LISTINGS} from '../data/etsyListings';
+import {PACT_LISTINGS,SHOW_PHYSICAL_PACTS} from '../data/pacts';
 import './checkout.css';
 declare global{interface Window{Razorpay:any}}
 type Cur='USD'|'INR';
 const fmt=(minor:number,cur:Cur)=>new Intl.NumberFormat(cur==='INR'?'en-IN':'en-US',{style:'currency',currency:cur}).format(minor/100);
 const STATUS_FAIL="Your payment didn't go through and you were not charged.";
 export default function Checkout(){
- const {slug}=useParams();const product=ETSY_LISTINGS.find(p=>p.slug===slug);
+ const {slug}=useParams();
+ // A pact is bought through this same page, so resolve its slug too. Only the title and the image are used here;
+ // the amount always comes from the catalog and is recomputed again on the server.
+ const pact=PACT_LISTINGS.find(x=>x.slug===slug&&(SHOW_PHYSICAL_PACTS||x.kind==='digital'));
+ const product=ETSY_LISTINGS.find(p=>p.slug===slug)??(pact?{slug:pact.slug,title:pact.title,img:pact.images[0]}:undefined);
  const [catalog,setCatalog]=useState<any>(null),[currency,setCurrency]=useState<Cur>('USD'),[order,setOrder]=useState<any>(null),[message,setMessage]=useState(''),[failure,setFailure]=useState(''),[busy,setBusy]=useState(false),[confirming,setConfirming]=useState(false),[loaded,setLoaded]=useState(false);
  async function refresh(){try{const r=await fetch('/api/checkout/status');if(r.ok){const o=(await r.json()).order;setOrder(o);if(o?.currency)setCurrency(o.currency);return o}}catch{}return null}
  useEffect(()=>{(async()=>{const o=await refresh();try{const r=await fetch('/api/checkout/catalog?slug='+encodeURIComponent(slug||''));if(!r.ok)throw 0;const c=await r.json();setCatalog(c);if(!o)setCurrency('USD')}catch{setMessage('Checkout is not available right now. No payment has been started.')}setLoaded(true)})()},[slug]);

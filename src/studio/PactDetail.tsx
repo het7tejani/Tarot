@@ -31,7 +31,6 @@ export const PactDetail: React.FC = () => {
     </div>
    </div>
    <div className="ez-dots" role="tablist" aria-label="Pact images">{imgs.map((src,n)=><button key={src} type="button" role="tab" aria-selected={n===i} aria-label={`Image ${n+1}`} className={n===i?'on':''} onClick={()=>setI(n)}/>)}</div>
-   <section className="ez-reviews"><h2>Reviews for this pact</h2><p>No reviews yet. Reviews will appear here once buyers leave them.</p></section>
    <section className="ez-seller"><h2>Meet your seller</h2><div className="ez-seller-row"><span className="ez-avatar" aria-hidden="true">PS</span><div><b>The Psychic Studio</b><small>Every pact is prepared by hand for you, never automated.</small></div><Link className="ez-pill" to="/contact">Contact the studio</Link></div></section>
    <section className="ez-more"><div className="ez-more-head"><h2>More from this shop</h2><Link to="/shop?section=pacts">Visit shop</Link></div><div className="ez-more-row">{more.map(x=><Link key={x.slug} to={`/pacts/${x.slug}`}><TarotArtwork src={x.images[0]} alt={x.title} width="200" height="200" loading="lazy"/><b>{usd(packPrice(x.slug)*100)}</b><span>{x.title}</span></Link>)}</div></section>
   </div>

@@ -46,7 +46,7 @@
 .ez-page .ez-left h2{font-size:18px!important}.ez-page .ez-seller h2{font-size:16px!important}
 .ez-page .ez-like h2{font:400 26px Georgia,serif!important}
 .ez-page .ez-acc h3{font-size:15px!important}
-@media(max-width:900px){.ez-grid{display:flex;flex-direction:column}.ez-left{display:contents}.ez-gallery{order:1}.ez-right{order:2}.ez-reviews{order:3}.ez-seller{order:4}.ez-more{order:5}.ez-left section{margin-top:10px}}
+@media(max-width:900px){.ez-grid{display:flex;flex-direction:column}.ez-left{display:contents}.ez-gallery{order:1}.ez-dots{order:2}.ez-right{order:3}.ez-reviews{order:4}.ez-seller{order:5}.ez-more{order:6}.ez-left section{margin-top:10px}}
 .ez-share{display:none}.ez-dots{display:none}
 @media(max-width:900px){
  .ez-wrap{padding:0}.ez-crumbs{padding:10px 16px}
@@ -95,3 +95,7 @@
 @media(max-width:900px){.ez-reading-page .ez-main{aspect-ratio:1/1}.ez-reading-page .ez-main>img{object-fit:contain;background:#0d0b0a}}
 /* Phones: the dot strip carries the image's dark edge so no white band sits under the picture */
 @media(max-width:900px){.ez-reading-page .ez-dots,.ez-pact-page .ez-dots{background:#0d0b0a}.ez-reading-page .ez-dots i,.ez-reading-page .ez-dots button,.ez-pact-page .ez-dots i,.ez-pact-page .ez-dots button{background:#8f887a}.ez-reading-page .ez-dots i.on,.ez-reading-page .ez-dots button.on,.ez-pact-page .ez-dots i.on,.ez-pact-page .ez-dots button.on{background:#f4ecdc}}
+
+/* Product pages: keep the same breathing space under the header on both page types */
+.ez-page .ez-wrap{padding-top:16px}
+@media(max-width:900px){.ez-page .ez-wrap{padding-top:12px}}

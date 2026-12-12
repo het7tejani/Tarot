@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { Layout } from './Layout';
 import { SEOHead } from '../components/SEOHead';
 import { TarotArtwork } from '../components/TarotArtwork';
-import { PACTS, findPact, PACT_PRICE_USD } from '../data/pacts';
+import { PACTS, findPact, packPrice, packCompareAt, PACK_DISCOUNT_PERCENT } from '../data/pacts';
 import { usd } from '../data/salePrice';
 import './reading-etsy.css';
 export const PactDetail: React.FC = () => {
@@ -12,13 +12,13 @@ export const PactDetail: React.FC = () => {
  const [i,setI]=useState(0);
  if(!p)return <Layout><div className="st-page wrap"><h1>Pact not found</h1><Link to="/shop">Explore the shop</Link></div></Layout>;
  const go=(d:number)=>setI(v=>(v+d+p.images.length)%p.images.length);
- const price=usd(PACT_PRICE_USD*100);
+ const finalPrice=packPrice(p.slug);const price=usd(finalPrice*100);const was=usd(packCompareAt(p.slug)*100);
  const inquiry=`mailto:contact.thepsychicstudio@gmail.com?subject=${encodeURIComponent('Pact inquiry: '+p.title)}`;
  const idx=PACTS.findIndex(x=>x.slug===p.slug);const more=[1,2,3,4].map(n=>PACTS[(idx+n)%PACTS.length]);const like=[1,2,3,4,5,6].map(n=>PACTS[(idx+n)%PACTS.length]);
  const trim=(s:string,n:number)=>{const c=s.slice(0,n);const sp=c.lastIndexOf(' ');return sp>n*0.6?c.slice(0,sp):c};
  const seoTitle=(()=>{const full=`${p.title} | The Psychic Studio`;if(full.length<=65)return full;if(p.title.length<=65)return p.title;return trim(p.title,65)})();
  const seoDesc=(()=>{const d=p.description.replace(/\s+/g,' ').trim();if(d.length<=170)return d;const cut=d.slice(0,167);return cut.slice(0,cut.lastIndexOf(' '))+'...'})();
- const serviceSchema={'@context':'https://schema.org','@type':'Product',name:p.title,description:p.description,image:`https://thepsychicstudio.com${p.images[0]}`,brand:{'@type':'Organization',name:'The Psychic Studio'},offers:{'@type':'Offer',price:PACT_PRICE_USD,priceCurrency:'USD',availability:'https://schema.org/InStock'}};
+ const serviceSchema={'@context':'https://schema.org','@type':'Product',name:p.title,description:p.description,image:`https://thepsychicstudio.com${p.images[0]}`,brand:{'@type':'Organization',name:'The Psychic Studio'},offers:{'@type':'Offer',price:finalPrice,priceCurrency:'USD',availability:'https://schema.org/InStock'}};
  return <Layout seo={false}><SEOHead title={seoTitle} description={seoDesc} canonicalUrl={`https://thepsychicstudio.com/pacts/${p.slug}`} ogImage={`https://thepsychicstudio.com${p.images[0]}`} schema={serviceSchema}/>
  <div className="st-page ez-page ez-pact-page"><div className="ez-wrap">
  <nav className="ez-crumbs" aria-label="Breadcrumb"><Link to="/">Home</Link><span>›</span><Link to="/shop">Shop</Link><span>›</span><Link to="/shop">Pacts</Link><span>›</span><span aria-current="page">{p.title}</span></nav>
@@ -34,15 +34,15 @@ export const PactDetail: React.FC = () => {
    <div className="ez-dots" role="tablist" aria-label="Pact images">{p.images.map((src,n)=><button key={src} type="button" role="tab" aria-selected={n===i} aria-label={`Image ${n+1}`} className={n===i?'on':''} onClick={()=>setI(n)}/>)}</div>
    <section className="ez-reviews"><h2>Reviews for this pact</h2><p>No reviews yet. Reviews will appear here once buyers leave them.</p></section>
    <section className="ez-seller"><h2>Meet your seller</h2><div className="ez-seller-row"><span className="ez-avatar" aria-hidden="true">PS</span><div><b>The Psychic Studio</b><small>Every pact is prepared by hand for you, never automated.</small></div><Link className="ez-pill" to="/contact">Contact the studio</Link></div></section>
-   <section className="ez-more"><div className="ez-more-head"><h2>More from this shop</h2><Link to="/shop?section=pacts">Visit shop</Link></div><div className="ez-more-row">{more.map(x=><Link key={x.slug} to={`/pacts/${x.slug}`}><TarotArtwork src={x.images[0]} alt={x.title} width="200" height="200" loading="lazy"/><b>{price}</b><span>{x.title}</span></Link>)}</div></section>
+   <section className="ez-more"><div className="ez-more-head"><h2>More from this shop</h2><Link to="/shop?section=pacts">Visit shop</Link></div><div className="ez-more-row">{more.map(x=><Link key={x.slug} to={`/pacts/${x.slug}`}><TarotArtwork src={x.images[0]} alt={x.title} width="200" height="200" loading="lazy"/><b>{usd(packPrice(x.slug)*100)}</b><span>{x.title}</span></Link>)}</div></section>
   </div>
   <div className="ez-right">
    <h1 className="ez-title">{p.title}</h1>
-   <p className="ez-price"><b>{price}</b> <span>USD</span></p>
+   <p className="ez-price"><b className="ez-sale">{price}</b> <span>USD</span> <s className="ez-was">{was}</s> <em className="ez-off">({PACK_DISCOUNT_PERCENT}% off)</em></p>
    <p className="ez-sub">Digital download. No shipping, nothing to wait for at the door.</p>
    <p className="ez-shop"><Link to="/shop?section=pacts">The Psychic Studio</Link></p>
    <p className="ez-check"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" strokeWidth="2"/></svg>Full refund if your PDF is not delivered within 72 hours</p>
-   <section className="ez-buy" aria-label="Order this pact"><a className="ez-add ez-order" href={inquiry}>Enquire about this pact, {price}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours.</p></section>
+   <section className="ez-buy" aria-label="Order this pact"><a className="ez-add ez-order" href={inquiry}>Enquire about this pact, {price}</a><p className="ez-note">Personal PDF by email within 24 hours (72 hours at most). Full refund if it is not delivered in 72 hours.</p></section><a className="ez-stk" href={inquiry}>Enquire about this pact, {price}</a>
    <details className="ez-acc" open={wide} onToggle={e=>{if(!(e.target as HTMLDetailsElement).open&&wide)setWide(false)}}><summary>Item details</summary>
     <h3>Highlights</h3><ul className="ez-hl"><li>Made by <b>The Psychic Studio</b>, by hand</li><li>Digital download: a personal PDF sent by email</li><li>Delivered within 24 hours, 72 hours at most</li><li>Full refund if it is not delivered in 72 hours</li></ul>
     <p>{p.description}</p>
@@ -57,6 +57,6 @@ export const PactDetail: React.FC = () => {
    </details>
   </div>
  </div>
- <section className="ez-like"><h2>You may also like</h2><div className="ez-like-grid">{like.map(x=><Link key={x.slug} to={`/pacts/${x.slug}`}><TarotArtwork src={x.images[0]} alt={x.title} width="300" height="300" loading="lazy"/><small>Digital download</small><span>{x.title}</span><b>{price}</b></Link>)}</div></section>
+ <section className="ez-like"><h2>You may also like</h2><div className="ez-like-grid">{like.map(x=><Link key={x.slug} to={`/pacts/${x.slug}`}><TarotArtwork src={x.images[0]} alt={x.title} width="300" height="300" loading="lazy"/><small>Digital download</small><span>{x.title}</span><b>{usd(packPrice(x.slug)*100)} <s>{usd(packCompareAt(x.slug)*100)}</s> <i>({PACK_DISCOUNT_PERCENT}% off)</i></b></Link>)}</div></section>
  </div></div></Layout>;
 };

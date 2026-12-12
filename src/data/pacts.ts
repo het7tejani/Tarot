@@ -1,10 +1,32 @@
 // Pacts: a separate product family from the 32 readings. Titles and descriptions come from Het's sheet, verbatim.
 
-// PRICES: these are the only two places a pack price is set.
-// Pact packs (this file): $500 each, settled by Het on 12 Dec.
-export const PACT_PRICE_USD = 500;
-// Non-pact packs (the remaining folders, not built yet): $200 each, settled on 12 Dec.
+// PRICES: every pack shows a 73% discount the way an Etsy listing does.
+// The final price is fixed per pack below (never randomised at load). The struck-through
+// original is computed so the badge reads exactly 73% off: 72 Demons is $500 against $1,852.
+export const PACK_DISCOUNT_PERCENT = 73;
+
+// One line per pack. A new pack needs one entry here.
+export const PACK_PRICES: Record<string, number> = {
+  'pact-with-the-72-demons-of-the-ars-goetia': 500, // the flagship pact, kept at $500 final
+  'mammon-wealth-talisman': 210,
+  'ebony-vow-of-everlasting-union': 205,
+  'papa-legbas-crossroads-pact': 192,
+  'pact-with-lucifer': 218,
+  'dual-infernal-pact-of-belial-and-lucifer': 187,
+  'the-aeonic-prosperity-key': 199,
+  'black-flame-union-ceremony': 213,
+  'seal-of-the-seven-djinn-kings': 216,
+  'akashic-records-reset': 184,
+  'elite-guardian-servitor-army': 208,
+  'karmic-cleansing-ritual': 195,
+  'power-amplification-session': 220,
+  'the-eternal-shield-activation': 190,
+};
+
+// Non-pact packs (the remaining folders, not built yet) follow the same rule.
 export const OTHER_PACK_PRICE_USD = 200;
+export const packPrice = (slug: string, fallback = OTHER_PACK_PRICE_USD) => PACK_PRICES[slug] ?? fallback;
+export const packCompareAt = (slug: string) => Math.round(packPrice(slug) / (1 - PACK_DISCOUNT_PERCENT / 100));
 
 // The two physical items (No 2 Mammon Wealth Talisman, No 10 Seal of the Seven Djinn Kings) are built but
 // hidden, because the site sells digital downloads only. Flip this to true to show them.

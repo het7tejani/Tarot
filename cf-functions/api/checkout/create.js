@@ -1,8 +1,8 @@
 import {checkoutConfig} from '../../../checkout/lib/config.mjs';
-import {priceFor,CURRENCIES} from '../../../checkout/lib/pricing.mjs';
+import {CURRENCIES} from '../../../checkout/lib/pricing.mjs';
+import {findProduct,quoteFor} from '../../../checkout/lib/products.mjs';
 import {allowRequest,allowKey} from '../../../checkout/lib/rate-limit.mjs';
 import {randomUUID,createHash} from 'node:crypto';
-import {ETSY_LISTINGS} from '../../../src/data/etsyListings.ts';
 import {validateCustomer,opaqueToken,CheckoutError} from '../../../checkout/lib/payment.mjs';
 import {createGatewayOrder} from '../../../checkout/lib/gateway.mjs';
 import {json,sameOrigin,jsonBody,safeError} from '../../../checkout/lib/http.mjs';
@@ -20,12 +20,12 @@ export async function createOrder({request,env}){
   const currency=input.currency===undefined?'USD':input.currency;
   if(!CURRENCIES.includes(currency)||!currencies.includes(currency))throw new CheckoutError('invalid_input');
   if(!/^[a-f0-9-]{36}$/.test(input.requestId||''))throw new CheckoutError('invalid_input');
-  const product=ETSY_LISTINGS.find(item=>item.slug===input.slug);if(!product)throw new CheckoutError('unknown_product');
+  const product=findProduct(input.slug);if(!product)throw new CheckoutError('unknown_product');
   const previous=await env.ORDER_DB.prepare('SELECT id FROM orders WHERE client_request_id=?').bind(input.requestId).first();
   // Never issue a second gateway order after an uncertain response. Operator reconciliation must resolve it.
   if(previous)return json({error:'request_already_received'},409);
   const now=Date.now();const id=randomUUID();const token=opaqueToken();
-  const quote=priceFor(product,currency,env);
+  const quote=quoteFor(product,currency,env);
   const order={id,slug:product.slug,...quote};
   await env.ORDER_DB.batch([
    env.ORDER_DB.prepare('INSERT INTO orders(id,client_request_id,product_slug,product_title,amount_minor,currency,customer_name,customer_email,customer_question,customer_dob,terms_version,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)').bind(id,input.requestId,product.slug,product.title,order.amount_minor,order.currency,customer.name,customer.email,customer.question,customer.dateOfBirth||null,mode==='live'?env.ORDER_TERMS_VERSION:'checkout-draft-2026-11-25',now,now),

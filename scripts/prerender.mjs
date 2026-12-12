@@ -47,6 +47,13 @@ write('/orders',privateShell('Owner orders | The Psychic Studio'));
 write('/messages',privateShell('Messages | The Psychic Studio'));
 const listingSource=fs.readFileSync(path.join(root,'src/data/etsyListings.ts'),'utf8');
 for(const match of listingSource.matchAll(/"slug":\s*"([^"]+)"/g))write('/checkout/'+match[1],privateShell('Reading checkout | The Psychic Studio'));
+// Pacts are bought through the same checkout, so each visible digital pact needs its own private shell.
+const pactsSource=fs.readFileSync(path.join(root,'src/data/pacts.ts'),'utf8');
+for(const chunk of pactsSource.split('{ no:').slice(1)){
+ if(!/kind:\s*'digital'/.test(chunk))continue;
+ const slug=chunk.match(/slug:\s*'([^']+)'/)?.[1];
+ if(slug)write('/checkout/'+slug,privateShell('Pact checkout | The Psychic Studio'));
+}
 
 
 const sitemap = generateSitemap(root);

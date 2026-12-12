@@ -3,8 +3,37 @@ import { Link, useNavigate } from 'react-router-dom';
 import { getBlogPosts } from '../services/cmsStorage';
 import { ETSY_LISTINGS } from '../data/etsyListings';
 import { PACT_LISTINGS, SHOW_PHYSICAL_PACTS, packPrice } from '../data/pacts';
+import { saleInfo, usd } from '../data/salePrice';
 
 type Item = { title: string; sub: string; to: string; kind: string };
+
+// Search has to survive a missing letter or an extra space, so every query is scored three ways:
+// plain substring, squashed (punctuation and spaces ignored), then word by word with one typo allowed.
+const squash = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '');
+const near = (a: string, b: string) => {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0, j = 0, edits = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) { i++; j++; continue; }
+    if (++edits > 1) return false;
+    if (a.length > b.length) i++;
+    else if (b.length > a.length) j++;
+    else { i++; j++; }
+  }
+  return edits + (a.length - i) + (b.length - j) <= 1;
+};
+const rank: Record<string, number> = { Reading: 0, Pact: 0, Page: 1, Journal: 2 };
+const scoreItem = (item: Item, needle: string) => {
+  const hay = (item.title + ' ' + item.sub).toLowerCase();
+  if (hay.includes(needle)) return 3;
+  const sq = squash(needle);
+  if (sq.length >= 2 && squash(hay).includes(sq)) return 2;
+  const words = needle.split(/\s+/).filter((w) => w.length >= 3);
+  if (!words.length) return 0;
+  const hayWords = hay.split(/[^a-z0-9]+/).filter(Boolean);
+  const all = words.every((w) => hayWords.some((h) => h.startsWith(w) || (w.length >= 4 && near(w, h))));
+  return all ? 1 : 0;
+};
 
 const PAGES: Item[] = [
   { title: 'Shop personal readings', sub: 'Love, career, money and more', to: '/shop', kind: 'Page' },
@@ -31,7 +60,7 @@ export const SiteSearch: React.FC<{ initialOpen?: boolean }> = ({ initialOpen = 
     const posts = getBlogPosts()
       .filter((p) => p.published !== false)
       .map((p) => ({ title: p.title, sub: p.category || 'Journal', to: `/blog/${p.slug}`, kind: 'Journal' }));
-    const readings: Item[] = ETSY_LISTINGS.map((r) => ({ title: r.title, sub: `${r.description} ${r.focus}`, to: `/readings/${r.slug}`, kind: 'Reading' }));
+    const readings: Item[] = ETSY_LISTINGS.map((r) => ({ title: r.title, sub: `Reading, ${usd(saleInfo(r.price).cents)} - ${r.description} ${r.focus}`, to: `/readings/${r.slug}`, kind: 'Reading' }));
     const pacts: Item[] = PACT_LISTINGS
       .filter((p) => SHOW_PHYSICAL_PACTS || p.kind === 'digital')
       .map((p) => ({ title: p.title, sub: `Pact reading, $${packPrice(p.slug)}`, to: `/pacts/${p.slug}`, kind: 'Pact' }));
@@ -41,7 +70,12 @@ export const SiteSearch: React.FC<{ initialOpen?: boolean }> = ({ initialOpen = 
   const results = useMemo(() => {
     const needle = q.trim().toLowerCase();
     if (needle.length < 2) return [];
-    return items.filter((i) => (i.title + ' ' + i.sub).toLowerCase().includes(needle)).slice(0, 8);
+    return items
+      .map((item) => ({ item, score: scoreItem(item, needle) }))
+      .filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score || (rank[a.item.kind] ?? 3) - (rank[b.item.kind] ?? 3))
+      .slice(0, 8)
+      .map((x) => x.item);
   }, [q, items]);
 
   useEffect(() => {

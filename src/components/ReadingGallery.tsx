@@ -1,17 +1,21 @@
 import React,{useEffect,useState} from 'react';
 import {TarotArtwork} from './TarotArtwork';
+import {READING_DETAIL_IMAGES} from '../data/readingDetailImages';
 type R={slug:string;title:string;img:string;focus:string;benefits:string[];price:number;images?:string[]};
 const KEY='ps_favs';
 const readFavs=():string[]=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch{return []}};
 // Gallery: the reading image first, then info slides built from this reading's real details.
 export function ReadingGallery({r}:{r:R}){
  const photos=(r.images&&r.images.length?r.images:[r.img]).map((src,n)=>({k:`photo${n}`,label:`Photo ${n+1}`,src}));
- const slides=[
-  ...photos,
-  {k:'get',label:'What you get',lines:r.benefits.slice(0,3)},
-  {k:'how',label:'How it works',lines:['Tell us your name, email and question','Pay securely by card','We write your PDF by hand and email it']},
-  {k:'deliver',label:'Delivery',lines:['PDF by email','Within 24 hours','Full refund after 72 hours']},
- ];
+ const labels=['What you get','How it works','Delivery'];
+ const details=(READING_DETAIL_IMAGES[r.slug]||[]).map((src,n)=>({k:`detail${n}`,label:labels[n]||`Detail ${n+1}`,src}));
+ const slides=details.length
+  ? [...photos,...details]
+  : [...photos,
+     {k:'get',label:'What you get',lines:r.benefits.slice(0,3)},
+     {k:'how',label:'How it works',lines:['Tell us your name, email and question','Pay securely by card','We write your PDF by hand and email it']},
+     {k:'deliver',label:'Delivery',lines:['PDF by email','Within 24 hours','Full refund after 72 hours']},
+    ];
  const [i,setI]=useState(0),[fav,setFav]=useState(false);
  useEffect(()=>{setFav(readFavs().includes(r.slug));setI(0)},[r.slug]);
  const toggle=()=>{const f=readFavs();const n=f.includes(r.slug)?f.filter(x=>x!==r.slug):[...f,r.slug];try{localStorage.setItem(KEY,JSON.stringify(n))}catch{};setFav(n.includes(r.slug))};

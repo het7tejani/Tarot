@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { getBlogPosts, getReadings } from '../services/cmsStorage';
+import { getBlogPosts } from '../services/cmsStorage';
+import { ETSY_LISTINGS } from '../data/etsyListings';
+import { PACT_LISTINGS, SHOW_PHYSICAL_PACTS, packPrice } from '../data/pacts';
 
 type Item = { title: string; sub: string; to: string; kind: string };
 
@@ -29,11 +31,11 @@ export const SiteSearch: React.FC<{ initialOpen?: boolean }> = ({ initialOpen = 
     const posts = getBlogPosts()
       .filter((p) => p.published !== false)
       .map((p) => ({ title: p.title, sub: p.category || 'Journal', to: `/blog/${p.slug}`, kind: 'Journal' }));
-    let readings: Item[] = [];
-    try {
-      readings = getReadings().map((r) => ({ title: r.title, sub: r.tagline || r.price || 'Reading', to: `/readings/${r.slug}`, kind: 'Reading' }));
-    } catch { readings = []; }
-    return [...PAGES, ...readings, ...posts];
+    const readings: Item[] = ETSY_LISTINGS.map((r) => ({ title: r.title, sub: `${r.description} ${r.focus}`, to: `/readings/${r.slug}`, kind: 'Reading' }));
+    const pacts: Item[] = PACT_LISTINGS
+      .filter((p) => SHOW_PHYSICAL_PACTS || p.kind === 'digital')
+      .map((p) => ({ title: p.title, sub: `Pact reading, $${packPrice(p.slug)}`, to: `/pacts/${p.slug}`, kind: 'Pact' }));
+    return [...PAGES, ...readings, ...pacts, ...posts];
   }, []);
 
   const results = useMemo(() => {

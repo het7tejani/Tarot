@@ -67,7 +67,7 @@ Readers connect it with family conflict or financial strain. Review your plans a
 
 ## Sources and reading notes
 
-- [Tarot.com, Ten of Pentacles meaning](https://www.tarot.com/tarot/cards/ten-of-pentacles) for the card's themes of legacy, family and security.
+- [Biddy Tarot, Ten of Pentacles meaning](https://www.biddytarot.com/tarot-card-meanings/minor-arcana/suit-of-pentacles/ten-of-pentacles/) for the card's themes of legacy, family and security.
 - [Britannica, tarot](https://www.britannica.com/topic/tarot) for background on the Minor Arcana and the suits.
 - The Rider-Waite-Smith imagery described above, the most common reference deck for these readings.
 

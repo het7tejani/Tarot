@@ -54,7 +54,7 @@
  .ez-heart{right:12px;top:12px}.ez-share{display:grid;position:absolute;top:12px;right:64px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25);place-items:center;color:#222}
  .ez-dots{display:flex;gap:8px;justify-content:center;padding:14px 0 4px}.ez-dots i{width:9px;height:9px;border-radius:50%;background:#c9c6bd}.ez-dots i.on{background:#222}
  .ez-right{display:flex;flex-direction:column;padding:0 16px}.ez-right>*{order:10}
- .ez-price{order:1}.ez-sub{order:2}.ez-title{order:3;font:400 16px/1.35 Arial,sans-serif!important;margin:10px 0 6px}.ez-shop{order:4}.ez-check{order:5}.ez-buy{order:6}
+ .ez-price{order:2}.ez-sub{order:3}.ez-title{order:1;font:400 16px/1.35 Arial,sans-serif!important;margin:10px 0 6px}.ez-shop{order:4}.ez-check{order:5}.ez-buy{order:6}
  .ez-page h1.ez-title{font:400 16px/1.35 Arial,sans-serif!important}
  .ez-price{font-size:24px;margin-top:6px}
  .ez-grid>.ez-reviews,.ez-grid .ez-seller,.ez-grid .ez-more{margin-left:16px;margin-right:16px}

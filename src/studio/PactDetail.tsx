@@ -22,7 +22,6 @@ export const PactDetail: React.FC = () => {
  const serviceSchema={'@context':'https://schema.org','@type':'Product',name:p.title,description:p.description,image:`https://thepsychicstudio.com${imgs[0]}`,brand:{'@type':'Organization',name:'The Psychic Studio'},offers:{'@type':'Offer',price:finalPrice,priceCurrency:'USD',availability:'https://schema.org/InStock'}};
  return <Layout seo={false}><SEOHead title={seoTitle} description={seoDesc} canonicalUrl={`https://thepsychicstudio.com/pacts/${p.slug}`} ogImage={`https://thepsychicstudio.com${imgs[0]}`} schema={serviceSchema}/>
  <div className="st-page ez-page ez-pact-page"><div className="ez-wrap">
- <nav className="ez-crumbs" aria-label="Breadcrumb"><Link to="/">Home</Link><span>›</span><Link to="/shop">Shop</Link><span>›</span><Link to="/shop">Pacts</Link><span>›</span><span aria-current="page">{p.title}</span></nav>
  <div className="ez-grid">
   <div className="ez-left">
    <div className="ez-gallery">

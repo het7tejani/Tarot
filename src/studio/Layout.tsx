@@ -75,7 +75,7 @@ const AnnouncementBar: React.FC = () => {
     return () => window.clearInterval(t);
   }, [paused]);
   const date = now ? new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric' }).format(now) : '';
-  const time = now ? new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit', second: '2-digit' }).format(now) : '';
+  const time = now ? new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).format(now) : '';
   const slide = i < ANN.length ? ANN[i] : null;
   return (
     <div className="st-ann" role="region" aria-label="Announcements" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>

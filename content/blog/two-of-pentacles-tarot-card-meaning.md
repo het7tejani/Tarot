@@ -67,7 +67,7 @@ Readers connect it with overwhelm or poor planning. Simplify your list and fix t
 
 ## Sources and reading notes
 
-- [Tarot.com, Two of Pentacles meaning](https://www.tarot.com/tarot/cards/two-of-pentacles) for the card's themes of balance, adaptability and priorities.
+- [Biddy Tarot, Two of Pentacles meaning](https://www.biddytarot.com/tarot-card-meanings/minor-arcana/suit-of-pentacles/two-of-pentacles/) for the card's themes of balance, adaptability and priorities.
 - [Britannica, tarot](https://www.britannica.com/topic/tarot) for background on the Minor Arcana and the suits.
 - The Rider-Waite-Smith imagery described above, the most common reference deck for these readings.
 

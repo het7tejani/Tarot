@@ -67,7 +67,7 @@ Readers connect it with boredom or stubbornness. Review your routine and adjust 
 
 ## Sources and reading notes
 
-- [Tarot.com, Knight of Pentacles meaning](https://www.tarot.com/tarot/cards/knight-of-pentacles) for the card's themes of hard work, routine and responsibility.
+- [Biddy Tarot, Knight of Pentacles meaning](https://www.biddytarot.com/tarot-card-meanings/minor-arcana/suit-of-pentacles/knight-of-pentacles/) for the card's themes of hard work, routine and responsibility.
 - [Britannica, tarot](https://www.britannica.com/topic/tarot) for background on the Minor Arcana and the court cards.
 - The Rider-Waite-Smith imagery described above, the most common reference deck for these readings.
 

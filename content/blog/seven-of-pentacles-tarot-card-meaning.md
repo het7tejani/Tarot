@@ -67,7 +67,7 @@ Readers connect it with impatience or poor returns. Review your results and deci
 
 ## Sources and reading notes
 
-- [Tarot.com, Seven of Pentacles meaning](https://www.tarot.com/tarot/cards/seven-of-pentacles) for the card's themes of patience, investment and assessment.
+- [Biddy Tarot, Seven of Pentacles meaning](https://www.biddytarot.com/tarot-card-meanings/minor-arcana/suit-of-pentacles/seven-of-pentacles/) for the card's themes of patience, investment and assessment.
 - [Britannica, tarot](https://www.britannica.com/topic/tarot) for background on the Minor Arcana and the suits.
 - The Rider-Waite-Smith imagery described above, the most common reference deck for these readings.
 

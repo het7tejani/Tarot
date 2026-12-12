@@ -67,7 +67,7 @@ Readers connect it with rushed work, perfectionism or boredom. Check what is dra
 
 ## Sources and reading notes
 
-- [Tarot.com, Eight of Pentacles meaning](https://www.tarot.com/tarot/cards/eight-of-pentacles) for the card's themes of diligence, skill and craft.
+- [Biddy Tarot, Eight of Pentacles meaning](https://www.biddytarot.com/tarot-card-meanings/minor-arcana/suit-of-pentacles/eight-of-pentacles/) for the card's themes of diligence, skill and craft.
 - [Britannica, tarot](https://www.britannica.com/topic/tarot) for background on the Minor Arcana and the suits.
 - The Rider-Waite-Smith imagery described above, the most common reference deck for these readings.
 

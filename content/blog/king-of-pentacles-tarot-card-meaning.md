@@ -67,7 +67,7 @@ Readers connect it with greed, control or poor money habits. Review your choices
 
 ## Sources and reading notes
 
-- [Tarot.com, King of Pentacles meaning](https://www.tarot.com/tarot/cards/king-of-pentacles) for the card's themes of abundance, leadership and security.
+- [Biddy Tarot, King of Pentacles meaning](https://www.biddytarot.com/tarot-card-meanings/minor-arcana/suit-of-pentacles/king-of-pentacles/) for the card's themes of abundance, leadership and security.
 - [Britannica, tarot](https://www.britannica.com/topic/tarot) for background on the Minor Arcana and the court cards.
 - The Rider-Waite-Smith imagery described above, the most common reference deck for these readings.
 

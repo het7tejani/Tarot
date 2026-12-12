@@ -67,7 +67,7 @@ Readers connect it with procrastination or lost focus. Choose one small step and
 
 ## Sources and reading notes
 
-- [Tarot.com, Page of Pentacles meaning](https://www.tarot.com/tarot/cards/page-of-pentacles) for the card's themes of study, ambition and new goals.
+- [Biddy Tarot, Page of Pentacles meaning](https://www.biddytarot.com/tarot-card-meanings/minor-arcana/suit-of-pentacles/page-of-pentacles/) for the card's themes of study, ambition and new goals.
 - [Britannica, tarot](https://www.britannica.com/topic/tarot) for background on the Minor Arcana and the court cards.
 - The Rider-Waite-Smith imagery described above, the most common reference deck for these readings.
 

@@ -7,9 +7,10 @@ import {PACT_LISTINGS,PACK_PRICES,SHOW_PHYSICAL_PACTS} from '../../src/data/pact
 import {priceFor} from './pricing.mjs';
 import {CheckoutError} from './payment.mjs';
 
+// The single reader of a pact's price: the same table the listing page renders. No fallback.
 export function pactAmount(slug){
   const value=PACK_PRICES[slug];
-  return Number.isInteger(value)?value:null;
+  return Number.isInteger(value)&&value>0?value:null;
 }
 
 function pactVisible(pact){
@@ -25,6 +26,16 @@ export function findProduct(slug){
   const amount=pactAmount(pact.slug);
   if(!amount)return null;
   return {kind:'pact',slug:pact.slug,title:pact.title,amount};
+}
+
+// Why a slug cannot be sold, so the checkout page can refuse in words instead of guessing a price.
+// price_not_set means the product exists but nobody has given it a price: never fall back to another product's.
+export function resolveProduct(slug){
+  const product=findProduct(slug);
+  if(product)return {product};
+  const pact=PACT_LISTINGS.find(p=>p.slug===slug);
+  if(pact&&pactVisible(pact)&&!pactAmount(pact.slug))return {reason:'price_not_set'};
+  return {reason:'unknown_product'};
 }
 
 export function listProducts(){

@@ -15,7 +15,6 @@
 .es-img{aspect-ratio:1;border-radius:10px;overflow:hidden;background:#eee}.es-img img{width:100%;height:100%;object-fit:cover;display:block}
 .es-title{display:block;font-family:Arial,Helvetica,sans-serif;font-weight:400;font-size:15px;line-height:1.35;margin-top:10px;color:var(--es-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}.es-card a,.es-card a:link,.es-card a:visited,.es-card a:hover,.es-card a:active,.es-card a:focus{text-decoration:none}
 .es-card small{display:block;color:var(--es-mute);font-size:12px;margin-top:3px}.es-card b{display:block;margin-top:4px;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:16px;color:#2f6b3a}.es-card b i{font:400 12px Arial,sans-serif;color:var(--es-mute)}
-.es-heart{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:0;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25);display:grid;place-items:center;cursor:pointer;color:#fff}.es-heart svg path{fill:none;stroke:#222}.es-heart.on svg path{fill:#c0392b;stroke:#c0392b}
 .es-empty{padding:30px 0;color:var(--es-mute)}.es-empty button{background:none;border:0;text-decoration:underline;cursor:pointer;font:inherit;color:var(--es-ink)}
 .es-about{max-width:720px;line-height:1.6}.es-about h2{font:400 26px Georgia,serif}.es-about li{margin:6px 0}.es-btn{display:inline-block;margin-top:14px;padding:13px 26px;border-radius:999px;background:var(--es-dark);color:#fff!important;text-decoration:none;font-weight:700}
 .es-legal{margin-top:44px;font-size:13px;color:var(--es-mute)}

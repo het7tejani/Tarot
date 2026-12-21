@@ -9,8 +9,10 @@ import { saleInfo, usd, pct } from '../data/salePrice';
 import './reading-etsy.css';
 import {ReadingGallery} from '../components/ReadingGallery';
 import { trackStudioEvent } from '../analytics';
+import { trackMeta } from '../metaPixel';
 export const ReadingDetail: React.FC = () => {
  const {slug}=useParams();const [wide,setWide]=useState(false);useEffect(()=>{setWide(window.innerWidth>900)},[]);const [design,setDesign]=useState('a');useEffect(()=>{const d=new URLSearchParams(window.location.search).get('design');if(d==='a'||d==='b'||d==='c')setDesign(d)},[]);const r=ETSY_LISTINGS.find(x=>x.slug===slug);
+ useEffect(()=>{if(!r)return;trackMeta('ViewContent',{content_name:r.title,content_ids:[r.slug],content_type:'product',value:saleInfo(r.price).cents/100,currency:'USD'});},[slug]);
  if(!r)return <Layout><div className="st-page wrap"><h1>Reading not found</h1><Link to="/shop">Explore all readings</Link></div></Layout>;
  const idx=ETSY_LISTINGS.findIndex(x=>x.slug===slug);const more=[1,2,3,4].map(n=>ETSY_LISTINGS[(idx+n)%ETSY_LISTINGS.length]);const like=[5,6,7,8,9,10].map(n=>ETSY_LISTINGS[(idx+n)%ETSY_LISTINGS.length]);
  const inquiry=`mailto:contact.thepsychicstudio@gmail.com?subject=${encodeURIComponent('Reading inquiry: '+r.title)}`;

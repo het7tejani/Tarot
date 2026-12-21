@@ -5,11 +5,13 @@ import { SEOHead } from '../components/SEOHead';
 import { TarotArtwork } from '../components/TarotArtwork';
 import { PACTS, findPact, packPrice, packCompareAt, PACK_DISCOUNT_PERCENT } from '../data/pacts';
 import { usd } from '../data/salePrice';
+import { trackMeta } from '../metaPixel';
 import './reading-etsy.css';
 export const PactDetail: React.FC = () => {
  const {slug}=useParams();const p=findPact(slug);
  const [wide,setWide]=useState(false);useEffect(()=>{setWide(window.innerWidth>900)},[]);
  const [i,setI]=useState(0);
+ useEffect(()=>{if(!p)return;trackMeta('ViewContent',{content_name:p.title,content_ids:[p.slug],content_type:'product',value:packPrice(p.slug),currency:'USD'});},[slug]);
  if(!p)return <Layout><div className="st-page wrap"><h1>Pact not found</h1><Link to="/shop">Explore the shop</Link></div></Layout>;
  const imgs=[...p.images,...(p.extraImages||[])];
  const go=(d:number)=>setI(v=>(v+d+imgs.length)%imgs.length);

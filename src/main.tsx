@@ -2,6 +2,7 @@ import {StrictMode} from 'react';
 import {createRoot, hydrateRoot} from 'react-dom/client';
 import {BrowserRouter} from 'react-router-dom';
 import App from './App.tsx';
+import { MetaPixelTracker } from './components/MetaPixelTracker';
 import './index.css';
 import {DailyCardDateProvider, localDayKey} from './contexts/DailyCardDate';
 
@@ -13,6 +14,7 @@ const app = (
   <StrictMode>
     <DailyCardDateProvider initialDayKey={initialDayKey}>
       <BrowserRouter>
+        <MetaPixelTracker />
         <App />
       </BrowserRouter>
     </DailyCardDateProvider>

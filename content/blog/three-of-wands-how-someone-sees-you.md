@@ -56,7 +56,7 @@ The second is impatience. They see you as unable to wait, as someone who pulls u
 
 The third is the one Waite was pointing at, and it is worth taking seriously. Reversed, the card can mean the wait is over. The thing you were braced for has passed, the adversity has lifted, and the tension you were carrying has nothing left to hold. In a how-they-see-you position that reads as relief: they see you as someone who has finally stopped bracing.
 
-![A brass spyglass and a folded chart on a wooden table beside a lit lantern](/blog-images/three-of-wands-how-someone-sees-you-creative-2.webp)
+![A brass spyglass and an old sea chart on a wooden table beside a lit lantern](/blog-images/three-of-wands-how-someone-sees-you-creative-2.webp)
 
 ## In love, and after a breakup
 

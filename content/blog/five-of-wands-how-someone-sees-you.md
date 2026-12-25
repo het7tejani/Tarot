@@ -12,7 +12,7 @@ The Five of Wands shows five young men swinging wooden staves at each other, and
 
 It is a noisier card than it looks. There is no blood in the picture and no injury, which is why Waite called it mimic warfare. The fight is real to the people in it and it is not, in any permanent way, a fight.
 
-![Five wooden staves crossed and tangled on dusty ground](/blog-images/five-of-wands-how-someone-sees-you-creative-1.webp)
+![Wooden staves crossed and tangled on dusty ground](/blog-images/five-of-wands-how-someone-sees-you-creative-1.webp)
 
 ## What the picture shows
 

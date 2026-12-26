@@ -5,7 +5,7 @@ import { TarotArtwork } from '../components/TarotArtwork';
 import { ETSY_LISTINGS } from '../data/etsyListings';
 import { PACTS, packPrice, packCompareAt, PACK_DISCOUNT_PERCENT } from '../data/pacts';
 import { SHOP_CATEGORIES } from '../data/shopCategories';
-import { SALE, saleInfo, saleRange, usd } from '../data/salePrice';
+import { saleInfo, usd } from '../data/salePrice';
 import { trackStudioEvent } from '../analytics';
 import './shop-etsy.css';
 const PAGE_SIZE=16;
@@ -34,11 +34,8 @@ export const Shop: React.FC = () => {
  const pageCount=Math.max(1,Math.ceil(entries.length/PAGE_SIZE));const current=Math.min(page,pageCount);const shown=entries.slice((current-1)*PAGE_SIZE,current*PAGE_SIZE);
  const goPage=(next:number)=>{setPage(next);document.getElementById('es-items')?.scrollIntoView({behavior:'smooth',block:'start'})};
  const cats=[{name:'All',n:ETSY_LISTINGS.length+PACTS.length},{name:'Pacts',n:PACTS.length},...(onSale.length?[{name:'On sale',n:onSale.length}]:[]),...SHOP_CATEGORIES.map(c=>({name:c.name,n:c.slugs.length}))];
- const saleEnd=SALE?.endsAt?new Date(SALE.endsAt).toLocaleDateString('en-US',{month:'long',day:'numeric',timeZone:'UTC'}):'';
- const offerText=(r=>r?`Readings from ${usd(r.min)}`:'Written by hand, emailed as a PDF within 24 hours')(saleRange(at));
- const offerLine=saleEnd?`${offerText}, until ${saleEnd}`:offerText;
  return <Layout><div className="st-page es-page">
- <div className="es-banner" role="img" aria-label={`Christmas readings at The Psychic Studio: ${offerLine}`}><div className="es-banner-inner"><span className="es-kicker">Christmas readings</span><strong>A reading for the season ahead</strong><span className="es-rule" aria-hidden="true"></span><span className="es-deal">{offerLine}</span></div></div>
+ 
  <div className="es-wrap"><div className="es-head"><img className="es-mark" src="/navbar-96.webp" srcSet="/navbar-96.webp 96w, /navbar-192.webp 192w" sizes="76px" width="76" height="76" alt="" aria-hidden="true" decoding="async" /><div><h1>The Psychic Studio</h1><p>Personal tarot and psychic readings, written by hand and delivered as a PDF by email.</p></div></div>
  <div className="es-toprow"><nav className="es-tabs" aria-label="Shop sections"><a href="#es-items" className="on" onClick={go('es-items')}>Items</a><a href="#es-about" onClick={go('es-about')}>About</a><a href="#es-policies" onClick={go('es-policies')}>Shop policies</a></nav><label className="es-search"><span className="sr-only">Search all items</span><input type="search" value={q} onChange={e=>{setQ(e.target.value);setPage(1)}} placeholder={`Search all ${ETSY_LISTINGS.length+PACTS.length} items`}/></label></div>
  <div className="es-layout"><aside className="es-side"><ul>{cats.map(c=><li key={c.name}><button type="button" className={cat===c.name?'on':''} onClick={()=>{setCat(c.name);setPage(1)}}><span>{c.name}</span><span>{c.n}</span></button></li>)}</ul><Link className="es-contact" to="/contact">Contact shop owner</Link></aside>

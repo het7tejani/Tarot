@@ -46,7 +46,7 @@ export const PactDetail: React.FC = () => {
     <p>{p.description}</p>
     <h3>Good to know</h3><p>For spiritual and educational use only. No results are guaranteed. A pact is not a substitute for medical, legal or financial advice from a qualified professional.</p>
    </details>
-   <details className="ez-acc"><summary>Delivery and return policies</summary><ul className="ez-pol"><li>Your PDF arrives by email within 24 hours, 72 hours at most.</li><li>Digital download: nothing is shipped.</li><li>If it is not delivered in 72 hours you get a full refund. See the <Link to="/refund-policy">refund policy</Link>.</li><li>Prices are in US dollars. To order, email the studio and you get the payment and delivery details in reply.</li></ul></details>
+   <details className="ez-acc"><summary>Delivery and return policies</summary><ul className="ez-pol"><li>Your PDF arrives by email within 24 hours, 72 hours at most.</li><li>Digital download: nothing is shipped.</li><li>If it is not delivered in 72 hours you get a full refund. See the <Link to="/refund-policy">refund policy</Link>.</li><li>Prices are in US dollars. Pay by card with Razorpay at checkout.</li></ul></details>
    <details className="ez-acc"><summary>FAQs</summary>
     <h3>How is the pact delivered?</h3><p>As a PDF by email, within 24 hours of your order, 72 hours at most. Nothing is shipped.</p>
     <h3>What if it does not arrive?</h3><p>Write to the studio with the email address you ordered with. If the PDF has not reached you within 72 hours, you get a full refund. Details are on the <Link to="/refund-policy">refund policy</Link>.</p>

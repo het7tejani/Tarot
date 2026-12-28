@@ -60,3 +60,17 @@ Then they may see you as scattered, or as someone who has finally chosen. The su
 Sometimes. This card can show that someone is projecting an idea onto you. Their picture of you may be more vivid than the facts.
 
 For the card's own meaning, read the [Seven of Cups tarot card meaning](/blog/seven-of-cups-tarot-card-meaning). If the question is what they are feeling rather than how they see you, the [thoughts, feelings and intentions](/readings/thoughts-feelings-and-intentions) reading is built for it.
+
+## Seven of Cups beside the Lovers
+
+These two cards both involve choosing, and they answer different questions.
+
+The Seven of Cups is many options and no clear ranking. In a "how does someone see you" question it usually means they see you as undecided, or as someone with a lot going on and no obvious priority.
+
+[The Lovers](/tarot-card-meanings/the-lovers) is a choice made against your values. In the same position it means they see you as a choice they are weighing, or as someone tied to a decision they have to make.
+
+So the cards around it matter. Seven of Cups alone reads as interest without direction. The Lovers beside it reads as interest that has become a decision.
+
+There is a third reading worth knowing. When both appear, the person asking is often the one doing the choosing rather than the one being chosen. If that fits, the question is not how they see you but which of the options in front of you is real.
+
+For the card on its own, see the [Seven of Cups tarot card meaning](/blog/seven-of-cups-tarot-card-meaning).

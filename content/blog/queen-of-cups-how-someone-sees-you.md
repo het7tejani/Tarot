@@ -60,3 +60,17 @@ Then they may see you as hard to reach, or as someone who feels things intensely
 Not quite. This card reads as emotional intelligence rather than fragility. If they seem careful with you, it is more likely respect than worry.
 
 For the card's own meaning, read the [Queen of Cups tarot card meaning](/blog/queen-of-cups-tarot-card-meaning). If the question is what they are feeling rather than how they see you, the [soulmate and future relationship](/readings/soulmate-and-future-relationship) reading is built for it.
+
+## Queen of Cups beside the Page of Cups
+
+Both cards describe feeling that has not been said out loud. The difference is certainty.
+
+The Page is new feeling. It is curious, a little clumsy, and it has not decided what it is yet. Seen through the Page, you are someone they are only starting to notice.
+
+The Queen is settled feeling. It knows what it feels and chooses what to do with it. Seen through the Queen, you are someone whose emotional life they read clearly, and they may be careful around it.
+
+When the two appear together, the reading is usually about a gap in confidence. One person feels more than they are showing and the other is waiting to be sure.
+
+The useful question is not which card is stronger. It is who is being careful, and why. If you are the Queen in the reading, the Page may need one plain invitation rather than more warmth.
+
+For her own card, read [Queen of Cups tarot card meaning](/blog/queen-of-cups-tarot-card-meaning).

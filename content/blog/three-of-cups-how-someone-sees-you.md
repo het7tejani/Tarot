@@ -60,3 +60,17 @@ Then they may see you as fun but hard to reach seriously, or as someone who need
 Sometimes readers take the three figures as a triangle. Check the cards around it before deciding, because this card usually means friendship, celebration or a group.
 
 For the card's own meaning, read the [Three of Cups tarot card meaning](/blog/three-of-cups-tarot-card-meaning). If the question is whether the attraction is mutual rather than how you are seen, the [attraction and connection reading](/readings/attraction-and-connection) is built for it.
+
+## Three of Cups beside the Two of Cups
+
+This is the pair to check when the question is whether someone sees you as a friend or something more.
+
+The Three of Cups is the group. Seen through this card, you are sociable, easy in company, part of the circle. That reading says nothing about romance either way.
+
+[The Two of Cups](/tarot-card-meanings/two-of-cups) is the pair. Seen through this card, you are one half of a specific connection, and the other person is aware of it.
+
+So the combination answers the question by position. Three of Cups in the "how they see you" place with the Two of Cups nearby usually means they see you first as a friend and then as someone they have started to notice. The Two of Cups alone is the cleaner romantic reading.
+
+If the Three of Cups is reversed, the circle has become a crowd. Someone may feel they only get your attention in company.
+
+For the card's own meaning, read [Three of Cups tarot card meaning](/blog/three-of-cups-tarot-card-meaning).

@@ -70,3 +70,17 @@ It often means a stage of it is over. Some relationships end, and some are rebui
 It leans no, or a not yet, because something has to be released before the answer can move.
 
 For the card read upright, see [Death tarot card meaning](/blog/death-tarot-card-meaning). If the theme is a change you keep postponing, [The Tower reversed](/blog/the-tower-reversed-postponed-change) covers the same ground from the other side.
+
+## Death reversed beside the Four of Swords
+
+Both cards can describe a pause. One restores you and one keeps you in place.
+
+[The Four of Swords](/tarot-card-meanings/four-of-swords) is deliberate rest. You step back, the pressure comes off, and you return with something. It has an end date even when you cannot name it yet.
+
+Death reversed is rest that has become the situation. Nothing is recovering, and the pause is doing the work of avoiding a decision.
+
+The test is simple. In the Four of Swords you can say what you are resting for. In Death reversed the answer is vague, or it is "I will know when I feel ready".
+
+If both appear, the reading is usually about timing. The rest was right and it has run its course. What comes next is one concrete step: the conversation, the form, the message, the appointment.
+
+Death upright is the ending itself. For that version, read [Death tarot card meaning](/blog/death-tarot-card-meaning).

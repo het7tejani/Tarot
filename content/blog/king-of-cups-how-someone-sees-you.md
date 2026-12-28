@@ -62,3 +62,17 @@ Then the question is distance. They may see you as guarded, or as someone whose 
 Often, yes. This card carries a mature energy, and people read it as the person who handles things. If that is not how you want to be seen, you will have to show the other side of yourself.
 
 For the card's own meaning, read the [King of Cups tarot card meaning](/blog/king-of-cups-tarot-card-meaning). If you want to know what the person is actually feeling rather than how they see you, the [thoughts, feelings and intentions](/readings/thoughts-feelings-and-intentions) reading is built for that question.
+
+## King of Cups beside the Knight of Cups
+
+Both are Cups court cards and they show care in opposite directions.
+
+The Knight is movement. He arrives, he declares, he acts on the feeling. Someone who sees you through the Knight sees you as a person they are moving towards.
+
+The King is stillness. He stays, he holds, he does not perform. Someone who sees you through the King sees you as a person they can be steady with, and they may show it by being reliable rather than expressive.
+
+In a "how does someone see you" question the King alone can feel underwhelming. Nothing dramatic is happening. That is the reading: the interest is real and it is quiet.
+
+If the Knight appears beside the King, both are true. The feeling is moving and it is also being held back. Ask which one the person is showing you, because the other one is still there.
+
+For the card on its own, read the [King of Cups tarot card meaning](/blog/king-of-cups-tarot-card-meaning).

@@ -70,3 +70,17 @@ Not by itself. It shows pressure that is being held back. Some couples use that 
 It leans no, or a yes that arrives only after something else is cleared away.
 
 For the card read upright, see [The Tower tarot card meaning](/blog/the-tower-tarot-card-meaning). The [complete tarot card meanings guide](/blog/tarot-card-meanings-complete-guide) shows where this card sits in the Major Arcana.
+
+## The Tower reversed, Death reversed and the Hanged Man reversed
+
+Three cards can all describe a delay, and readers mix them up. They point at different problems.
+
+The Tower reversed is a structure that still stands. Nothing has fallen, and holding it up is taking effort. The question is what the holding costs.
+
+[Death reversed](/blog/death-reversed-resisting-an-ending) is an ending that has already happened in fact, but not yet in the way you live. The thing is over and the routine around it continues.
+
+[The Hanged Man reversed](/blog/the-hanged-man-reversed-when-waiting-stops-helping) is waiting that has stopped being useful. There was a reason to pause once, and the pause has become a habit.
+
+A short test helps. If you removed the effort tomorrow, would something collapse? That is the Tower reversed. If the situation is finished and you are still showing up, that is Death reversed. If you are waiting for a sign that has already come, that is the Hanged Man reversed.
+
+Two of them in one reading usually means the delay has two parts: an ending you have not accepted, and a structure you are still holding up. For the version where the change happens all at once, read [The Tower](/tarot-card-meanings/the-tower) upright.

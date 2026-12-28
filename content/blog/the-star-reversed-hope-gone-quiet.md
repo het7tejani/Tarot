@@ -70,3 +70,17 @@ It says the outcome is delayed or that your belief in it has thinned. Readers tr
 A no for now, or a yes that needs you to refill before it can land.
 
 For the card read upright, see [The Star tarot card meaning](/blog/the-star-tarot-card-meaning). If the tiredness is the real question, the [grounding and inner stability](/readings/grounding-and-inner-stability) reading is built for it.
+
+## What refilling looks like over four weeks
+
+The Star reversed is not a command to feel better. It describes reserves that are empty, and the useful work is refilling them in small amounts instead of waiting for one big recovery.
+
+Week one is subtraction, not addition. Name the one thing you give that costs more than it returns, and reduce it. Not everything at once, and not for ever. One thing.
+
+Week two is noticing what already refills you. Sleep, food, a person who does not need anything from you, twenty minutes outside. Pick the one you have been skipping.
+
+Week three is one honest sentence to one person. This card often appears when someone is carrying a low mood quietly. A sentence like "I have been running on empty and I am trying to fix it" changes what the other person can offer.
+
+Week four is review. What is different, and what stayed the same? If nothing has moved after a month, that is information, and it belongs with a doctor or a counsellor rather than with another draw.
+
+The upright [Star](/tarot-card-meanings/the-star) is the card of recovery. Reversed, it is the honest picture just before recovery starts.

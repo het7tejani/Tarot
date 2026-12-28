@@ -70,3 +70,17 @@ No. It means the change is delayed, or that you are holding the wheel still. Tho
 It leans no for now, with the door left open later.
 
 For the card read upright, see [The Wheel of Fortune tarot card meaning](/blog/the-wheel-of-fortune-tarot-card-meaning). The [complete tarot card meanings guide](/blog/tarot-card-meanings-complete-guide) places it in the Major Arcana journey.
+
+## The Wheel reversed beside the Two of Pentacles
+
+Timing and juggling look similar from the inside and they need different responses.
+
+[The Two of Pentacles](/tarot-card-meanings/two-of-pentacles) is yours to move. You are balancing two things, and you can choose what to drop or what to renegotiate this week.
+
+The Wheel of Fortune reversed is not yours to move. The timing is set by something outside you: another person's decision, a process, a season.
+
+One question separates them. What could you change by Friday if you chose to? Whatever appears in that answer is the Two of Pentacles. Everything else is the Wheel reversed, and the work there is preparation rather than force.
+
+In a love reading this pair often shows one person pushing for a decision the other has not reached. The Two of Pentacles says ask plainly. The Wheel reversed says stop reading the delay as a verdict.
+
+For the upright card, read [The Wheel of Fortune tarot card meaning](/blog/the-wheel-of-fortune-tarot-card-meaning).

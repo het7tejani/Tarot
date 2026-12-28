@@ -67,3 +67,15 @@ The King of Cups leans yes when the question is about something that can be hand
 What would change this week if I answered from calm instead of from the feeling of the moment?
 
 If the feeling has been sitting on you for a while, the [stress and emotional balance](/readings/stress-and-emotional-balance) reading fits his territory. For a decision that keeps going back and forth, the [one question tarot](/readings/one-question-tarot) reading gives you one clear answer to sit with.
+
+## King of Cups and Queen of Cups in one reading
+
+The two court cards of Cups are often read as the same energy at different volumes. They are not.
+
+The King holds the tiller. His steadiness is outward: he stays calm while the water moves, and other people feel it. In a love question he describes someone who shows care by staying reliable under pressure.
+
+[The Queen](/tarot-card-meanings/queen-of-cups) holds the cup close. Her depth is inward: she feels the whole thing and decides what to do with it. In a love question she describes someone who notices what you did not say.
+
+When both appear, the reading is usually about two people rather than one. One is managing the surface and the other is carrying the feeling. Ask who is doing which, because the imbalance is the useful part.
+
+If you are the King in the reading and the Queen is the other person, the card asks you to say the thing rather than hold it steady. The [Queen of Cups card meaning](/blog/queen-of-cups-tarot-card-meaning) covers her side.

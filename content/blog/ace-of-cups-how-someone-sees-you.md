@@ -44,6 +44,16 @@ In friendship readings, the card describes someone who sees you as a real friend
 
 At work, the Ace of Cups reads as goodwill: a colleague, client or manager who genuinely likes working with you and says so to others. It is a small card with a long shadow, because goodwill is what makes people forgive your mistakes and recommend you in rooms you are not in. For a different texture of how feelings read in cards, see the [Queen of Wands as feelings](/blog/queen-of-wands-as-feelings).
 
+## How to tell warmth from attraction
+
+The Ace of Cups is generous with feeling and vague about direction. It describes an open heart, and an open heart can be romantic, friendly, protective or simply appreciative. Readers who take it as automatic romance are guessing.
+
+Use behaviour as the tie-breaker. Attraction shows up as attention that keeps returning without being asked for: messages that carry the conversation, plans that get made, small noticing. Warmth without attraction is steadier and less curious; it shows up when you need something and stays quiet otherwise. The card tells you the feeling is real. It does not tell you which kind it is, and that is a question for the person.
+
+## Other cards in a how someone sees you spread
+
+The same position reads differently card by card. [Four of Wands](/blog/four-of-wands-how-someone-sees-you) reads as welcome, [Two of Cups](/blog/two-of-cups-how-someone-sees-you) as mutual regard, [Ace of Cups](/blog/ace-of-cups-how-someone-sees-you) as a fresh feeling, [Five of Swords](/blog/five-of-swords-how-someone-sees-you) as unfinished conflict and [Ten of Swords](/blog/ten-of-swords-how-someone-sees-you) as an ending already reached. For the card in front of you rather than the position, the [tarot card meanings library](/tarot-card-meanings) covers each one in full.
+
 ## What to do when this card appears
 
 Receive it. The Ace of Cups is a card about allowing feeling in, and its most common practical failure is suspicion: someone offers warmth and the other person audits it for a trick. If someone has been warm toward you, this card is a nudge to stop checking the offer for flaws and answer it.
@@ -51,6 +61,9 @@ Receive it. The Ace of Cups is a card about allowing feeling in, and its most co
 If the card appears reversed, name what is blocking the flow. Old hurt deserves honesty, not permanent custody of your future. And if you are asking about someone from a chapter that has closed, our guide to [thinking about an ex and its spiritual meaning](/blog/thinking-about-ex-spiritual-meaning) looks at what remains.
 
 ## Questions about the Ace of Cups
+
+**Does the Ace of Cups mean someone loves me?**
+It means the feeling in the room is open and unguarded, which is often the beginning of something. It does not confirm love or its direction. Read it as "there is something here worth paying attention to", then watch what the person actually does.
 
 **Is the Ace of Cups a yes for love?**
 It is one of the strongest yes answers in the deck for a new feeling being genuine. It says the feeling exists. What it cannot say is whether both people will do the work that feeling deserves.

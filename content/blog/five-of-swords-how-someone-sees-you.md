@@ -60,6 +60,16 @@ In friendship, the card can mark a falling out that nobody has repaired, or a gr
 
 Work is where this card is most often accurate and least often useful. Office conflict has a paper trail, a manager and a deadline, and being seen as difficult has a real cost that has nothing to do with who was right. If the card appears about a colleague, the practical move is to make the next exchange boring: written, factual, and copied to whoever needs to see it.
 
+## What if you are the one being seen this way
+
+Readings of this card usually land on the other person's side of the table. The harder question is what to do if the picture is accurate: someone close to you currently experiences you as a competitor rather than an ally.
+
+The repair is unglamorous. Pick the one unresolved argument that still shapes how you talk to each other, and end it out loud: what you wanted, what you got wrong, what you want next. Do not re-litigate the facts. Most people do not need to be convinced they were wrong; they need to stop bracing for the next round. If the card is about a pattern rather than one fight, name the pattern itself, once, in plain language.
+
+## Other cards in a how someone sees you spread
+
+The same position reads differently card by card. [Four of Wands](/blog/four-of-wands-how-someone-sees-you) reads as welcome, [Two of Cups](/blog/two-of-cups-how-someone-sees-you) as mutual regard, [Ace of Cups](/blog/ace-of-cups-how-someone-sees-you) as a fresh feeling, [Five of Swords](/blog/five-of-swords-how-someone-sees-you) as unfinished conflict and [Ten of Swords](/blog/ten-of-swords-how-someone-sees-you) as an ending already reached. For the card in front of you rather than the position, the [tarot card meanings library](/tarot-card-meanings) covers each one in full.
+
 ## What the cards around it change
 
 A single card is a sentence. The cards beside it are the paragraph, and the Five of Swords reads differently depending on its neighbours.
@@ -78,6 +88,9 @@ One specific version of that: send the message you would want to receive. Short,
 For a warmer contrast, read how the [Four of Wands as how someone sees you](/blog/four-of-wands-how-someone-sees-you) reads, or explore the [Queen of Wands as feelings](/blog/queen-of-wands-as-feelings). Its heavier sibling, the [Ten of Swords as how someone sees you](/blog/ten-of-swords-how-someone-sees-you), covers what happens when a conflict reaches its final chapter. For the full card description, see the [Five of Swords meaning](/tarot-card-meanings/five-of-swords) page, or browse the [tarot card meanings](/tarot-card-meanings) library.
 
 ## Questions about the Five of Swords
+
+**Is 5 of Swords the same as Five of Swords?**
+Yes. "5 of Swords as how someone sees you" and the written-out name describe the same card and the same reading; only the spelling differs.
 
 ### Is the Five of Swords a yes or no?
 

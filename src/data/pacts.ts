@@ -52,10 +52,10 @@ export const PACK_PRICES: Record<string, number> = {
   'pact-with-thoth': 209,
 };
 
-// Non-pact packs (the remaining folders, not built yet) follow the same rule.
-export const OTHER_PACK_PRICE_USD = 200;
-export const packPrice = (slug: string, fallback = OTHER_PACK_PRICE_USD) => PACK_PRICES[slug] ?? fallback;
-export const packCompareAt = (slug: string) => Math.round(packPrice(slug) / (1 - PACK_DISCOUNT_PERCENT / 100));
+// A pack's price comes from PACK_PRICES and nowhere else. There is no default price: a pack with no entry
+// has no price at all, so its card shows none and its checkout refuses instead of selling it at another price.
+export const packPrice = (slug: string): number | null => { const v = PACK_PRICES[slug]; return Number.isInteger(v) && v > 0 ? v : null; };
+export const packCompareAt = (slug: string): number | null => { const p = packPrice(slug); return p === null ? null : Math.round(p / (1 - PACK_DISCOUNT_PERCENT / 100)); };
 
 // The two physical items (No 2 Mammon Wealth Talisman, No 10 Seal of the Seven Djinn Kings) are built but
 // hidden, because the site sells digital downloads only. Flip this to true to show them.
@@ -109,7 +109,7 @@ export const PACT_LISTINGS: Pact[] = [
  { no: 148, slug: 'pact-with-thoth', kind: 'digital', title: 'Pact with Thoth – Lord of Knowledge, Magic & Divine Skill', description: 'If pact with thoth and pact with are on your mind, Pact with Thoth was written for you. This digital download walks through occult ritual, angel magic and goddess magic, then moves into black magic, celestial magic and goddess ritual. It speaks to anyone who searches for dark magic, angel ritual, divine feminine or goetia magic. Also tagged: angel protection. For spiritual and educational use only. No results are guaranteed. Delivered as a digital file after purchase.', images: ['/pact-images/pact-with-thoth-1.webp', '/pact-images/pact-with-thoth-2.webp', '/pact-images/pact-with-thoth-3.webp', '/pact-images/pact-with-thoth-4.webp', '/pact-images/pact-with-thoth-5.webp'] },
 ];
 
-export const pactPriceCents = (slug: string) => packPrice(slug) * 100;
+export const pactPriceCents = (slug: string) => { const p = packPrice(slug); return p === null ? null : p * 100; };
 
 export const PACTS: Pact[] = PACT_LISTINGS.filter(p => SHOW_PHYSICAL_PACTS || p.kind !== 'physical');
 

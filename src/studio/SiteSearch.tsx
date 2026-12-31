@@ -63,7 +63,7 @@ export const SiteSearch: React.FC<{ initialOpen?: boolean }> = ({ initialOpen = 
     const readings: Item[] = ETSY_LISTINGS.map((r) => ({ title: r.title, sub: `Reading, ${usd(saleInfo(r.price).cents)} - ${r.description} ${r.focus}`, to: `/readings/${r.slug}`, kind: 'Reading' }));
     const pacts: Item[] = PACT_LISTINGS
       .filter((p) => SHOW_PHYSICAL_PACTS || p.kind === 'digital')
-      .map((p) => ({ title: p.title, sub: `Pact reading, $${packPrice(p.slug)}`, to: `/pacts/${p.slug}`, kind: 'Pact' }));
+      .map((p) => ({ title: p.title, sub: packPrice(p.slug)===null?'Pact reading':`Pact reading, $${packPrice(p.slug)}`, to: `/pacts/${p.slug}`, kind: 'Pact' }));
     return [...PAGES, ...readings, ...pacts, ...posts];
   }, []);
 

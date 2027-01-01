@@ -8,4 +8,4 @@
 // Meta, no cookie is set and no event is sent anywhere. Do not put a placeholder or
 // test ID here, because every visit would then be recorded against a pixel that is
 // not ours.
-export const META_PIXEL_ID = '';
+export const META_PIXEL_ID = '152176499880313';

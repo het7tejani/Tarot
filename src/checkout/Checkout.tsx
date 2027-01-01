@@ -2,6 +2,7 @@ import React,{useEffect,useState} from 'react';
 import {Link,useParams} from 'react-router-dom';
 import {ETSY_LISTINGS} from '../data/etsyListings';
 import {PACT_LISTINGS,SHOW_PHYSICAL_PACTS} from '../data/pacts';
+import {trackMetaInitiateCheckout,trackMetaPurchase} from '../metaPixel';
 import './checkout.css';
 declare global{interface Window{Razorpay:any}}
 type Cur='USD'|'INR';
@@ -21,6 +22,15 @@ export default function Checkout(){
  const mine=(o:any)=>!!o&&o.product_slug===slug;
  async function refresh(){try{const r=await fetch('/api/checkout/status?slug='+encodeURIComponent(slug||''));if(r.ok){const o=(await r.json()).order;if(mine(o)){setOrder(o);if(o.currency)setCurrency(o.currency);return o}}}catch{}setOrder(null);return null}
  useEffect(()=>{(async()=>{const o=await refresh();try{const r=await fetch('/api/checkout/catalog?slug='+encodeURIComponent(slug||''));if(!r.ok)throw 0;const c=await r.json();setCatalog(c);if(c.reason==='price_not_set'||c.reason==='unknown_product')setRefusal(c.reason);if(!o)setCurrency('USD')}catch{setMessage('Checkout is not available right now. No payment has been started.')}setLoaded(true)})()},[slug]);
+ // Purchase fires once per order, from the paid state: value, currency and content ids only, and the
+ // event ID is the order ID so a reload or a return visit never counts the same sale twice.
+ useEffect(()=>{if(!mine(order)||order.payment_status!=='paid')return;
+  const fire=()=>trackMetaPurchase(String(order.id),{content_ids:[String(order.product_slug||slug||'')],content_name:order.product_title,content_type:'product',value:order.amount_minor/100,currency:order.currency,num_items:1});
+  fire();
+  // A buyer who pays before choosing Accept still gets counted if they accept on this page.
+  window.addEventListener('studio-consent-changed',fire);
+  return ()=>window.removeEventListener('studio-consent-changed',fire);
+ },[order]);
  const prices=catalog?.products?.[0]?.prices||{};const locked=mine(order)&&order.payment_status==='pending';
  const amount:number|undefined=locked?order.amount_minor:prices[currency];const money=amount?fmt(amount,currency):'';
  const paid=mine(order)&&order?.payment_status==='paid';
@@ -35,6 +45,7 @@ export default function Checkout(){
    handler:async(result:any)=>{setFailure('');setConfirming(true);setMessage('Confirming your payment. Please do not pay again.');try{const r=await fetch('/api/checkout/verify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(result)});if(!r.ok)throw 0;await refresh();setMessage('')}catch{setMessage('We are still confirming your payment. Do not pay again. Your order is saved; refresh in a minute or contact the studio with your order number.')}finally{setConfirming(false)}},
    modal:{ondismiss:()=>setMessage('Payment window closed. Nothing was charged. Use the button below to continue with the same order.')}});
   rp.on('payment.failed',(res:any)=>{const why=res?.error?.description;setMessage('');setFailure(`${STATUS_FAIL}${why?' Reason: '+why.replace(/\.$/,'')+'.':''} Try another card or payment method.`)});
+  trackMetaInitiateCheckout(String(created.id),{content_ids:[created.productSlug],content_name:created.productTitle,content_type:'product',value:created.amount/100,currency:created.currency,num_items:1});
   rp.open();await refresh();
  }
  async function submit(e:React.FormEvent<HTMLFormElement>){e.preventDefault();if(busy||!amount)return;setBusy(true);setMessage('');setFailure('');const d=new FormData(e.currentTarget);

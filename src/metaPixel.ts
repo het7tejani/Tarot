@@ -8,8 +8,8 @@
  * Consent: the pixel waits for the same Accept choice as Google Analytics and
  * Microsoft Clarity (see /studio-consent.js). Nothing loads before Accept.
  * Owner pages (admin, orders, cms, preview/test checkout) and the internal=1 opt-out
- * are excluded. The live checkout is deliberately NOT excluded, because
- * InitiateCheckout and Purchase happen there.
+ * are excluded, and so is the live checkout: no page view and no event is sent from
+ * /checkout/* pages.
  *
  * Events: PageView (initial load and every route change), ViewContent on a reading
  * and on a pact, InitiateCheckout when the Razorpay window opens, Purchase when the
@@ -23,7 +23,7 @@ export type MetaParams = Record<string, MetaParam>;
 
 const CONSENT_KEY = 'psychic-studio-clarity-consent-v1';
 const INTERNAL_KEY = 'psychic-studio-internal';
-const PRIVATE_PATH = /^\/(admin|cms|boundary-preview-test|orders|orders-test|orders-preview|checkout-preview|checkout-test)(\/|$)/;
+const PRIVATE_PATH = /^\/(admin|cms|boundary-preview-test|orders|orders-test|orders-preview|checkout|checkout-preview|checkout-test)(\/|$)/;
 
 type Fbq = ((...args: unknown[]) => void) & {
   queue?: unknown[];

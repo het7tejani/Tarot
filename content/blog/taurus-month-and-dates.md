@@ -16,7 +16,7 @@ This guide explains which months Taurus covers, how to tell where you land near 
 
 The Sun enters Taurus on April 19, 20 or 21, depending on the year, and leaves on May 20 or 21. That gives a season of about 30 days. Roughly 11 of those days fall in April and 20 in May, so Taurus is mostly a May sign even though it starts in April.
 
-If you were born from April 22 to May 19, you are Taurus in any year. April 19 to 21 and May 20 to 21 are the dates that can move. The exact lines are on our [Taurus zodiac dates page](/blog/taurus-zodiac-dates), and a [birth chart](/birth-chart) settles a cusp birthday.
+If you were born from April 22 to May 19, you are Taurus in any year. April 19 to 21 and May 20 to 21 are the dates that can move. The exact lines are on our [Taurus zodiac dates page](/blog/taurus-month-and-dates), and a [birth chart](/birth-chart) settles a cusp birthday.
 
 ![Spring blossom illustrates the Taurus seasonal date range](/blog-images/taurus-month-and-dates-creative-1.webp)
 

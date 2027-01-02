@@ -18,7 +18,7 @@ That tells you the Sun-sign framework, not someone's whole personality. Two peop
 
 In the common Western tropical system, May 14 is Taurus. The usual date range runs from about April 20 to May 20, with exact boundary times changing by year. May 14 is far enough from either boundary that the ordinary Sun-sign answer is straightforward.
 
-Other astrological systems, including sidereal approaches, use different reference points. If a chart gives you a different result, check which system it uses before assuming the calculation is wrong. Our [Taurus dates guide](/blog/taurus-zodiac-dates) explains the season and why boundary birthdays need more care.
+Other astrological systems, including sidereal approaches, use different reference points. If a chart gives you a different result, check which system it uses before assuming the calculation is wrong. Our [Taurus dates guide](/blog/taurus-month-and-dates) explains the season and why boundary birthdays need more care.
 
 Knowing the date alone does not give you a rising sign. A chart needs the birth time and location for that calculation. Do not fill those gaps with a guess and then treat the result as personal information.
 

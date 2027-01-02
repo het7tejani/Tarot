@@ -44,7 +44,7 @@ Let the bull help you check your pace. Taurus season often invites a slower revi
 
 Do not use the symbol to excuse behavior. "I am stubborn because I am a Taurus" closes a conversation. "I notice I resist changing my mind, so I want to check the facts again" opens one.
 
-If you enjoy astrology as reflection, read your [Taurus horoscope](/horoscope/taurus) alongside a real plan for the day. Our [Taurus personality traits](/blog/taurus-personality-traits) and [Taurus zodiac dates](/blog/taurus-zodiac-dates) guides give more grounded context.
+If you enjoy astrology as reflection, read your [Taurus horoscope](/horoscope/taurus) alongside a real plan for the day. Our [Taurus personality traits](/blog/taurus-personality-traits) and [Taurus zodiac dates](/blog/taurus-month-and-dates) guides give more grounded context.
 
 ## Questions about the Taurus animal
 

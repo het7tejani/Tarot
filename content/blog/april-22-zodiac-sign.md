@@ -16,7 +16,7 @@ This guide covers what Taurus says about an April 22 birthday, how the date fits
 
 The Sun enters Taurus on April 19, 20 or 21, depending on the year. April 22 falls after all three, so the sign is the same every year. People born on April 19, 20 or 21 are the ones who should check the exact entry time for their birth year.
 
-You will sometimes see April 22 described as an Aries-Taurus cusp birthday. The cusp label is popular, but astrology does not treat it as a separate sign. Your Sun sign is Taurus. For the full range and the edge days, read our [Taurus zodiac dates guide](/blog/taurus-zodiac-dates).
+You will sometimes see April 22 described as an Aries-Taurus cusp birthday. The cusp label is popular, but astrology does not treat it as a separate sign. Your Sun sign is Taurus. For the full range and the edge days, read our [Taurus zodiac dates guide](/blog/taurus-month-and-dates).
 
 ![Finishing a garden bench illustrates steady follow-through and everyday comfort](/blog-images/april-22-zodiac-sign-creative-1.webp)
 

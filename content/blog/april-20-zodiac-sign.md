@@ -38,7 +38,7 @@ The strengths are initiative and nerve. The April 20 Aries starts things, says t
 
 ## If your April 20 birthday is Taurus
 
-Taurus is an earth sign ruled by Venus, tied to pleasure, money and taste. An April 20 Taurus is the first Taurus of the year, in the first decan, the pure Venus part of the sign. For the full range of dates, our [Taurus zodiac dates guide](/blog/taurus-zodiac-dates) covers the edges, and the [April star sign](/blog/april-star-sign) post covers both April signs together.
+Taurus is an earth sign ruled by Venus, tied to pleasure, money and taste. An April 20 Taurus is the first Taurus of the year, in the first decan, the pure Venus part of the sign. For the full range of dates, our [Taurus zodiac dates guide](/blog/taurus-month-and-dates) covers the edges, and the [April star sign](/blog/april-star-sign) post covers both April signs together.
 
 The strengths are steadiness and follow-through. This Taurus keeps the promise and finishes the long project. The weak point is digging in: an April 20 Taurus can defend a habit long past its usefulness. For more, see our guide to [Taurus personality traits](/blog/taurus-personality-traits).
 

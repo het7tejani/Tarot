@@ -87,3 +87,8 @@
 .es-totals h2{font-size:18px;margin:0 0 10px;font-weight:700}
 .es-totals-line{font-size:14px;color:#4a4a4a;line-height:1.8;margin:0}
 .es-totals-all{font-size:14px;color:#222;margin:8px 0 0}
+
+/* Shop banner strip above the shop title (2027-01-02) */
+.es-banner-strip{margin:22px 0 0}
+.es-banner-strip img{display:block;width:100%;height:auto;aspect-ratio:4/1;object-fit:cover;object-position:left center;border-radius:6px}
+@media(max-width:600px){.es-banner-strip{margin:14px 0 0}.es-banner-strip img{aspect-ratio:2/1;border-radius:4px}}

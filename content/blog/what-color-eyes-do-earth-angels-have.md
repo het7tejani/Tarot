@@ -56,7 +56,7 @@ Use the phrase as a reminder of how you want to behave, rather than a rank you n
 
 You do not need proof of a special identity to do those things. Nor does being helpful require making yourself available all the time. A useful belief leaves room for ordinary needs and the right to say no.
 
-If you enjoy other symbolic interpretations, the [mourning dove guide](/blog/mourning-dove-spiritual-meaning) separates personal meaning from proof of a message. The [333 guide](/blog/333-angel-number-meaning) takes the same approach to repeated numbers.
+If you enjoy other symbolic interpretations, the [mourning dove guide](/blog/mourning-dove-spiritual-meaning) separates personal meaning from proof of a message. The [333 guide](/angel-numbers/333) takes the same approach to repeated numbers.
 
 ## A note about changes in your eyes
 

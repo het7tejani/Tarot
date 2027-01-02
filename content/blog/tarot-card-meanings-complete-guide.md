@@ -14,11 +14,11 @@ Learning the deck is less about memorizing 78 definitions and more about learnin
 
 ## The Major Arcana: the 22 card journey
 
-The Major Arcana run from 0 to 21 and read as one arc, often called the Fool's journey. [The Fool](/blog/the-fool-tarot-card-meaning) sets out with nothing but willingness. Along the way he meets teachers: [The Magician](/blog/the-magician-tarot-card-meaning) shows him tools, [The High Priestess](/blog/the-high-priestess-tarot-card-meaning) shows him silence, [The Empress](/blog/the-empress-tarot-card-meaning) and [The Emperor](/blog/the-emperor-tarot-card-meaning) show him nurture and structure.
+The Major Arcana run from 0 to 21 and read as one arc, often called the Fool's journey. [The Fool](/tarot-card-meanings/the-fool) sets out with nothing but willingness. Along the way he meets teachers: [The Magician](/tarot-card-meanings/the-magician) shows him tools, [The High Priestess](/tarot-card-meanings/the-high-priestess) shows him silence, [The Empress](/tarot-card-meanings/the-empress) and [The Emperor](/tarot-card-meanings/the-emperor) show him nurture and structure.
 
-The middle of the arc tests him. [The Chariot](/blog/the-chariot-tarot-card-meaning) asks for directed will. [Strength](/blog/strength-tarot-card-upright-meaning) asks for the gentler kind of power. [The Hanged Man](/blog/the-hanged-man-tarot-card-meaning) asks him to trade motion for perspective. The late arc holds the cards people fear most, and they are kinder than their reputations: Death is an ending that clears ground, The Tower is the structure that was never sound, and [The Star](/blog/the-star-tarot-card-meaning) follows it with honest hope.
+The middle of the arc tests him. [The Chariot](/tarot-card-meanings/the-chariot) asks for directed will. [Strength](/blog/strength-tarot-card-upright-meaning) asks for the gentler kind of power. [The Hanged Man](/tarot-card-meanings/the-hanged-man) asks him to trade motion for perspective. The late arc holds the cards people fear most, and they are kinder than their reputations: Death is an ending that clears ground, The Tower is the structure that was never sound, and [The Star](/tarot-card-meanings/the-star) follows it with honest hope.
 
-The journey closes with [The Sun](/blog/the-sun-tarot-card-meaning), Judgement and The World: clarity, reckoning and completion. When a Major card appears in a reading, tradition says to weigh it heavily. It usually marks the theme, while the Minor cards around it supply the details.
+The journey closes with [The Sun](/tarot-card-meanings/the-sun), Judgement and The World: clarity, reckoning and completion. When a Major card appears in a reading, tradition says to weigh it heavily. It usually marks the theme, while the Minor cards around it supply the details.
 
 ## The Minor Arcana: four suits of daily life
 
@@ -28,9 +28,9 @@ Wands are fire: drive, work, appetite and the will to start. The [Nine of Wands]
 
 Cups are water: feelings, bonds and intuition. The suit covers everything from the first spark of affection to the grief of the Five and the reunion of the Six.
 
-Swords are air: thought, truth and conflict. The [Knight of Swords](/blog/knight-of-swords-tarot-card-meaning) is the suit at full speed, decisive and sometimes too fast for its own good.
+Swords are air: thought, truth and conflict. The [Knight of Swords](/tarot-card-meanings/knight-of-swords) is the suit at full speed, decisive and sometimes too fast for its own good.
 
-Pentacles are earth: money, body, craft and the material world. The suit rewards patience, from the skill-building [Three of Pentacles](/blog/three-of-pentacles-tarot-card-meaning) through the self-sufficient [Nine of Pentacles](/blog/nine-of-pentacles-tarot-card-meaning) and the stewardship of the [Queen of Pentacles](/blog/queen-of-pentacles-tarot-card-meaning).
+Pentacles are earth: money, body, craft and the material world. The suit rewards patience, from the skill-building [Three of Pentacles](/blog/three-of-pentacles-tarot-card-meaning) through the self-sufficient [Nine of Pentacles](/tarot-card-meanings/nine-of-pentacles) and the stewardship of the [Queen of Pentacles](/tarot-card-meanings/queen-of-pentacles).
 
 ![Original four-suit landscape: Wands act, Cups feel, Swords think and Pentacles build](/blog-images/tarot-card-meanings-complete-guide-creative-1.webp)
 

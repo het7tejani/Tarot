@@ -68,4 +68,4 @@ Explore whether the goal is clear and the pace is workable. The Chariot reversed
 
 Tarot is for entertainment and personal reflection, not medical, legal or financial advice.
 
-For the upright card's full symbolism and meanings, read [the Chariot upright and what the card means](/blog/the-chariot-tarot-card-meaning).
+For the upright card's full symbolism and meanings, read [the Chariot upright and what the card means](/tarot-card-meanings/the-chariot).

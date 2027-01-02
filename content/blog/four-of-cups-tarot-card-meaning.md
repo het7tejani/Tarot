@@ -10,7 +10,7 @@ published: "true"
 
 The Four of Cups tarot card meaning is the feeling of being unimpressed by what is in front of you. It shows up when you are bored, withdrawn or so focused on what is missing that you miss what is being offered.
 
-The card belongs to the suit of Cups, the suit of emotions. It follows the celebration of the [Three of Cups](/blog/three-of-cups-tarot-card-meaning), and it captures the quiet, flat morning after.
+The card belongs to the suit of Cups, the suit of emotions. It follows the celebration of the [Three of Cups](/tarot-card-meanings/three-of-cups), and it captures the quiet, flat morning after.
 
 ![Three silver cups on the ground under a tree while a cloud offers a fourth glowing cup, showing an overlooked offer](/blog-images/four-of-cups-tarot-card-meaning-creative-1.webp)
 

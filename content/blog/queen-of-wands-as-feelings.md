@@ -42,11 +42,11 @@ It can also describe your own side of the table: caring about someone while feel
 
 ## How this card sits with others
 
-Alongside the [Four of Wands](/blog/four-of-wands-how-someone-sees-you), readers may explore the difference between attraction and a comfortable shared life. The [Empress](/blog/the-empress-tarot-card-meaning) offers another way to reflect on care and affection. For a broader view, see the [Queen of Wands meaning page](/tarot-card-meanings/queen-of-wands) and [Queen of Wands reversed guide](/blog/queen-of-wands-reversed-reflection).
+Alongside the [Four of Wands](/blog/four-of-wands-how-someone-sees-you), readers may explore the difference between attraction and a comfortable shared life. The [Empress](/tarot-card-meanings/the-empress) offers another way to reflect on care and affection. For a broader view, see the [Queen of Wands meaning page](/tarot-card-meanings/queen-of-wands) and [Queen of Wands reversed guide](/blog/queen-of-wands-reversed-reflection).
 
 If you want a card for your own situation, you can [draw a free tarot card](/free-tarot) here. It takes under a minute and no account is needed.
 
-For the full card background before interpreting feelings, read the [Queen of Wands tarot meaning](/blog/queen-of-wands-tarot-card-meaning) guide.
+For the full card background before interpreting feelings, read the [Queen of Wands tarot meaning](/tarot-card-meanings/queen-of-wands) guide.
 
 ## Queen of Wands feelings questions
 

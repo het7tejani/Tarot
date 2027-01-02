@@ -42,7 +42,7 @@ The second decan, from about April 30 to May 9, borrows from Virgo and adds deta
 
 ## Compatibility for an April 22 birthday
 
-Earth and water signs usually read as the easiest match for Taurus. Virgo and Capricorn share the pace, and Cancer and Pisces share the love of home. Scorpio sits directly opposite Taurus and the pair tends to be intense. Our post on [Taurus and Libra compatibility](/blog/taurus-and-libra-compatibility) covers a pairing under the same ruler, Venus.
+Earth and water signs usually read as the easiest match for Taurus. Virgo and Capricorn share the pace, and Cancer and Pisces share the love of home. Scorpio sits directly opposite Taurus and the pair tends to be intense. Our post on [Taurus and Libra compatibility](/zodiac-compatibility/taurus-and-libra) covers a pairing under the same ruler, Venus.
 
 Fire and air signs can work with patience on both sides. For a particular pair, use the [zodiac compatibility guide](/zodiac-compatibility).
 

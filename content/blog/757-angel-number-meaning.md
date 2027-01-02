@@ -44,7 +44,7 @@ If 757 shows up while you are doubting a slow plan, treat it as encouragement to
 
 If you read tarot, the 7s map onto [The Chariot](/tarot-card-meanings/the-chariot), the seventh Major Arcana card, about directed will, while the 5 belongs to [The Hierophant](/tarot-card-meanings/the-hierophant), the fifth, about tradition and the teachings we choose to keep or question. The hidden 1 in the digit sum recalls [The Magician](/tarot-card-meanings/the-magician), the card of beginnings made by hand. A one-card pull asking "what is already changing in me" pairs well with this number.
 
-You can browse all the cards in our [tarot card meanings](/tarot-card-meanings) library, or explore how other sequences work in our notes on [707](/blog/707-angel-number-meaning) and [555](/angel-numbers/555).
+You can browse all the cards in our [tarot card meanings](/tarot-card-meanings) library, or explore how other sequences work in our notes on [707](/angel-numbers) and [555](/angel-numbers/555).
 
 ## Questions about 757
 

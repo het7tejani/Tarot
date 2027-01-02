@@ -64,4 +64,4 @@ Virgo and Scorpio are the classic matches, with Cancer close behind. The full br
 
 To check your sign by birthday, see [Taurus dates and what month Taurus is](/blog/taurus-zodiac-dates).
 
-For how Taurus pairs with the sign across the wheel, read [Taurus and Scorpio compatibility](/blog/taurus-and-scorpio-compatibility).
+For how Taurus pairs with the sign across the wheel, read [Taurus and Scorpio compatibility](/zodiac-compatibility/taurus-and-scorpio).

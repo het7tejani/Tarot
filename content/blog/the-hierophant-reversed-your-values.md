@@ -68,4 +68,4 @@ No. A tarot card cannot establish a future event. Discuss values and expectation
 
 Tarot is for entertainment and personal reflection, not medical, legal or financial advice.
 
-For the upright meaning and the card image, read [The Hierophant tarot guide](/blog/the-hierophant-tarot-card-meaning).
+For the upright meaning and the card image, read [The Hierophant tarot guide](/tarot-card-meanings/the-hierophant).

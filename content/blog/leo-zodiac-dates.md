@@ -18,7 +18,7 @@ The dates move by a day now and then. The Sun enters Leo at a precise moment tha
 
 ## Leo dates at a glance
 
-If you are checking neighboring dates, see the [Cancer zodiac dates](/blog/cancer-zodiac-dates) and [Virgo zodiac dates](/blog/virgo-zodiac-dates). Curious about the sign's instincts? Read [Leo psychic abilities](/blog/leo-psychic-abilities).
+If you are checking neighboring dates, see the [Cancer zodiac dates](/zodiac/cancer) and [Virgo zodiac dates](/blog/virgo-zodiac-dates). Curious about the sign's instincts? Read [Leo psychic abilities](/blog/leo-psychic-abilities).
 
 **Leo season: July 23 to August 22.**
 

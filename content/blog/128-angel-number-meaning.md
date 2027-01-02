@@ -64,7 +64,7 @@ That is not an argument against noticing. It is an argument for noticing well. A
 
 If you read tarot, 128 maps naturally onto a few cards. [The Magician](/tarot-card-meanings/the-magician) carries the focused initiative of 1, the [High Priestess](/tarot-card-meanings/the-high-priestess) holds the intuitive undertone of the 11 reduction, and [Strength](/tarot-card-meanings/strength) reflects the quiet, sustained power of 8. A one-card pull asking "what deserves my initiative right now" pairs well with this number.
 
-You can browse all the cards in our [tarot card meanings](/tarot-card-meanings) library, read how other sequences work in our notes on [747](/blog/747-angel-number-meaning) and [888](/blog/888-angel-number-meaning), or start at the [angel numbers hub](/angel-numbers) for the full set.
+You can browse all the cards in our [tarot card meanings](/tarot-card-meanings) library, read how other sequences work in our notes on [747](/blog/747-angel-number-meaning) and [888](/angel-numbers), or start at the [angel numbers hub](/angel-numbers) for the full set.
 
 ## Questions about 128
 

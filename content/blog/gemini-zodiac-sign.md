@@ -20,7 +20,7 @@ Gemini season sits between Taurus and Cancer. Taurus steadies the pace, Gemini o
 
 Mercury gives the sign its interest in information. Gemini may learn through talking, reading, listening and asking follow-up questions. The sign often notices patterns quickly because it collects small details from many places.
 
-A birthday near the start or end of the range can raise a date question. For the exact range and cusp guidance, read the [Gemini zodiac dates](/blog/gemini-zodiac-dates) page. A [June 19 birthday](/blog/june-19-zodiac-sign), for example, is usually Gemini even though it sits close to Cancer season.
+A birthday near the start or end of the range can raise a date question. For the exact range and cusp guidance, read the [Gemini zodiac dates](/zodiac/gemini) page. A [June 19 birthday](/blog/june-19-zodiac-sign), for example, is usually Gemini even though it sits close to Cancer season.
 
 ## Gemini traits and strengths
 
@@ -67,4 +67,4 @@ Astrology often matches Gemini with Libra, Aquarius, Aries and Leo. Any sign pai
 
 Astrology and tarot are for entertainment and personal reflection, not medical, legal or financial advice.
 
-Our [Gemini and Leo compatibility guide](/blog/gemini-and-leo-compatibility) turns sign symbolism into practical relationship questions.
+Our [Gemini and Leo compatibility guide](/zodiac-compatibility/gemini-and-leo) turns sign symbolism into practical relationship questions.

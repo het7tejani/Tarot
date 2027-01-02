@@ -8,7 +8,7 @@ metaTitle: "The Star Reversed Tarot Card Meaning | The Psychic Studio"
 published: "true"
 ---
 
-The Star reversed is the card of hope that has gone quiet. Upright, [The Star](/blog/the-star-tarot-card-meaning) is the calm after the storm: faith coming back, healing under way, the sky visible again. Reversed, the sky has not moved. What has changed is your ability to see it.
+The Star reversed is the card of hope that has gone quiet. Upright, [The Star](/tarot-card-meanings/the-star) is the calm after the storm: faith coming back, healing under way, the sky visible again. Reversed, the sky has not moved. What has changed is your ability to see it.
 
 Most people meet this card after something has drained them. The wish was not refused. The energy to believe in it has gone thin.
 
@@ -69,7 +69,7 @@ It says the outcome is delayed or that your belief in it has thinned. Readers tr
 **What does The Star reversed mean as a yes or no?**
 A no for now, or a yes that needs you to refill before it can land.
 
-For the card read upright, see [The Star tarot card meaning](/blog/the-star-tarot-card-meaning). If the tiredness is the real question, the [grounding and inner stability](/readings/grounding-and-inner-stability) reading is built for it.
+For the card read upright, see [The Star tarot card meaning](/tarot-card-meanings/the-star). If the tiredness is the real question, the [grounding and inner stability](/readings/grounding-and-inner-stability) reading is built for it.
 
 ## What refilling looks like over four weeks
 

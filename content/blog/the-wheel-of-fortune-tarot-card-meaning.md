@@ -40,13 +40,13 @@ There is a second reversed reading worth knowing: the cycle is repeating because
 
 In love readings, the Wheel upright often marks a relationship entering a new phase: a meeting that turns into something serious, a couple moving in together, a single stretch finally ending. It suggests the change is bigger than either person, so the advice is to let it develop rather than force a timeline on it.
 
-Reversed in love, the card can describe an on-off pattern or a relationship stuck in a loop of the same fight on rotation. The way off a repeating wheel is never one more lap. For the early-stage version of connection, see the [Two of Cups as how someone sees you](/blog/two-of-cups-how-someone-sees-you), and for the deeper choice that follows, our guide to [The Lovers](/blog/the-lovers-tarot-card-meaning).
+Reversed in love, the card can describe an on-off pattern or a relationship stuck in a loop of the same fight on rotation. The way off a repeating wheel is never one more lap. For the early-stage version of connection, see the [Two of Cups as how someone sees you](/blog/two-of-cups-how-someone-sees-you), and for the deeper choice that follows, our guide to [The Lovers](/tarot-card-meanings/the-lovers).
 
 ## The Wheel in career and money readings
 
 At work, the Wheel upright is one of the better cards for change: a restructure that opens a door, a market shifting in your favour, a role appearing at the moment you are ready for it. It favours people who have prepared during the slow stretch, because the turn rewards readiness more than it rewards wishing.
 
-In money readings, the card points at fluctuation. Income that rises and falls, an expense cycle, an investment moving. Upright, readers usually advise riding the upswing while building a buffer for the next downswing. Reversed, it asks you not to make permanent financial decisions at the bottom of a temporary dip. For the longer, slower kind of change, our [Death tarot card meaning](/blog/death-tarot-card-meaning) guide covers endings that clear ground, and for what hope looks like once the wheel turns up, see [The Star](/blog/the-star-tarot-card-meaning).
+In money readings, the card points at fluctuation. Income that rises and falls, an expense cycle, an investment moving. Upright, readers usually advise riding the upswing while building a buffer for the next downswing. Reversed, it asks you not to make permanent financial decisions at the bottom of a temporary dip. For the longer, slower kind of change, our [Death tarot card meaning](/tarot-card-meanings/death) guide covers endings that clear ground, and for what hope looks like once the wheel turns up, see [The Star](/tarot-card-meanings/the-star).
 
 ## What to do when the Wheel appears
 

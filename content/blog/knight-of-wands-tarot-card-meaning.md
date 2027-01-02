@@ -40,7 +40,7 @@ Watch for consistency. Words and actions should match over weeks, not only in th
 
 ## Work, money and travel
 
-At work, the Knight of Wands often shows a bold project, a quick career move or a person who gets things going. The [Page of Wands](/blog/page-of-wands-tarot-card-meaning) is the curious beginner, and the Knight is the one who commits to action. Later, the [Queen of Wands](/blog/queen-of-wands-tarot-card-meaning) shows the same fire with more steadiness.
+At work, the Knight of Wands often shows a bold project, a quick career move or a person who gets things going. The [Page of Wands](/blog/page-of-wands-tarot-card-meaning) is the curious beginner, and the Knight is the one who commits to action. Later, the [Queen of Wands](/tarot-card-meanings/queen-of-wands) shows the same fire with more steadiness.
 
 For money, the card favors action with limits. Set a budget before you start, since enthusiasm can spend quickly.
 

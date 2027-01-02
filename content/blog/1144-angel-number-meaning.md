@@ -28,7 +28,7 @@ Third, honest foundations. The doubled 4 audits the base. 1144 asks whether the 
 
 1144 sightings cluster around grinding seasons: the qualification earned module by module, the business built customer by customer, the debt cleared payment by payment. People report it most when the work is unglamorous and the temptation is to quit for something shinier. The standard reading is direct: the grind is the plan, and it is working.
 
-It also appears when you have been waiting for rescue. The sequence's answer is that support has already arrived in its working form: your own capacity, multiplied by structure. [444](/blog/444-angel-number-meaning) is the pure foundation; 1144 adds the initiative that gives the foundation somewhere to go.
+It also appears when you have been waiting for rescue. The sequence's answer is that support has already arrived in its working form: your own capacity, multiplied by structure. [444](/angel-numbers) is the pure foundation; 1144 adds the initiative that gives the foundation somewhere to go.
 
 ## 1144 in love
 
@@ -50,7 +50,7 @@ With money, 1144 is the stability sequence. It favors boring excellence: the eme
 
 Identify the one structural task you have been postponing because it is boring, the paperwork, the backup, the written agreement, and finish it this week. That single act of follow-through is the entire instruction.
 
-Then keep one small promise to yourself daily for a month and track it. If you want a steady anchor while the structure compounds, the [free tarot draw](/free-tarot) takes under a minute, and the [angel numbers guide](/angel-numbers) shows how 1144 connects to [444](/blog/444-angel-number-meaning) and the rest of the map.
+Then keep one small promise to yourself daily for a month and track it. If you want a steady anchor while the structure compounds, the [free tarot draw](/free-tarot) takes under a minute, and the [angel numbers guide](/angel-numbers) shows how 1144 connects to [444](/angel-numbers) and the rest of the map.
 
 ## Common questions about 1144
 

@@ -40,7 +40,7 @@ Healthy use of this card in love is plain speech. State what you need, listen to
 
 ## Work, money and confidence
 
-At work, the Seven of Wands often points to competition, a tough meeting or defending your role. Prepare your facts and stay specific. The [Eight of Wands](/blog/eight-of-wands-tarot-card-meaning) can follow it, showing what happens when the standoff ends and events move.
+At work, the Seven of Wands often points to competition, a tough meeting or defending your role. Prepare your facts and stay specific. The [Eight of Wands](/tarot-card-meanings/eight-of-wands) can follow it, showing what happens when the standoff ends and events move.
 
 For money, the card can reflect negotiating, protecting your pricing or holding firm on a contract term. It does not guarantee you will win. It suggests you have more standing than panic is telling you.
 

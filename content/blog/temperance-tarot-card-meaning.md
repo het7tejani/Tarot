@@ -8,7 +8,7 @@ metaTitle: "Temperance Tarot Card Meaning: Upright, Reversed, Love | The Psychic
 published: "true"
 ---
 
-The Temperance tarot card meaning is balance practiced as a skill. Temperance is card 14 of the Major Arcana, and it arrives right after [Death](/blog/death-tarot-card-meaning), the great clearing. That placement tells you what the card is for: after something ends, life has to be remixed from what remains, and Temperance is the card of the careful hands doing the mixing.
+The Temperance tarot card meaning is balance practiced as a skill. Temperance is card 14 of the Major Arcana, and it arrives right after [Death](/tarot-card-meanings/death), the great clearing. That placement tells you what the card is for: after something ends, life has to be remixed from what remains, and Temperance is the card of the careful hands doing the mixing.
 
 In the Rider-Waite deck an angel stands with one foot on land and one in a pool, pouring water from one golden cup into another. The water flows in a steady ribbon that should not be possible and is. A path runs from the pool to distant mountains, where a crown of light sits above the peaks. Irises bloom by the water.
 
@@ -34,7 +34,7 @@ It is also a deeply reassuring card about timing. The water does not pour faster
 
 In love, Temperance points to two people learning each other's measure. The early flash has settled, and what remains is the daily pour: adjusting expectations, mixing two schedules, two families, two ways of arguing into something that flows. For someone single, the card often describes a calm, even-tempered person entering slowly, the kind of connection that builds by inches and lasts by years.
 
-In work, Temperance is the card of sustainable pace. It favors the plan you can hold for a year over the sprint that burns you out in a month. It also speaks well of collaboration: two teams, two skills, two opinions blended into one working method. Where [the Star](/blog/the-star-tarot-card-meaning) restores hope after a storm, Temperance restores routine, which is quieter and gets more done.
+In work, Temperance is the card of sustainable pace. It favors the plan you can hold for a year over the sprint that burns you out in a month. It also speaks well of collaboration: two teams, two skills, two opinions blended into one working method. Where [the Star](/tarot-card-meanings/the-star) restores hope after a storm, Temperance restores routine, which is quieter and gets more done.
 
 ![Weaving together illustrates blending different skills at a sustainable pace](/blog-images/temperance-tarot-card-meaning-creative-2.webp)
 
@@ -55,4 +55,4 @@ A stretch where steadiness pays. Expect gradual progress rather than sudden chan
 **What zodiac sign belongs to Temperance?**
 Temperance is linked to Sagittarius, the archer aiming at a far target. The pairing surprises people until they see it: the archer's long aim is the same patience as the angel's long pour.
 
-For the card on its own, see the [Temperance card page](/tarot-card-meanings/temperance). For the card that clears the ground before Temperance rebuilds, read [the Death tarot card meaning](/blog/death-tarot-card-meaning), and for the attachment Temperance helps release, [the Devil tarot card meaning](/blog/devil-tarot-card-meaning). For cycles that turn without any pouring at all, [the Wheel of Fortune](/blog/the-wheel-of-fortune-tarot-card-meaning). To see which card answers your own question, the [free tarot draw](/free-tarot) takes under a minute.
+For the card on its own, see the [Temperance card page](/tarot-card-meanings/temperance). For the card that clears the ground before Temperance rebuilds, read [the Death tarot card meaning](/tarot-card-meanings/death), and for the attachment Temperance helps release, [the Devil tarot card meaning](/blog/devil-tarot-card-meaning). For cycles that turn without any pouring at all, [the Wheel of Fortune](/blog/the-wheel-of-fortune-tarot-card-meaning). To see which card answers your own question, the [free tarot draw](/free-tarot) takes under a minute.

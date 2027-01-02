@@ -10,7 +10,7 @@ published: "true"
 
 The Two of Swords tarot card meaning is a decision you are not ready to make. It shows up when two options cancel each other out, when a conversation has stalled, or when you have chosen peace over an answer.
 
-The card sits early in the suit of Swords, the suit of thought and words. The [Ace of Swords](/blog/ace-of-swords-tarot-card-meaning) is the clear idea. The Two is the moment after it, when the idea runs into a second opinion and everything stops.
+The card sits early in the suit of Swords, the suit of thought and words. The [Ace of Swords](/tarot-card-meanings/ace-of-swords) is the clear idea. The Two is the moment after it, when the idea runs into a second opinion and everything stops.
 
 ![Two swords laid crossed on a stone bench with a folded blindfold resting on them in moonlight, showing a truce](/blog-images/two-of-swords-tarot-card-meaning-creative-1.webp)
 

@@ -72,7 +72,7 @@ For an optional tarot reflection, [The Lovers](/tarot-card-meanings/the-lovers) 
 
 ## Questions about Aquarius Leo compatibility
 
-For the other famous opposition in the zodiac, see our [Gemini and Sagittarius compatibility](/blog/gemini-and-sagittarius-compatibility) guide.
+For the other famous opposition in the zodiac, see our [Gemini and Sagittarius compatibility](/zodiac-compatibility/gemini-and-sagittarius) guide.
 
 ### Are Aquarius and Leo a good match?
 
@@ -94,4 +94,4 @@ For another love-focused sign guide, read [Scorpio in love](/blog/scorpio-in-lov
 
 To pair a sign with a card, try our [free love horoscope and tarot routine](/blog/love-horoscope-and-tarot-together).
 
-For Aquarius with its other neighbour, read [Capricorn and Aquarius compatibility](/blog/capricorn-and-aquarius-compatibility).
+For Aquarius with its other neighbour, read [Capricorn and Aquarius compatibility](/zodiac-compatibility/capricorn-and-aquarius).

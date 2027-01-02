@@ -40,7 +40,7 @@ Watch for dominance. Strong love leaves room for the other person's choices. The
 
 ## Work, money and creative projects
 
-At work, the King of Wands is a visionary or mentor. It suits launching a project, setting direction or taking responsibility for results. The [Queen of Wands](/blog/queen-of-wands-tarot-card-meaning) shares the fire but shows it through warmth and presence, while the King puts it into long-term plans.
+At work, the King of Wands is a visionary or mentor. It suits launching a project, setting direction or taking responsibility for results. The [Queen of Wands](/tarot-card-meanings/queen-of-wands) shares the fire but shows it through warmth and presence, while the King puts it into long-term plans.
 
 For money, the card favors bold but organized plans. Check the numbers and set milestones so the vision has a budget.
 

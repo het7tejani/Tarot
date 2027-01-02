@@ -10,7 +10,7 @@ published: "true"
 
 If your birthday is July 23, your zodiac sign is Leo in most years. Leo season usually begins on July 23 and runs to August 22, which makes July 23 the first full day of the sign. The exact moment the Sun enters Leo shifts by a few hours each year, so a small number of July 23 birthdays still fall under Cancer.
 
-That edge case is why July 23 is one of the most searched birthday dates. If you were born early in the day, it is worth checking the year and time. For the full range, read our guide to [Leo zodiac dates](/blog/leo-zodiac-dates), and for the neighboring sign see [Cancer zodiac dates](/blog/cancer-zodiac-dates).
+That edge case is why July 23 is one of the most searched birthday dates. If you were born early in the day, it is worth checking the year and time. For the full range, read our guide to [Leo zodiac dates](/blog/leo-zodiac-dates), and for the neighboring sign see [Cancer zodiac dates](/zodiac/cancer).
 
 ## July 23 zodiac sign at a glance
 

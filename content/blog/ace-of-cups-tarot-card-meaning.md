@@ -40,7 +40,7 @@ Look for kindness and honest feeling. The card favors a bond where both people c
 
 ## Work, money and health
 
-At work, the card often shows a job that feels meaningful or a team that supports you. It can also mark a creative project that you care about. The [Ace of Pentacles](/blog/ace-of-pentacles-tarot-card-meaning) is the matching beginning for practical goals.
+At work, the card often shows a job that feels meaningful or a team that supports you. It can also mark a creative project that you care about. The [Ace of Pentacles](/tarot-card-meanings/ace-of-pentacles) is the matching beginning for practical goals.
 
 For money, the Ace of Cups is less about numbers. It can show generosity or a choice made from the heart. Check the details of any deal before you commit.
 

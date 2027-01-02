@@ -8,9 +8,9 @@ metaTitle: "The Sun Reversed Tarot Card Meaning | The Psychic Studio"
 published: "true"
 ---
 
-The Sun reversed is the gentlest reversal in the Major Arcana. Upright, [The Sun](/blog/the-sun-tarot-card-meaning) is clarity, warmth and things working in plain sight. Reversed, none of that disappears. The light is still there; something is simply standing between you and it.
+The Sun reversed is the gentlest reversal in the Major Arcana. Upright, [The Sun](/tarot-card-meanings/the-sun) is clarity, warmth and things working in plain sight. Reversed, none of that disappears. The light is still there; something is simply standing between you and it.
 
-Readers often describe this card as sunshine behind cloud. The situation is frequently better than it feels, and the work is clearing the obstruction rather than fixing the weather. Where [The Star](/blog/the-star-tarot-card-meaning) offers hope after rupture, The Sun reversed says the good thing is already present and under-trusted.
+Readers often describe this card as sunshine behind cloud. The situation is frequently better than it feels, and the work is clearing the obstruction rather than fixing the weather. Where [The Star](/tarot-card-meanings/the-star) offers hope after rupture, The Sun reversed says the good thing is already present and under-trusted.
 
 ## The core meaning of The Sun reversed
 

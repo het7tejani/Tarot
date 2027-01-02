@@ -12,7 +12,7 @@ If your birthday is June 12, your zodiac sign is Gemini in Western tropical astr
 
 The useful distinction is between identifying a Sun sign and describing a person. A date can answer the first question. It cannot establish your temperament, your ideal partner or what will happen next. This guide separates the calendar answer from the traditional meanings people use for reflection.
 
-For the wider season, start with [Gemini zodiac dates](/blog/gemini-zodiac-dates). For the sign beyond a single birthday, read our [Gemini zodiac sign guide](/blog/gemini-zodiac-sign).
+For the wider season, start with [Gemini zodiac dates](/zodiac/gemini). For the sign beyond a single birthday, read our [Gemini zodiac sign guide](/blog/gemini-zodiac-sign).
 
 ## Is June 12 Gemini or Cancer?
 
@@ -44,7 +44,7 @@ The relationship theme worth taking from Gemini is curiosity. Asking a thoughtfu
 
 The corresponding difficulty is staying with an answer after its novelty wears off. If you recognize that pattern, try repeating back what you heard before changing the subject. A partner may need attention more than a fresh explanation.
 
-No birthday decides who you should date. Sign compatibility is a vocabulary for discussing habits, not a test that can approve or reject a relationship. Our [Gemini and Leo compatibility guide](/blog/gemini-and-leo-compatibility) uses that distinction when looking at a lively air-and-fire pairing.
+No birthday decides who you should date. Sign compatibility is a vocabulary for discussing habits, not a test that can approve or reject a relationship. Our [Gemini and Leo compatibility guide](/zodiac-compatibility/gemini-and-leo) uses that distinction when looking at a lively air-and-fire pairing.
 
 ## Work and everyday choices
 

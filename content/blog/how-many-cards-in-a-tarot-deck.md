@@ -22,7 +22,7 @@ The standard names are the Fool, the Magician, the High Priestess, the Empress, 
 
 Names and numbering can vary by tradition. Strength and Justice are a familiar example: their positions differ between some decks. Check your own guidebook rather than treating a different number as a printing mistake.
 
-Readers commonly use the Major Arcana to explore larger themes or turning points. That is an interpretive approach, not evidence that drawing one of these cards predicts a major event. The [Fool guide](/blog/the-fool-tarot-card-meaning) and [Lovers guide](/blog/the-lovers-tarot-card-meaning) show how a broad theme can become a practical reflection.
+Readers commonly use the Major Arcana to explore larger themes or turning points. That is an interpretive approach, not evidence that drawing one of these cards predicts a major event. The [Fool guide](/tarot-card-meanings/the-fool) and [Lovers guide](/tarot-card-meanings/the-lovers) show how a broad theme can become a practical reflection.
 
 ## The 56 Minor Arcana cards
 
@@ -48,7 +48,7 @@ The [tarot card meanings hub](/tarot-card-meanings) is the place to explore indi
 
 Yes. The 16 court cards are part of the 56 Minor Arcana, not an extra group added afterwards. There are four court cards in each of four suits.
 
-A Queen or King does not have to represent a woman or man in your life. Readers may treat a court card as an approach, a role or a quality to consider. For an example, the [Queen of Wands guide](/blog/queen-of-wands-tarot-card-meaning) explores confidence and participation without using the card to identify a specific person.
+A Queen or King does not have to represent a woman or man in your life. Readers may treat a court card as an approach, a role or a quality to consider. For an example, the [Queen of Wands guide](/tarot-card-meanings/queen-of-wands) explores confidence and participation without using the card to identify a specific person.
 
 ## Why your tarot box might contain extra cards
 

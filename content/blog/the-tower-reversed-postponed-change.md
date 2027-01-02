@@ -8,7 +8,7 @@ metaTitle: "The Tower Reversed Tarot Card Meaning | The Psychic Studio"
 published: "true"
 ---
 
-The Tower reversed is the card of change you keep postponing. Upright, [The Tower](/blog/the-tower-tarot-card-meaning) is the strike that clears the ground in one go. Reversed, the structure still stands and the cracks are plain to see. Nothing has fallen. That is the trouble.
+The Tower reversed is the card of change you keep postponing. Upright, [The Tower](/tarot-card-meanings/the-tower) is the strike that clears the ground in one go. Reversed, the structure still stands and the cracks are plain to see. Nothing has fallen. That is the trouble.
 
 This card rarely means disaster avoided in a cheerful way. It usually means a fall has been delayed by effort, and the effort is being paid for somewhere.
 
@@ -69,7 +69,7 @@ Not by itself. It shows pressure that is being held back. Some couples use that 
 **What does The Tower reversed mean as a yes or no?**
 It leans no, or a yes that arrives only after something else is cleared away.
 
-For the card read upright, see [The Tower tarot card meaning](/blog/the-tower-tarot-card-meaning). The [complete tarot card meanings guide](/blog/tarot-card-meanings-complete-guide) shows where this card sits in the Major Arcana.
+For the card read upright, see [The Tower tarot card meaning](/tarot-card-meanings/the-tower). The [complete tarot card meanings guide](/blog/tarot-card-meanings-complete-guide) shows where this card sits in the Major Arcana.
 
 ## The Tower reversed, Death reversed and the Hanged Man reversed
 

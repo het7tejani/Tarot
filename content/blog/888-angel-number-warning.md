@@ -8,7 +8,7 @@ metaTitle: "888 Angel Number Warning | The Psychic Studio"
 published: "true"
 ---
 
-Most people meet 888 as the abundance number, and our [888 angel number meaning](/blog/888-angel-number-meaning) guide covers that side in full. But every number has a shadow, and 888 is no exception. The 888 angel number warning is not a prediction of bad luck. Read reflectively, it is a prompt to check whether the good things in your life are being handled well.
+Most people meet 888 as the abundance number, and our [888 angel number meaning](/angel-numbers) guide covers that side in full. But every number has a shadow, and 888 is no exception. The 888 angel number warning is not a prediction of bad luck. Read reflectively, it is a prompt to check whether the good things in your life are being handled well.
 
 In numerology, 8 is the loop: what goes out comes back around. Triple it and the loop gets loud. The warning side of 888 is really three small audits, on money, on work and on love. None of them requires panic. All of them reward honesty.
 

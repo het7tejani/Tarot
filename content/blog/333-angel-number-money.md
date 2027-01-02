@@ -12,7 +12,7 @@ The 333 angel number money meaning is usually interpreted through growth, creati
 
 If you keep noticing 333 while thinking about money, you can use it as a prompt to look at your circumstances. What is supporting you? What needs attention? Which small step would leave you better informed? The meaning comes from the reflection you choose, not a guaranteed event behind the digits.
 
-For love and creative expression beyond the money question, read the [general 333 angel number guide](/blog/333-angel-number-meaning).
+For love and creative expression beyond the money question, read the [general 333 angel number guide](/angel-numbers/333).
 
 ## What does 333 mean for money?
 
@@ -68,9 +68,9 @@ If a ritual is comforting, keep it separate from financial commitments. Seeing 3
 
 ## A two-card reflection about resources
 
-You can connect these questions with tarot without claiming that the systems predict the same outcome. [Three of Pentacles](/tarot-card-meanings/three-of-pentacles) offers themes of skill and collaboration; [Six of Pentacles](/tarot-card-meanings/six-of-pentacles) invites reflection on giving and receiving, and our [Six of Pentacles meaning guide](/blog/six-of-pentacles-tarot-card-meaning) walks the card in full.
+You can connect these questions with tarot without claiming that the systems predict the same outcome. [Three of Pentacles](/tarot-card-meanings/three-of-pentacles) offers themes of skill and collaboration; [Six of Pentacles](/tarot-card-meanings/six-of-pentacles) invites reflection on giving and receiving, and our [Six of Pentacles meaning guide](/tarot-card-meanings/six-of-pentacles) walks the card in full.
 
-Draw one card for a resource you may be overlooking and one for a question that deserves attention. Record a practical action beside each. The [888 money and balance article](/blog/888-angel-number-meaning) explores a related symbolic theme without promising a windfall.
+Draw one card for a resource you may be overlooking and one for a question that deserves attention. Record a practical action beside each. The [888 money and balance article](/angel-numbers) explores a related symbolic theme without promising a windfall.
 
 ## Questions about 333 and money
 

@@ -80,7 +80,7 @@ If you are a Capricorn, you do not have to live up to a stereotype of being seri
 
 You can read your [Capricorn horoscope](/horoscope/capricorn) for a reflective daily prompt, then test it against your actual day, or start with the [Capricorn sign guide](/zodiac/capricorn) for the full sign picture. Keep what helps you notice your life more clearly. Leave what asks you to make a major decision without evidence.
 
-If you are working through the animals of the zodiac, our guides to the [Taurus animal](/blog/taurus-animal-meaning) and the [Virgo animal](/blog/virgo-animal-meaning) follow the same approach. The [Capricorn zodiac sign page](/zodiac/capricorn) covers dates, element and the Devil card, and the [Capricorn and Aquarius compatibility](/blog/capricorn-and-aquarius-compatibility) guide shows how the sign reads inside a pairing.
+If you are working through the animals of the zodiac, our guides to the [Taurus animal](/blog/taurus-animal-meaning) and the [Virgo animal](/blog/virgo-animal-meaning) follow the same approach. The [Capricorn zodiac sign page](/zodiac/capricorn) covers dates, element and the Devil card, and the [Capricorn and Aquarius compatibility](/zodiac-compatibility/capricorn-and-aquarius) guide shows how the sign reads inside a pairing.
 
 ## Questions about the Capricorn animal
 

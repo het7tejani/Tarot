@@ -10,7 +10,7 @@ published: "true"
 
 The Six of Cups tarot card meaning is the warmth of what came before. It shows up when an old friend reappears, when a childhood memory comforts you or when someone does you a kindness with nothing to gain.
 
-The card belongs to the suit of Cups, the suit of emotions and relationships. After the grief of the [Five of Cups](/blog/five-of-cups-tarot-card-meaning), it offers a softer place to rest: the past, and the people who were kind there.
+The card belongs to the suit of Cups, the suit of emotions and relationships. After the grief of the [Five of Cups](/tarot-card-meanings/five-of-cups), it offers a softer place to rest: the past, and the people who were kind there.
 
 ![Six chalices overflowing with white flowers on the stone steps of an old house in warm sunlight, showing nostalgia](/blog-images/six-of-cups-tarot-card-meaning-creative-1.webp)
 

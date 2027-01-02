@@ -40,7 +40,7 @@ It can also describe a couple under financial strain. Stress can make partners r
 
 ## Work, money and health
 
-At work, the Five of Pentacles may reflect job insecurity, a stalled project or feeling excluded from a team. The [Six of Pentacles](/blog/six-of-pentacles-tarot-card-meaning) is the natural next card, because it shows help being exchanged rather than only needed.
+At work, the Five of Pentacles may reflect job insecurity, a stalled project or feeling excluded from a team. The [Six of Pentacles](/tarot-card-meanings/six-of-pentacles) is the natural next card, because it shows help being exchanged rather than only needed.
 
 For money, use the card as a prompt to look at real numbers. Tarot cannot tell you whether a bill will be paid. It can nudge you to open the account, call the lender and ask what options exist.
 

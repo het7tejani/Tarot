@@ -40,7 +40,7 @@ Boundaries are healthy. Isolation is different. Let a trusted person earn a litt
 
 ## Work, money and recovery
 
-At work, the Nine of Wands often shows a push to the finish with little energy left. The [Eight of Wands](/blog/eight-of-wands-tarot-card-meaning) is the faster stage, and the Nine is the slower, more tired one. The next card, the [Ten of Wands](/blog/ten-of-wands-tarot-card-meaning), warns about carrying too much.
+At work, the Nine of Wands often shows a push to the finish with little energy left. The [Eight of Wands](/tarot-card-meanings/eight-of-wands) is the faster stage, and the Nine is the slower, more tired one. The next card, the [Ten of Wands](/blog/ten-of-wands-tarot-card-meaning), warns about carrying too much.
 
 For money, the card suggests protecting your reserves and avoiding new risks while you finish what you started.
 

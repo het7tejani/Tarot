@@ -44,7 +44,7 @@ A practical Scorpio reflection is simple: say what you know, name what you only 
 
 In love, the traditional Scorpio profile wants honesty and depth. A partner does not need to be dramatic. They do need to be consistent, because broken trust is the place Scorpio symbolism becomes hardest.
 
-Water sign pairings such as Cancer and Pisces are often described as emotionally natural. Earth signs such as Taurus and Capricorn can bring steadiness. Compatibility is still a conversation, not a score. Our guides to [Scorpio and Cancer compatibility](/blog/scorpio-and-cancer-compatibility), [Pisces and Scorpio compatibility](/blog/pisces-and-scorpio-compatibility) and [Taurus and Scorpio compatibility](/blog/taurus-and-scorpio-compatibility) look at those dynamics without guarantees.
+Water sign pairings such as Cancer and Pisces are often described as emotionally natural. Earth signs such as Taurus and Capricorn can bring steadiness. Compatibility is still a conversation, not a score. Our guides to [Scorpio and Cancer compatibility](/blog/scorpio-and-cancer-compatibility), [Pisces and Scorpio compatibility](/blog/pisces-and-scorpio-compatibility) and [Taurus and Scorpio compatibility](/zodiac-compatibility/taurus-and-scorpio) look at those dynamics without guarantees.
 
 As a friend, the Scorpio pattern is often few bonds, kept carefully. The gift is presence during hard moments. The work is letting good people be imperfect.
 

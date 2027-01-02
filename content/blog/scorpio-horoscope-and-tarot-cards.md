@@ -80,6 +80,6 @@ Water, along with Cancer and Pisces.
 
 It is general by design. Use it as a prompt for reflection, then check it against your own week.
 
-Looking for a birthday guide? Read the [October 31 zodiac sign](/blog/october-31-zodiac-sign) or the [November 1 zodiac sign](/blog/november-1-zodiac-sign). For the opposite sign, see [Taurus and Scorpio compatibility](/blog/taurus-and-scorpio-compatibility).
+Looking for a birthday guide? Read the [October 31 zodiac sign](/blog/october-31-zodiac-sign) or the [November 1 zodiac sign](/blog/november-1-zodiac-sign). For the opposite sign, see [Taurus and Scorpio compatibility](/zodiac-compatibility/taurus-and-scorpio).
 
 For the sign itself, our [Scorpio zodiac sign traits](/blog/scorpio-zodiac-sign-traits) guide covers personality, dates and love style.

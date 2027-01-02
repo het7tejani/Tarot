@@ -20,7 +20,7 @@ Gemini season is usually listed as approximately May 21 to June 20 or 21. The ex
 
 For a birthday right on a sign boundary, a calculated birth chart is more useful than a generic calendar. For June 13, you do not need a birth time to identify the tropical Sun sign. You do need one for a reliable rising sign and house placements.
 
-Read [Gemini zodiac dates](/blog/gemini-zodiac-dates) for the season as a whole. If another system gives a different result, first check whether it uses the sidereal zodiac. A different reference system can produce a different answer without changing the tropical date range.
+Read [Gemini zodiac dates](/zodiac/gemini) for the season as a whole. If another system gives a different result, first check whether it uses the sidereal zodiac. A different reference system can produce a different answer without changing the tropical date range.
 
 ## Mercury and the habit of making connections
 
@@ -46,7 +46,7 @@ Astrology often describes Gemini as enjoying mental variety and conversation. Th
 
 Rather than ranking signs as good or bad matches, compare needs. How much time together feels comfortable? What happens when one person wants to change plans? Can either person say they are bored, tired or hurt without starting a contest?
 
-For one specific pairing, our [Gemini and Sagittarius compatibility guide](/blog/gemini-and-sagittarius-compatibility) looks at two signs often discussed through freedom and exploration. The actual relationship still depends on consent, respect and what both people do.
+For one specific pairing, our [Gemini and Sagittarius compatibility guide](/zodiac-compatibility/gemini-and-sagittarius) looks at two signs often discussed through freedom and exploration. The actual relationship still depends on consent, respect and what both people do.
 
 ## A birthday reflection you can actually use
 

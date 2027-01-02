@@ -36,7 +36,7 @@ A grounded reading makes space to acknowledge the work without promising a rewar
 
 In a relationship reading, the World can prompt reflection on a chapter you have shared. Perhaps you have worked through an ordinary change or reached an agreement that now feels settled. The card does not establish what your partner feels; ask them how the experience has been for them.
 
-You do not need to make a larger commitment because a reading seems favourable. A conversation about living together still needs agreement about the actual arrangement. Read the [Lovers guide](/blog/the-lovers-tarot-card-meaning) for a related reflection on values and mutual choice.
+You do not need to make a larger commitment because a reading seems favourable. A conversation about living together still needs agreement about the actual arrangement. Read the [Lovers guide](/tarot-card-meanings/the-lovers) for a related reflection on values and mutual choice.
 
 If you are single, wholeness does not mean becoming perfectly healed before you can date. Consider which parts of your life you enjoy and which kind of connection you want to make room for. Being in a relationship is not a certificate that you have completed personal growth.
 
@@ -48,7 +48,7 @@ Reversed, the World is often read through incompletion or a lack of closure. Beg
 
 If a task remains, define it narrowly. "Send the final file" can be completed; "make everything feel perfect" cannot. If the work is already done, more checking may not add anything useful. You may need rest or a clearer definition of enough.
 
-Sometimes the goal itself no longer fits. You are allowed to review what you were working towards rather than treating the card as an order to keep going. The [Hanged Man guide](/blog/the-hanged-man-tarot-card-meaning) offers a different angle on pausing before the next action.
+Sometimes the goal itself no longer fits. You are allowed to review what you were working towards rather than treating the card as an order to keep going. The [Hanged Man guide](/tarot-card-meanings/the-hanged-man) offers a different angle on pausing before the next action.
 
 ## Work, money and the next chapter
 

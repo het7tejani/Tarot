@@ -18,7 +18,7 @@ Contemporary tarot guides connect The Moon with unclear paths, imagination and t
 
 There is no single mandatory definition. Labyrinthos discusses both continuing uncertainty and confusion easing. That range is a reason to stay curious, not to choose whichever interpretation confirms what you already fear or hope.
 
-The [Moon card meaning guide](/tarot-card-meanings/the-moon) covers the wider symbolism. For the complete journal guide, read [The Moon tarot card meaning](/blog/the-moon-tarot-card-meaning). This article focuses on questions you can use after drawing the reversal.
+The [Moon card meaning guide](/tarot-card-meanings/the-moon) covers the wider symbolism. For the complete journal guide, read [The Moon tarot card meaning](/tarot-card-meanings/the-moon). This article focuses on questions you can use after drawing the reversal.
 
 ## Separate an observation from a story
 
@@ -64,7 +64,7 @@ Question two: what is one realistic way to learn more?
 
 Record the answers before drawing anything else. If you want another symbolic perspective, the [Hermit guide](/tarot-card-meanings/the-hermit) explores inward attention, the [Hermit reversed guide](/blog/the-hermit-reversed-connection) looks at when time alone starts to feel like isolation, while the [card meanings library](/tarot-card-meanings) lets you compare interpretations. More cards are not a substitute for the missing fact.
 
-For a card about pausing on purpose instead of pushing through fog, read the [Hanged Man tarot card meaning](/blog/the-hanged-man-tarot-card-meaning). The [Star tarot meaning](/blog/the-star-tarot-card-meaning) covers the calm that comes after.
+For a card about pausing on purpose instead of pushing through fog, read the [Hanged Man tarot card meaning](/tarot-card-meanings/the-hanged-man). The [Star tarot meaning](/tarot-card-meanings/the-star) covers the calm that comes after.
 ## Questions about The Moon reversed
 
 ### Does it mean someone is lying?

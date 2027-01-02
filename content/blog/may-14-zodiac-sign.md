@@ -44,13 +44,13 @@ In Golden Dawn-style tarot correspondences, the third decan of Taurus is linked 
 
 This is a symbolic birthday association, not a personal card drawn for you. It can still offer a good writing prompt. What have you invested in recently? What evidence shows that it is working? What needs to change before you give it more time?
 
-The [Six of Pentacles](/blog/six-of-pentacles-tarot-card-meaning) asks about fair exchange, while the [Three of Pentacles](/blog/three-of-pentacles-tarot-card-meaning) asks about shared work. Read together, the Pentacles suit gives you different questions about practical life without pretending to decide it for you.
+The [Six of Pentacles](/tarot-card-meanings/six-of-pentacles) asks about fair exchange, while the [Three of Pentacles](/blog/three-of-pentacles-tarot-card-meaning) asks about shared work. Read together, the Pentacles suit gives you different questions about practical life without pretending to decide it for you.
 
 ## Love and compatibility
 
 Taurus descriptions often value consistency in relationships. The useful part is the question behind that description: what makes you feel able to trust someone? Some people want reliable plans; others need direct conversation. A birthday cannot answer that on your behalf.
 
-Sun-sign compatibility is a broad tradition, not a verdict on a couple. Shared values and respect matter more than whether a list calls two signs a match. Our [Taurus and Scorpio compatibility guide](/blog/taurus-and-scorpio-compatibility) treats the opposite-sign pairing as a reflection on difference rather than a promise about chemistry.
+Sun-sign compatibility is a broad tradition, not a verdict on a couple. Shared values and respect matter more than whether a list calls two signs a match. Our [Taurus and Scorpio compatibility guide](/zodiac-compatibility/taurus-and-scorpio) treats the opposite-sign pairing as a reflection on difference rather than a promise about chemistry.
 
 If you are choosing whether to continue a relationship, look at what happens between you. A chart should not excuse pressure or disrespect.
 

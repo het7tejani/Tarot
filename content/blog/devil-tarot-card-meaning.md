@@ -8,7 +8,7 @@ metaTitle: "Devil Tarot Card Meaning: Upright, Reversed, Love | The Psychic Stud
 published: "true"
 ---
 
-The Devil tarot card meaning is the attachment you keep choosing. The Devil is card 15 of the Major Arcana, and it frightens people more than it should. In a reading it rarely announces an outside enemy. It points at the chain you have gotten used to wearing, the habit, fear or arrangement that limits you while telling you it cannot be changed. Where [Death](/blog/death-tarot-card-meaning) clears what is finished, the Devil holds on to what should have been finished long ago.
+The Devil tarot card meaning is the attachment you keep choosing. The Devil is card 15 of the Major Arcana, and it frightens people more than it should. In a reading it rarely announces an outside enemy. It points at the chain you have gotten used to wearing, the habit, fear or arrangement that limits you while telling you it cannot be changed. Where [Death](/tarot-card-meanings/death) clears what is finished, the Devil holds on to what should have been finished long ago.
 
 In the Rider-Waite deck a horned, bat-winged figure crouches on a black pedestal, one hand raised, a torch pointing down in the other. At his feet stand a naked man and woman, small horns on their heads, loose chains around their necks, the chains looped to the pedestal. An inverted pentagram sits above the figure's brow.
 
@@ -55,4 +55,4 @@ Sometimes it flags outside pressure, a controlling partner or a rigged arrangeme
 **What zodiac sign belongs to the Devil?**
 The Devil is linked to Capricorn, the sign of ambition, structure and material mastery. The connection is the shadow side of that drive: when the climb becomes the cage.
 
-For the card on its own, see the [Devil card page](/tarot-card-meanings/the-devil). If the sudden-release side of this theme speaks to you, [the Tower](/blog/the-tower-tarot-card-meaning) shows what happens when the chain breaks all at once, and [the Moon](/blog/the-moon-tarot-card-meaning) looks at the fears that feed it. To ask what is holding you right now, the [free tarot draw](/free-tarot) takes under a minute.
+For the card on its own, see the [Devil card page](/tarot-card-meanings/the-devil). If the sudden-release side of this theme speaks to you, [the Tower](/tarot-card-meanings/the-tower) shows what happens when the chain breaks all at once, and [the Moon](/tarot-card-meanings/the-moon) looks at the fears that feed it. To ask what is holding you right now, the [free tarot draw](/free-tarot) takes under a minute.

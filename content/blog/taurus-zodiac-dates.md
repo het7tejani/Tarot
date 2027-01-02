@@ -16,7 +16,7 @@ So what month is Taurus? Two of them. The sign starts in the second half of Apri
 
 ## Taurus dates at a glance
 
-Next in the zodiac wheel after Taurus: [Gemini zodiac dates](/blog/gemini-zodiac-dates), then the [Cancer zodiac dates](/blog/cancer-zodiac-dates).
+Next in the zodiac wheel after Taurus: [Gemini zodiac dates](/zodiac/gemini), then the [Cancer zodiac dates](/zodiac/cancer).
 
 **Taurus season: April 20 to May 20.**
 
@@ -50,7 +50,7 @@ Taurus tends to do best with other earth signs and with water signs that appreci
 
 Taurus and Libra shares a ruler in Venus and is the pairing we cover in detail in our guide to [Taurus and Libra](/zodiac-compatibility/taurus-and-libra). You can also read the weekly [Taurus horoscope](/horoscope/taurus).
 
-The next sign in the wheel is covered in our [Gemini zodiac dates](/blog/gemini-zodiac-dates) guide.
+The next sign in the wheel is covered in our [Gemini zodiac dates](/zodiac/gemini) guide.
 
 The trickiest day of the whole range is the first one. Our guide to the [April 20 zodiac sign](/blog/april-20-zodiac-sign) explains why that birthday can be Aries or Taurus depending on the year.
 ## FAQ

@@ -10,7 +10,7 @@ published: "true"
 
 Justice reversed comes up when something feels unfair and you need to work out where the imbalance began. Perhaps two people agreed to split a job and one person has quietly been doing most of it. Perhaps a decision was made before everyone had a chance to speak. Start by finding out what was agreed and what actually happened.
 
-In the Rider-Waite-Smith deck, [Justice](/blog/justice-tarot-card-meaning) holds up a sword and a pair of scales. The scales are a useful detail for a reversed reading. Before judging what is in the pans, check whether the scales themselves are level. The rule might be applied unevenly, or the rule might be unfair in the first place.
+In the Rider-Waite-Smith deck, [Justice](/tarot-card-meanings/justice) holds up a sword and a pair of scales. The scales are a useful detail for a reversed reading. Before judging what is in the pans, check whether the scales themselves are level. The rule might be applied unevenly, or the rule might be unfair in the first place.
 
 ![An engraved brass weight and a green quill beside two blank sheets on velvet](/blog-images/justice-reversed-when-the-scales-tip-creative-1.webp)
 

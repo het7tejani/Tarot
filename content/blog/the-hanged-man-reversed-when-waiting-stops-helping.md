@@ -10,7 +10,7 @@ published: "true"
 
 The Hanged Man reversed asks what the wait is doing for you. Sometimes the pause has run its course and you are putting off a choice. Sometimes you are eager to move just as a pause is beginning to show you something useful. Ask what could change if you gave it another week. If you can't name anything, the delay deserves a closer look.
 
-On the [Hanged Man upright](/blog/the-hanged-man-tarot-card-meaning), the figure hangs by one foot from living wood, with a halo around his head and a calm face. That calm makes the pause look deliberate. In the reversed reading, consider whether staying in the same position still feels like a decision you are making.
+On the [Hanged Man upright](/tarot-card-meanings/the-hanged-man), the figure hangs by one foot from living wood, with a halo around his head and a calm face. That calm makes the pause look deliberate. In the reversed reading, consider whether staying in the same position still feels like a decision you are making.
 
 ![A gold key on a stone windowsill beside ivy and a closed green window](/blog-images/the-hanged-man-reversed-when-waiting-stops-helping-creative-1.webp)
 

@@ -82,4 +82,4 @@ Yes. Readers use different methods. Decide how you will read the deck before dra
 
 Tarot here is for entertainment and personal reflection, not medical, legal or financial advice.
 
-For the wider card, read [the Empress tarot meaning](/blog/the-empress-tarot-card-meaning), including its symbols and creative-life reflections.
+For the wider card, read [the Empress tarot meaning](/tarot-card-meanings/the-empress), including its symbols and creative-life reflections.

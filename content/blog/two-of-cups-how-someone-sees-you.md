@@ -38,7 +38,7 @@ The reversed card can also describe a broken agreement. Something was understood
 
 ## In love, friendship and work
 
-In love readings, the Two of Cups marks mutual attraction and early commitment. It appears constantly in readings about new relationships, reconciliations and proposals. As how a partner sees you, it says they still choose this, not from habit but from preference. Our guide to [The Lovers](/blog/the-lovers-tarot-card-meaning) covers the bigger commitment card this one grows toward.
+In love readings, the Two of Cups marks mutual attraction and early commitment. It appears constantly in readings about new relationships, reconciliations and proposals. As how a partner sees you, it says they still choose this, not from habit but from preference. Our guide to [The Lovers](/tarot-card-meanings/the-lovers) covers the bigger commitment card this one grows toward.
 
 In friendship readings, the card describes real mutual regard rather than convenience. The person does not keep you around for what you provide. They would notice your absence.
 

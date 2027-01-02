@@ -10,7 +10,7 @@ published: "true"
 
 Judgement reversed shows up when you already know the thing and keep not acting on it. The conversation you have rehearsed in the shower. The message you have typed and deleted twice. The realisation that arrived in October and is still sitting there in December. The card is not asking for a bigger insight. It is asking why the one you have is still on the shelf.
 
-In the Rider-Waite deck, [Judgement](/blog/judgement-tarot-card-meaning) shows figures rising from open coffins as a trumpet sounds above them. The bodies are grey, the arms lifted, and the whole scene is about answering something. Reversed, the trumpet still sounds and the figures stay where they are. That is the honest picture of most postponements.
+In the Rider-Waite deck, [Judgement](/tarot-card-meanings/judgement) shows figures rising from open coffins as a trumpet sounds above them. The bodies are grey, the arms lifted, and the whole scene is about answering something. Reversed, the trumpet still sounds and the figures stay where they are. That is the honest picture of most postponements.
 
 ![An antique brass trumpet lying on worn stone steps in dim light](/blog-images/judgement-reversed-when-the-call-goes-unanswered-creative-1.webp)
 

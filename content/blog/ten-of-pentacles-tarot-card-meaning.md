@@ -40,7 +40,7 @@ Look for shared values on money, family and home. The card favors a partner who 
 
 ## Work, money and health
 
-At work, the Ten of Pentacles often shows a secure role, a family business or a project that outlasts you. Think about how you can support the next person in line. The [Nine of Pentacles](/blog/nine-of-pentacles-tarot-card-meaning) shows personal independence, and this card widens it to the family.
+At work, the Ten of Pentacles often shows a secure role, a family business or a project that outlasts you. Think about how you can support the next person in line. The [Nine of Pentacles](/tarot-card-meanings/nine-of-pentacles) shows personal independence, and this card widens it to the family.
 
 For money, the card suggests long-term planning such as savings, insurance and investments. It does not promise wealth. Verify every figure and ask a qualified adviser.
 

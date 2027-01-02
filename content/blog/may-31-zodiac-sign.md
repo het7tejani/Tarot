@@ -14,7 +14,7 @@ This guide covers what the sign says about a May 31 birthday, where the date fal
 
 ## Why May 31 is always Gemini
 
-The Sun moves from Taurus into Gemini on May 20 or 21. Only those dates can shift between signs from year to year. May 31 falls ten days after the change, so it stays Gemini in every birth year. If you were born on May 20 or 21, a [birth chart](/birth-chart) settles the sign. For May 31, you can stop checking. The full range is laid out in our [Gemini zodiac dates guide](/blog/gemini-zodiac-dates).
+The Sun moves from Taurus into Gemini on May 20 or 21. Only those dates can shift between signs from year to year. May 31 falls ten days after the change, so it stays Gemini in every birth year. If you were born on May 20 or 21, a [birth chart](/birth-chart) settles the sign. For May 31, you can stop checking. The full range is laid out in our [Gemini zodiac dates guide](/zodiac/gemini).
 
 If you are looking up May in general, our [May star sign guide](/blog/may-star-sign) explains why the month splits between Taurus and Gemini.
 

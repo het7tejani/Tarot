@@ -40,7 +40,7 @@ Look for patient, honest effort. The card favors a bond that grows at a calm pac
 
 ## Work, money and health
 
-At work, the Page of Pentacles often shows an apprenticeship, a new project or a chance to learn. Take notes and ask for feedback. The [Ace of Pentacles](/blog/ace-of-pentacles-tarot-card-meaning) is the seed, and the Page is the student who tends it.
+At work, the Page of Pentacles often shows an apprenticeship, a new project or a chance to learn. Take notes and ask for feedback. The [Ace of Pentacles](/tarot-card-meanings/ace-of-pentacles) is the seed, and the Page is the student who tends it.
 
 For money, the card suggests learning the basics, such as budgeting and saving. It does not promise a result. Verify every figure.
 

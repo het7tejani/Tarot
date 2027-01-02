@@ -12,7 +12,7 @@ The Lovers reversed is commonly associated with disharmony, different priorities
 
 Start with the situation rather than a prediction. What feels out of step? Is there an actual disagreement, an unclear expectation or a decision you have been postponing? Naming the issue gives you something to discuss beyond the card.
 
-For the wider upright interpretation, read the [Lovers tarot card meaning guide](/blog/the-lovers-tarot-card-meaning), which focuses on mutual choice and shared values.
+For the wider upright interpretation, read the [Lovers tarot card meaning guide](/tarot-card-meanings/the-lovers), which focuses on mutual choice and shared values.
 
 ## The Lovers reversed meaning
 

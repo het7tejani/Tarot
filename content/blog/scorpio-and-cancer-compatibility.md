@@ -42,7 +42,7 @@ Some habits help this pair. Say small things early, before they pile up. Agree o
 
 A Scorpio and Cancer pair also does well when it has a shared project, like a home, a garden or a long trip. Water signs bond through building something that holds feeling.
 
-For a different pairing, compare it with [Taurus and Scorpio](/blog/taurus-and-scorpio-compatibility), where the signs sit opposite each other. For other combinations, use the [zodiac compatibility guide](/zodiac-compatibility). Compatibility readings describe patterns between sign types. They do not say how any real couple will fare.
+For a different pairing, compare it with [Taurus and Scorpio](/zodiac-compatibility/taurus-and-scorpio), where the signs sit opposite each other. For other combinations, use the [zodiac compatibility guide](/zodiac-compatibility). Compatibility readings describe patterns between sign types. They do not say how any real couple will fare.
 
 ## Scorpio and Cancer questions
 

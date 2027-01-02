@@ -54,7 +54,7 @@ One list associated with the First Book of Enoch includes Uriel, Raphael, Raguel
 
 Avoid turning a list from one text into a claim that every religion teaches the same seven figures. The number seven and the names used need their own context. When comparing guides, ask which book or tradition each writer is discussing.
 
-This also separates archangel names from contemporary [angel-number interpretations](/blog/333-angel-number-meaning). A numerology guide and an account of a religious text are different kinds of material. One does not authenticate the other.
+This also separates archangel names from contemporary [angel-number interpretations](/angel-numbers/333). A numerology guide and an account of a religious text are different kinds of material. One does not authenticate the other.
 
 ## Using the names respectfully
 
@@ -62,7 +62,7 @@ If these figures belong to your faith, your community's teaching is a better gui
 
 You do not need to buy a reading or identify a personal archangel to learn about the subject. Be cautious of claims that you must pay immediately to remove a threat or secure protection. No name on this page verifies such a claim.
 
-The [earth-angel eye-colour guide](/blog/what-color-eyes-do-earth-angels-have) addresses another modern spiritual question while separating symbolism from physical evidence. For a card-based reflection instead, the [Star tarot guide](/blog/the-star-tarot-card-meaning) explores hope without promising an outcome.
+The [earth-angel eye-colour guide](/blog/what-color-eyes-do-earth-angels-have) addresses another modern spiritual question while separating symbolism from physical evidence. For a card-based reflection instead, the [Star tarot guide](/tarot-card-meanings/the-star) explores hope without promising an outcome.
 
 ## Common questions
 

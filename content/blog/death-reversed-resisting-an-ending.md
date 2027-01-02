@@ -8,7 +8,7 @@ metaTitle: "Death Reversed Tarot Card Meaning | The Psychic Studio"
 published: "true"
 ---
 
-Death reversed is the card of an ending you are holding back. Upright, [Death](/blog/death-tarot-card-meaning) is the clean cut: something finishes, and the ground is clear for what comes next. Reversed, the ending has been postponed and the situation is being kept alive by effort.
+Death reversed is the card of an ending you are holding back. Upright, [Death](/tarot-card-meanings/death) is the clean cut: something finishes, and the ground is clear for what comes next. Reversed, the ending has been postponed and the situation is being kept alive by effort.
 
 This is not a card of physical death in either position. Readers treat it as change, and the reversed version as change that has stalled.
 
@@ -69,7 +69,7 @@ It often means a stage of it is over. Some relationships end, and some are rebui
 **What does Death reversed mean as a yes or no?**
 It leans no, or a not yet, because something has to be released before the answer can move.
 
-For the card read upright, see [Death tarot card meaning](/blog/death-tarot-card-meaning). If the theme is a change you keep postponing, [The Tower reversed](/blog/the-tower-reversed-postponed-change) covers the same ground from the other side.
+For the card read upright, see [Death tarot card meaning](/tarot-card-meanings/death). If the theme is a change you keep postponing, [The Tower reversed](/blog/the-tower-reversed-postponed-change) covers the same ground from the other side.
 
 ## Death reversed beside the Four of Swords
 
@@ -83,4 +83,4 @@ The test is simple. In the Four of Swords you can say what you are resting for. 
 
 If both appear, the reading is usually about timing. The rest was right and it has run its course. What comes next is one concrete step: the conversation, the form, the message, the appointment.
 
-Death upright is the ending itself. For that version, read [Death tarot card meaning](/blog/death-tarot-card-meaning).
+Death upright is the ending itself. For that version, read [Death tarot card meaning](/tarot-card-meanings/death).

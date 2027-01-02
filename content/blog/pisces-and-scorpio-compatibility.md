@@ -42,9 +42,9 @@ Trust builds when Scorpio stops running tests and Pisces stops dodging questions
 
 ## The tarot cards for this pair
 
-Every zodiac sign has a Major Arcana card in the Golden Dawn mapping. Pisces belongs to The Moon, the card of intuition, dreams and everything felt but not yet seen, which fits the most inward sign of the zodiac. Our guide to [The Moon](/blog/the-moon-tarot-card-meaning) covers that card in full.
+Every zodiac sign has a Major Arcana card in the Golden Dawn mapping. Pisces belongs to The Moon, the card of intuition, dreams and everything felt but not yet seen, which fits the most inward sign of the zodiac. Our guide to [The Moon](/tarot-card-meanings/the-moon) covers that card in full.
 
-Scorpio belongs to Death, the card of endings that clear ground for renewal. That pairing surprises people until they understand the card: it was never about literal death, and Scorpio was never about literal danger. Both are about transformation. Read the full [Death tarot card meaning](/blog/death-tarot-card-meaning) for the upright and reversed readings.
+Scorpio belongs to Death, the card of endings that clear ground for renewal. That pairing surprises people until they understand the card: it was never about literal death, and Scorpio was never about literal danger. Both are about transformation. Read the full [Death tarot card meaning](/tarot-card-meanings/death) for the upright and reversed readings.
 
 Together the two cards describe the relationship neatly: The Moon feels the depth, and Death changes what it finds there.
 
@@ -52,7 +52,7 @@ Together the two cards describe the relationship neatly: The Moon feels the dept
 
 Two practices carry this pair further than any others. First, say the quiet things early. Scorpio should voice suspicions while they are still small enough to discuss, and Pisces should answer directly even when a soft deflection would be easier. Second, keep a shared outlet for all that feeling. Couples with this much emotional water do best when it flows somewhere: travel, a creative project, a home they build together.
 
-For a look at how Scorpio pairs with another water sign, see our [Scorpio and Cancer compatibility](/blog/scorpio-and-cancer-compatibility) guide, and for a pairing built on opposite instincts, [Capricorn and Aquarius](/blog/capricorn-and-aquarius-compatibility).
+For a look at how Scorpio pairs with another water sign, see our [Scorpio and Cancer compatibility](/blog/scorpio-and-cancer-compatibility) guide, and for a pairing built on opposite instincts, [Capricorn and Aquarius](/zodiac-compatibility/capricorn-and-aquarius).
 
 ## Questions about Pisces and Scorpio
 

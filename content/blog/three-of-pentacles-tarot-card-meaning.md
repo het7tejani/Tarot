@@ -42,7 +42,7 @@ In a relationship reading, this card can symbolise the practical side of partner
 
 For someone dating, the card can prompt attention to cooperation. Does the other person help make a plan? Can you disagree without turning the conversation into a contest? Tarot cannot establish their feelings, but their behaviour gives you something real to consider.
 
-Compare this with the [Six of Pentacles](/blog/six-of-pentacles-tarot-card-meaning), where the focus shifts toward giving, receiving and unequal power. One card asks how you work together; the other asks whether the exchange is fair.
+Compare this with the [Six of Pentacles](/tarot-card-meanings/six-of-pentacles), where the focus shifts toward giving, receiving and unequal power. One card asks how you work together; the other asks whether the exchange is fair.
 
 ## Career and money readings
 
@@ -50,15 +50,15 @@ At work, the Three of Pentacles is a good symbol for learning from people who kn
 
 For money questions, bring the symbolism back to practical checks. What skill needs practice before you charge for it? Does a joint project have written responsibilities and payment terms? The card cannot promise income, approval or a job offer. Those depend on circumstances outside a spread.
 
-The [Magician](/blog/the-magician-tarot-card-meaning) focuses on using the tools already available. The Three of Pentacles adds the value of another person's expertise. Knowing when to ask for help is part of competence.
+The [Magician](/tarot-card-meanings/the-magician) focuses on using the tools already available. The Three of Pentacles adds the value of another person's expertise. Knowing when to ask for help is part of competence.
 
 ## A short practice for this card
 
 Choose one unfinished task. Describe the result in one sentence, then name the part you cannot yet do well. Find someone who can comment on that part. Give them a small, clear question rather than asking them to take over the whole project.
 
-After the conversation, record what changed. Perhaps the plan became simpler, or you noticed a mistake before it became expensive. That visible change is a better measure of collaboration than how agreeable the conversation felt. The [Empress](/blog/the-empress-tarot-card-meaning) offers a related reflection on giving a project the conditions it needs to grow.
+After the conversation, record what changed. Perhaps the plan became simpler, or you noticed a mistake before it became expensive. That visible change is a better measure of collaboration than how agreeable the conversation felt. The [Empress](/tarot-card-meanings/the-empress) offers a related reflection on giving a project the conditions it needs to grow.
 
-When teamwork raises questions about control, the [Four of Pentacles tarot card meaning](/blog/four-of-pentacles-tarot-card-meaning) asks what should be protected and what can be shared.
+When teamwork raises questions about control, the [Four of Pentacles tarot card meaning](/tarot-card-meanings/four-of-pentacles) asks what should be protected and what can be shared.
 
 ## Common questions
 

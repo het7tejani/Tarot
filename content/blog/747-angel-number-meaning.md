@@ -66,7 +66,7 @@ Either result is more useful than another search for a definition, and both are 
 
 ## A tarot reflection for 747
 
-[The Hermit](/tarot-card-meanings/the-hermit) carries the seven's inward search, and [The Emperor](/tarot-card-meanings/the-emperor) carries the four's structure and order. Draw two cards: what is my intuition saying, and what structure would honor it? Record one action under each. The [card meanings library](/tarot-card-meanings) can help with unfamiliar images. Related guides cover [757](/blog/757-angel-number-meaning) and [888](/blog/888-angel-number-meaning), and the [angel numbers hub](/angel-numbers) collects the full set of number guides.
+[The Hermit](/tarot-card-meanings/the-hermit) carries the seven's inward search, and [The Emperor](/tarot-card-meanings/the-emperor) carries the four's structure and order. Draw two cards: what is my intuition saying, and what structure would honor it? Record one action under each. The [card meanings library](/tarot-card-meanings) can help with unfamiliar images. Related guides cover [757](/blog/757-angel-number-meaning) and [888](/angel-numbers), and the [angel numbers hub](/angel-numbers) collects the full set of number guides.
 
 ## What to watch for in paid number readings
 

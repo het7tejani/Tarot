@@ -10,7 +10,7 @@ published: "true"
 
 If your birthday is June 19, your zodiac sign is Gemini in most years. Gemini season usually runs from May 21 to June 20, so June 19 sits near the end of the sign. The exact moment the Sun enters Cancer changes each year, but June 19 is almost always on the Gemini side.
 
-That small timing question explains why some people born close to June 21 feel unsure. A birthday on June 19 is much clearer. For the full range and edge dates, read our guide to [Gemini zodiac dates](/blog/gemini-zodiac-dates).
+That small timing question explains why some people born close to June 21 feel unsure. A birthday on June 19 is much clearer. For the full range and edge dates, read our guide to [Gemini zodiac dates](/zodiac/gemini).
 
 ![Finishing one notebook idea illustrates giving curiosity a clear container](/blog-images/june-19-zodiac-sign-creative-1.webp)
 
@@ -36,7 +36,7 @@ A useful practice for this birthday is to finish one thought before starting ano
 
 June 19 is close to the end of Gemini, but it is usually still Gemini. The Sun normally enters Cancer around June 20 or 21. If you were born on June 19, you would need an unusual birth year and birth time calculation for the Sun to have moved into Cancer.
 
-If you want the exact answer for your birth year, use a [birth chart](/birth-chart) with your date, time and place. The chart also shows your Moon and rising signs, which many people find more personal than a Sun sign alone. Our [Cancer zodiac dates](/blog/cancer-zodiac-dates) guide explains the neighboring range.
+If you want the exact answer for your birth year, use a [birth chart](/birth-chart) with your date, time and place. The chart also shows your Moon and rising signs, which many people find more personal than a Sun sign alone. Our [Cancer zodiac dates](/zodiac/cancer) guide explains the neighboring range.
 
 Astrologers sometimes use the word cusp for birthdays near a sign change. It is better treated as a question about the exact Sun position, not as a separate thirteenth sign with fixed rules.
 

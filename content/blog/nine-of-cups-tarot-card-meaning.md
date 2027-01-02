@@ -10,7 +10,7 @@ published: "true"
 
 The Nine of Cups tarot card meaning is getting what you asked for. It shows up when a wish lands, when a long effort pays off or when life finally feels comfortable enough to enjoy.
 
-The card belongs to the suit of Cups, the suit of emotions and pleasure. It follows the walk away from the [Eight of Cups](/blog/eight-of-cups-tarot-card-meaning), and it shows what you find when you leave what was empty: something that fills.
+The card belongs to the suit of Cups, the suit of emotions and pleasure. It follows the walk away from the [Eight of Cups](/tarot-card-meanings/eight-of-cups), and it shows what you find when you leave what was empty: something that fills.
 
 ![Nine golden chalices in a curved row on a draped table under a golden arch, showing abundance and contentment](/blog-images/nine-of-cups-tarot-card-meaning-creative-1.webp)
 

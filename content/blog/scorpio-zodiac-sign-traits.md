@@ -37,7 +37,7 @@ The weak points: jealousy, scorekeeping, and a habit of testing people instead o
 
 In love, the Scorpio zodiac sign wants depth or nothing. Casual works for a while, but Scorpio's steady state is fusion: shared secrets, shared plans, and a partner who is not afraid of intensity. They need honesty more than they need comfort, and they usually forgive the truth faster than a kind lie.
 
-Water sign pairings tend to feel natural. Our guides to [Scorpio and Cancer compatibility](/blog/scorpio-and-cancer-compatibility) and [Pisces and Scorpio compatibility](/blog/pisces-and-scorpio-compatibility) cover those matches. Earth signs, especially Taurus, bring the steadiness Scorpio secretly craves; see [Taurus and Scorpio compatibility](/blog/taurus-and-scorpio-compatibility).
+Water sign pairings tend to feel natural. Our guides to [Scorpio and Cancer compatibility](/blog/scorpio-and-cancer-compatibility) and [Pisces and Scorpio compatibility](/blog/pisces-and-scorpio-compatibility) cover those matches. Earth signs, especially Taurus, bring the steadiness Scorpio secretly craves; see [Taurus and Scorpio compatibility](/zodiac-compatibility/taurus-and-scorpio).
 
 As friends, Scorpios are few but fierce. They keep confidences, remember the details, and show up in a crisis with a plan.
 
@@ -57,7 +57,7 @@ Both moves protect against the same fear, which is being exposed or betrayed. Th
 
 ## Scorpio with the other signs
 
-Sun-sign compatibility is a starting vocabulary, not a verdict. Water pairings with [Cancer](/blog/scorpio-and-cancer-compatibility) and [Pisces](/blog/pisces-and-scorpio-compatibility) are often described as emotionally fluent. Earth pairings such as [Taurus](/blog/taurus-and-scorpio-compatibility) tend to balance Scorpio's intensity with steadiness. Air and fire pairings ask for more translation, especially around privacy and pace. The wider [zodiac compatibility guide](/zodiac-compatibility) covers every pairing.
+Sun-sign compatibility is a starting vocabulary, not a verdict. Water pairings with [Cancer](/blog/scorpio-and-cancer-compatibility) and [Pisces](/blog/pisces-and-scorpio-compatibility) are often described as emotionally fluent. Earth pairings such as [Taurus](/zodiac-compatibility/taurus-and-scorpio) tend to balance Scorpio's intensity with steadiness. Air and fire pairings ask for more translation, especially around privacy and pace. The wider [zodiac compatibility guide](/zodiac-compatibility) covers every pairing.
 
 ## Scorpio season and the Death card
 

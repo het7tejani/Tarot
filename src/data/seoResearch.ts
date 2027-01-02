@@ -472,7 +472,7 @@ export const RESEARCH_EVIDENCE = [
     "site": "purplegarden",
     "volume": "4.4K",
     "kd": "27",
-    "sourceUrl": "www.purplegarden.co/blog/the-hermit-tarot-card-meaning"
+    "sourceUrl": "www.purplegarden.co/tarot-card-meanings/the-hermit"
   },
   {
     "path": "/tarot-card-meanings/the-hanged-man",

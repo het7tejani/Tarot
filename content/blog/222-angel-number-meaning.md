@@ -8,7 +8,7 @@ metaTitle: "222 Angel Number Meaning: Love, Balance, Twin Flames | The Psychic S
 published: "true"
 ---
 
-The 222 angel number meaning is alignment you cannot see yet. Where [111 speaks of beginnings](/blog/111-angel-number-meaning) and [555 speaks of change in motion](/blog/555-angel-number-meaning), 222 is the quiet number in between: the phase where the seeds are underground, the roots are spreading, and nothing on the surface looks different yet. People usually notice it at 2:22 on clocks, on bills, on phone numbers, right in the weeks when patience is being tested.
+The 222 angel number meaning is alignment you cannot see yet. Where [111 speaks of beginnings](/angel-numbers/111) and [555 speaks of change in motion](/blog/555-angel-number-meaning), 222 is the quiet number in between: the phase where the seeds are underground, the roots are spreading, and nothing on the surface looks different yet. People usually notice it at 2:22 on clocks, on bills, on phone numbers, right in the weeks when patience is being tested.
 
 In numerology the 2 is the number of partnership, balance and receptivity. It is the first number that exists only in relation to another. Triple it and the theme amplifies: 222 is cooperation and timing working together, asking you to hold your position while things come into line.
 
@@ -55,6 +55,6 @@ Partnership and balance. For couples, a relationship finding its even footing. F
 **What should I do when I keep seeing 222?**
 Keep your agreements, protect your routines, and resist the urge to force a stalled situation with one dramatic move. 222 seasons reward the person who stays consistent while the pieces fall into place.
 
-For the numbers around 222 in the sequence, read [111 angel number meaning](/blog/111-angel-number-meaning) for beginnings and [444 angel number meaning](/blog/444-angel-number-meaning) for foundations, and when patience turns into confirmed alignment, [777 angel number meaning](/blog/777-angel-number-meaning). Or browse the full [angel numbers](/angel-numbers) section. If you want a card to sit with your question, the [free tarot draw](/free-tarot) takes under a minute.
+For the numbers around 222 in the sequence, read [111 angel number meaning](/angel-numbers/111) for beginnings and [444 angel number meaning](/angel-numbers) for foundations, and when patience turns into confirmed alignment, [777 angel number meaning](/angel-numbers). Or browse the full [angel numbers](/angel-numbers) section. If you want a card to sit with your question, the [free tarot draw](/free-tarot) takes under a minute.
 
 When patience pairs with a fresh start and the momentum needs a keel, [1221 angel number meaning](/blog/1221-angel-number-meaning) covers the mirrored rhythm of effort and trust.

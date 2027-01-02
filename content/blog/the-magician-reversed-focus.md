@@ -82,4 +82,4 @@ There is no universal rule. For important choices, facts and consent matter more
 
 Tarot here is for entertainment and personal reflection, not medical, legal or financial advice.
 
-For the upright card's full symbolism and meanings, read [the Magician upright and what the card means](/blog/the-magician-tarot-card-meaning).
+For the upright card's full symbolism and meanings, read [the Magician upright and what the card means](/tarot-card-meanings/the-magician).

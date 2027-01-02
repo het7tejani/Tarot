@@ -46,7 +46,7 @@ At work, the card often reads as burnout or a betrayal: credit taken, a role los
 
 The Ten of Swords asks for acceptance first and action second. Name what ended, out loud, in plain words. Grieve it properly for a defined stretch of time. Then look at the horizon in the card: the sun is already up, and the next chapter is the only thing left that can still be shaped.
 
-For the conflict that often comes before this ending, read the [Five of Swords as how someone sees you](/blog/five-of-swords-how-someone-sees-you). For what hope looks like after it, see our guide to [The Star](/blog/the-star-tarot-card-meaning), and for sudden upheaval of a different kind, [The Tower](/blog/the-tower-tarot-card-meaning).
+For the conflict that often comes before this ending, read the [Five of Swords as how someone sees you](/blog/five-of-swords-how-someone-sees-you). For what hope looks like after it, see our guide to [The Star](/tarot-card-meanings/the-star), and for sudden upheaval of a different kind, [The Tower](/tarot-card-meanings/the-tower).
 
 ## Questions about the Ten of Swords
 

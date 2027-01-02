@@ -8,7 +8,7 @@ const GUIDES: Record<string, {heading: string; body: React.ReactNode}> = {
   <p>For a relationship question, explore the <Link to="/zodiac-compatibility">sign-pairing guides</Link>. A sun sign cannot establish whether two people are compatible; use the descriptions to start a conversation about what you actually notice.</p>
  </>},
  '/zodiac/gemini': {heading: 'What are Gemini dates?', body: <>
-  <p>This guide uses May 21 to June 20 for Gemini. Near either boundary, the year, time and place of birth matter because the Sun changes signs at a particular moment. Use the <Link to="/blog/gemini-zodiac-dates">Gemini dates guide</Link> for the date-focused explanation, or the <Link to="/zodiac-sign-dates">all-sign date list</Link> to compare neighbouring signs.</p>
+  <p>This guide uses May 21 to June 20 for Gemini. Near either boundary, the year, time and place of birth matter because the Sun changes signs at a particular moment. Use the <Link to="/zodiac/gemini">Gemini dates guide</Link> for the date-focused explanation, or the <Link to="/zodiac-sign-dates">all-sign date list</Link> to compare neighbouring signs.</p>
  </>},
  '/tarot-card-meanings/the-world': {heading: 'The World upright and reversed keywords', body: <>
   <p><strong>Upright keywords:</strong> completion, integration, closure and recognition of a finished chapter. These terms describe a reflective theme, not proof that a goal has been achieved.</p>

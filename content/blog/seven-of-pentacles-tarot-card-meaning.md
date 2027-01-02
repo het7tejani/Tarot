@@ -40,7 +40,7 @@ Look for steady habits. The card favors a bond that grows through consistent att
 
 ## Work, money and health
 
-At work, the Seven of Pentacles often shows a long project that needs review. Check your goals, measure your progress and adjust. The [Six of Pentacles](/blog/six-of-pentacles-tarot-card-meaning) can follow it, with fair giving and receiving.
+At work, the Seven of Pentacles often shows a long project that needs review. Check your goals, measure your progress and adjust. The [Six of Pentacles](/tarot-card-meanings/six-of-pentacles) can follow it, with fair giving and receiving.
 
 For money, the card suggests reviewing your savings and investments. It does not promise a return. Verify every figure and compare options.
 

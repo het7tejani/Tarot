@@ -285,34 +285,39 @@ export const Home: React.FC = () => (
     <div className="st-strip"><Link to="/free-tarot">Free tarot</Link>✦<Link to="/horoscope">Daily horoscope</Link>✦<Link to="/love-horoscope">Love guidance</Link>✦<Link to="/tarot-card-meanings">Card meanings</Link>✦<Link to="/angel-numbers">Angel numbers</Link>✦<Link to="/shop">Personal readings</Link></div>
     <section className="st-ny" aria-labelledby="newyear-title">
       <style>{`
-        .st-ny{position:relative;overflow:hidden;border-top:3px solid #c9a24a;background:#061a2c;line-height:0}
-        .st-ny .ny-video{display:block;width:100%;height:auto;aspect-ratio:1274/648;object-fit:cover;object-position:center}
-        .st-ny .ny-cta{position:absolute;left:67.9%;top:70.3%;width:12.7%;height:7.9%;border-radius:4px;font-size:0;color:transparent;text-indent:-9999px;overflow:hidden}
-        .st-ny .ny-cta:focus-visible{outline:3px solid #f6d77d;outline-offset:2px}
-        .st-ny .ny-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-        .st-ny .ny-copy{display:none}
-        @media(max-width:760px){
-          .st-ny .ny-video{aspect-ratio:auto}
-          .st-ny .ny-cta{display:none}
-          .st-ny .ny-sr{display:none}
-          .st-ny .ny-copy{display:block;line-height:normal;text-align:center;padding:22px 18px 26px;color:#fdf3dc}
-          .st-ny .ny-copy .k{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#f1d58b;font-weight:600;margin-bottom:8px}
-          .st-ny .ny-copy h2{font-size:30px;line-height:1.05;color:#f6d77d;margin:0 0 10px;text-shadow:2px 3px 0 #6e1620}
-          .st-ny .ny-copy .p{font-size:21px;font-weight:700;color:#fdf3dc;margin:0 0 6px}
-          .st-ny .ny-copy .d{font-size:11px;letter-spacing:.16em;color:#f1d58b;margin:0 0 10px}
-          .st-ny .ny-copy p{font-size:13px;line-height:1.45;margin:0 auto 14px;max-width:340px;color:#fdf3dc}
-          .st-ny .ny-copy a{display:inline-block;background:linear-gradient(180deg,#e03348,#b3202f);color:#fff7e6;font-weight:700;font-size:13px;letter-spacing:.08em;padding:12px 28px;border-radius:4px;text-decoration:none}
+        .st-ny{display:grid;grid-template-columns:1.18fr 1fr;align-items:stretch;border-top:3px solid #c9a24a;background:#071426}
+        .st-ny .ny-media{position:relative;overflow:hidden;aspect-ratio:760/648;background:#071426}
+        .st-ny .ny-video{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center;-webkit-mask-image:linear-gradient(to right,#000 74%,rgba(0,0,0,.5) 91%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(to right,#000 74%,rgba(0,0,0,.5) 91%,rgba(0,0,0,0) 100%)}
+        .st-ny .ny-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px 46px 40px 6px;color:#fdf3dc;line-height:normal;text-align:left}
+        .st-ny .ny-copy .k{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#e9c97e;font-weight:600;margin:0 0 12px}
+        .st-ny .ny-copy h2{font:800 clamp(30px,3.4vw,46px)/1.04 -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;letter-spacing:.005em;color:#f6cf6a;margin:0 0 14px;text-shadow:3px 4px 0 #6e1620}
+        .st-ny .ny-copy .p{font-size:clamp(22px,2.1vw,29px);font-weight:700;color:#fff8ea;margin:0 0 10px}
+        .st-ny .ny-copy .p span{font-size:.5em;font-weight:400}
+        .st-ny .ny-copy .d{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.2em;color:#e9c97e;margin:0 0 15px}
+        .st-ny .ny-copy .d::before,.st-ny .ny-copy .d::after{content:'';height:1px;width:34px;background:#c9a24a;opacity:.75}
+        .st-ny .ny-copy .desc{font-size:15px;line-height:1.5;color:#f6ecdb;margin:0 0 20px;max-width:430px}
+        .st-ny .ny-copy a{display:inline-block;background:linear-gradient(180deg,#e03348,#b3202f);color:#fff7e6;font-weight:700;font-size:13.5px;letter-spacing:.1em;padding:14px 34px;border-radius:4px;text-decoration:none}
+        .st-ny .ny-copy a:hover{filter:brightness(1.07)}
+        @media(max-width:820px){
+          .st-ny{grid-template-columns:1fr}
+          .st-ny .ny-media{aspect-ratio:760/648}
+          .st-ny .ny-copy{align-items:center;text-align:center;padding:22px 20px 28px}
+          .st-ny .ny-copy h2{font-size:30px;line-height:1.05;text-shadow:2px 3px 0 #6e1620;margin-bottom:10px}
+          .st-ny .ny-copy .p{font-size:22px;margin-bottom:8px}
+          .st-ny .ny-copy .d{justify-content:center;margin-bottom:12px}
+          .st-ny .ny-copy .desc{font-size:13.5px;max-width:360px;margin-bottom:16px}
+          .st-ny .ny-copy a{padding:12px 28px;font-size:13px}
         }
       `}</style>
-      <h2 id="newyear-title" className="ny-sr">New Year 2027 readings, from $5, 1 to 31 January 2027</h2>
-      <video className="ny-video" src="/newyear/newyear-2027.mp4" poster="/newyear/newyear-2027-poster.jpg" autoPlay muted loop playsInline preload="metadata" aria-hidden="true" />
-      <Link className="ny-cta" to="/shop" aria-label="Shop readings">SHOP NOW</Link>
+      <div className="ny-media">
+        <video className="ny-video" src="/newyear/newyear-2027.mp4" poster="/newyear/newyear-2027-poster.jpg" autoPlay muted loop playsInline preload="metadata" aria-hidden="true" />
+      </div>
       <div className="ny-copy">
         <span className="k">Happy New Year from The Psychic Studio</span>
-        <h2>New Year 2027 READINGS</h2>
-        <p className="p">from $5 <span style={{fontSize:'13px',fontWeight:400}}>USD / reading</span></p>
+        <h2 id="newyear-title">New Year 2027 READINGS</h2>
+        <p className="p">from $5 <span>USD / reading</span></p>
         <p className="d">1 TO 31 JANUARY 2027</p>
-        <p>A clear question for the year ahead. Tell the studio what is on your mind and we reply personally with the next step.</p>
+        <p className="desc">A clear question for the year ahead. Tell the studio what is on your mind and we reply personally with the next step.</p>
         <Link to="/shop">SHOP NOW</Link>
       </div>
     </section>

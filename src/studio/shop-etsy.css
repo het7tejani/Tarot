@@ -27,7 +27,7 @@
 .es-layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:34px;margin-top:26px}
 .es-side ul{list-style:none;margin:0;padding:0;border-right:2px solid var(--es-ink)}.es-side li button{display:flex;justify-content:space-between;gap:10px;width:100%;background:none;border:0;padding:12px 14px 12px 0;font:16px Arial,sans-serif;color:var(--es-ink);cursor:pointer;text-align:left}.es-side li button.on{font-weight:700}.es-side li button span:last-child{color:var(--es-mute);font-weight:400}
 .es-contact{display:block;margin-top:26px;text-align:center;border:1px solid var(--es-ink);border-radius:8px;padding:11px;color:var(--es-ink);text-decoration:none;font:600 14px Arial,sans-serif;background:#fff}
-.es-itemhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;scroll-margin-top:90px}.es-itemhead h2{font:400 24px Georgia,serif;margin:0}
+.es-itemhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;scroll-margin-top:90px}.es-itemhead h2{font:400 19px Georgia,serif;margin:0}
 .es-card b.sale{color:#2f6b3a}.es-card b s{color:var(--es-mute);font-weight:400;font-size:13px;margin-left:6px;text-decoration:line-through}.es-card b i{font:400 13px Arial,sans-serif;color:var(--es-mute);font-style:normal;margin-left:4px}
 .es-badge{display:flex!important;align-items:center;gap:5px;color:var(--es-mute)}
 .es-about{margin-top:50px;padding-top:24px;border-top:1px solid var(--es-line);scroll-margin-top:90px}.es-about h2{font:400 24px Georgia,serif}
